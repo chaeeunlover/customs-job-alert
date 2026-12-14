@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 17:53",
+ "updated": "2026-12-14 18:16",
  "today": "2026-12-14",
  "sources": {
   "saramin": "사람인",
@@ -13,11 +13,11 @@
  },
  "report": {
   "saramin": {
-   "count": 279,
+   "count": 287,
    "errors": []
   },
   "jobkorea": {
-   "count": 116,
+   "count": 117,
    "errors": []
   },
   "peoplenjob": {
@@ -33,10 +33,9 @@
    ]
   },
   "linkedin": {
-   "count": 28,
+   "count": 60,
    "errors": [
-    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
@@ -115,11 +114,11 @@
    ],
    "notify": false,
    "categories": [
-    "무역사무원",
+    "관세사무원",
     "통관",
-    "수출입",
-    "해외영업지원",
-    "무역중개인"
+    "무역사무원",
+    "FTA",
+    "수출입"
    ],
    "pick": null
   },
