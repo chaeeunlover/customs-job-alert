@@ -222,7 +222,10 @@ def notify(kakao: KakaoNotifier, jobs: list[dict], header: str) -> None:
         for j in jobs:
             kakao.send(job_message(j, header), j["url"])
     else:
-        kakao.send(summary_message(jobs, header), DASHBOARD_URL or jobs[0]["url"], "전체 보기")
+        if all(j.get("pick") for j in jobs):
+            header = "⭐ 새 추천 관세 공고"
+        kakao.send(summary_message(jobs, header), (DASHBOARD_URL + "#pick") if DASHBOARD_URL else jobs[0]["url"],
+                   "대시보드에서 보기")
 
 
 def weekly_message(picks: list[dict], others: int) -> str:

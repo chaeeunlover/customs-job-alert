@@ -90,8 +90,8 @@ NOTIFY_COMPANY = True
 NOTIFY_ONLY_PICKS = True
 # 카톡 알림 방식
 #   "weekly":  매주 한 번(아래 요일·시각)에 지난 한 주 새 공고를 1통으로
-#   "instant": 새 공고가 올라올 때마다 바로
-NOTIFY_MODE = "weekly"
+#   "instant": 새 공고가 올라온 그날 바로 (08·12·18시 수집 때)
+NOTIFY_MODE = "instant"
 WEEKLY_WEEKDAY = 0  # 0=월요일 … 6=일요일
 WEEKLY_HOUR = 9     # 한국시간. .github/workflows/collect.yml 에 이 시각 실행이 있어야 함
 # 관세법인/관세사무소 공고는 제목에 '관세사'를 뽑는다고 있을 때만 수집
@@ -101,7 +101,7 @@ FIRM_ONLY_IF_LICENSED = True
 REMIND_DAYS_BEFORE = 0
 
 # 한 번 실행에 개별 카톡으로 보낼 최대 공고 수. 넘으면 요약 1건으로 보냄
-MAX_INDIVIDUAL_MESSAGES = 5
+MAX_INDIVIDUAL_MESSAGES = 3
 
 # 마감일이 지나고 이 일수만큼 지나면 대시보드에서 제거
 DROP_AFTER_DEADLINE_DAYS = 1
