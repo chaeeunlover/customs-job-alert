@@ -225,22 +225,46 @@ def notify(kakao: KakaoNotifier, jobs: list[dict], header: str) -> None:
         kakao.send(summary_message(jobs, header), DASHBOARD_URL or jobs[0]["url"], "전체 보기")
 
 
-def send_digest(kakao: KakaoNotifier, state: dict) -> None:
-    """⭐ 추천이 아닌 새 공고를 하루 한 번 요약 1통으로 보냄."""
-    hour = config.DAILY_DIGEST_HOUR
+def weekly_message(picks: list[dict], others: int) -> str:
+    lines = [f"📅 이번 주 새 ⭐ 추천 관세 공고 {len(picks)}건" if picks else "📅 이번 주 새 ⭐ 추천 관세 공고는 없어요", ""]
+    shown = 0
+    for j in picks:
+        dd = d_day(j.get("deadline"))
+        due = f" (D-{dd})" if dd is not None and dd > 0 else ""
+        line = f"⭐ {j['company'][:10]} - {j['title'][:22]}{due}"
+        if len("\n".join(lines + [line])) > 175:
+            break
+        lines.append(line)
+        shown += 1
+    if shown < len(picks):
+        lines.append(f"외 ⭐ {len(picks) - shown}건")
+    if others:
+        lines.append(f"그 외 새 관세 공고 {others}건")
+    return "\n".join(lines)
+
+
+def send_weekly(kakao: KakaoNotifier, state: dict) -> None:
+    """매주 정해진 요일·시각 이후 첫 실행에서, 그동안 쌓인 새 공고를 카톡 1통으로 보냄."""
     now = dt.datetime.now(sources.KST)
-    today_s = now.date().isoformat()
-    if hour is None or now.hour < hour or state.get("digest_sent") == today_s:
+    year, week, _ = now.isocalendar()
+    week_key = f"{year}-W{week:02d}"
+    # 정해진 요일에만 보냄. 그날 실행이 모두 실패하면 다음 주에 같이 보냄
+    if state.get("weekly_sent") == week_key or now.weekday() != config.WEEKLY_WEEKDAY \
+            or now.hour < config.WEEKLY_HOUR:
         return
-    jobs = [state["jobs"][i] for i in state.get("digest_pending", []) if i in state["jobs"]]
+    today_s = now.date().isoformat()
+    jobs = [state["jobs"][i] for i in state.get("weekly_pending", []) if i in state["jobs"]]
     jobs = [j for j in jobs if not (j.get("deadline") and j["deadline"] < today_s)]
-    if jobs:
-        jobs.sort(key=lambda j: j.get("deadline") or "9999")
-        kakao.send(summary_message(jobs, "📋 오늘 올라온 다른 관세 공고"),
-                   DASHBOARD_URL or jobs[0]["url"], "대시보드에서 보기")
+    picks = sorted([j for j in jobs if j.get("pick")], key=lambda j: j.get("deadline") or "9999")
+    others = len(jobs) - len(picks)
+    if not config.NOTIFY_ONLY_PICKS:
+        picks, others = sorted(jobs, key=lambda j: (not j.get("pick"), j.get("deadline") or "9999")), 0
+    if picks or others:
+        url = (DASHBOARD_URL + "#pick") if DASHBOARD_URL else (picks or jobs)[0]["url"]
+        kakao.send(weekly_message(picks, others), url, "대시보드에서 보기")
     if kakao.enabled:
-        state["digest_pending"] = []
-        state["digest_sent"] = today_s
+        state["weekly_pending"] = []
+        state["weekly_sent"] = week_key
 
 
 # ------------------------------------------------------------------ 대시보드
@@ -348,10 +372,10 @@ def main() -> None:
         job["notify"] = should_notify(job)
 
     to_notify = [j for j in new_jobs if j["notify"]]
-    # 바로 알리지 않는 나머지 새 공고는 저녁 요약용으로 모아 둠
-    pending = state.setdefault("digest_pending", [])
+    # 주간 알림용으로 이번 주 새 공고를 모아 둠
+    pending = state.setdefault("weekly_pending", [])
     for j in new_jobs:
-        if not j["notify"] and j["level"] == "core" and j["id"] not in pending:
+        if j["level"] == "core" and j["id"] not in pending:
             pending.append(j["id"])
     to_notify.sort(key=lambda j: (not j["pick"], j["tag"] != "기업", j.get("deadline") or "9999"))
     print(f"[신규] {len(new_jobs)}건 (알림 대상 {len(to_notify)}건, ⭐ 추천 {sum(bool(j['pick']) for j in to_notify)}건)")
@@ -372,13 +396,19 @@ def main() -> None:
             kakao.send(
                 "✅ 관세 채용 알림이 시작됐어요!\n\n"
                 f"지금 진행 중인 관세 공고 {len(state['jobs'])}건, 그중 ⭐ 추천 {len(picks)}건이에요.\n"
-                "앞으로 ⭐ 추천 공고는 바로, 나머지는 저녁에 한 번 모아서 알려드릴게요.",
-                DASHBOARD_URL or "https://www.saramin.co.kr", "전체 공고 보기")
-            state["digest_pending"] = []  # 연결 전에 쌓인 공고는 요약에서 뺌 (대시보드에는 있음)
-        else:
+                + ("앞으로 매주 월요일 아침에 한 주 동안 새로 올라온 ⭐ 추천 공고를 모아서 알려드릴게요."
+                   if config.NOTIFY_MODE == "weekly" else "앞으로 새 ⭐ 추천 공고가 올라오면 바로 알려드릴게요."),
+                (DASHBOARD_URL + "#pick") if DASHBOARD_URL else "https://www.saramin.co.kr", "추천 공고 보기")
+            state["weekly_pending"] = []  # 연결 전에 쌓인 공고는 첫 주간 알림에서 뺌 (대시보드에는 있음)
+            y, w, _ = dt.datetime.now(sources.KST).isocalendar()
+            state["weekly_sent"] = f"{y}-W{w:02d}"  # 시작한 주에는 주간 알림을 또 보내지 않음
+        elif config.NOTIFY_MODE == "instant":
             notify(kakao, to_notify, "🔔 새 관세 공고")
             notify(kakao, reminders, "⏰ 마감 임박")
-            send_digest(kakao, state)
+            state["weekly_pending"] = []
+        else:
+            send_weekly(kakao, state)
+            notify(kakao, reminders, "⏰ 마감 임박")
         for j in reminders:
             j["reminded"] = True
         if kakao.enabled:  # 카톡 연결 전에는 '시작 알림'을 아껴둠

@@ -5,6 +5,7 @@ on:
     - cron: "0 23 * * *" # 매일 08:00 (한국시간)
     - cron: "0 3 * * *"  # 매일 12:00
     - cron: "0 9 * * *"  # 매일 18:00
+    - cron: "0 0 * * 1"  # 매주 월요일 09:00 (주간 카톡 알림)
   workflow_dispatch: # Actions 탭에서 수동 실행 가능
 
 permissions:

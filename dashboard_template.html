@@ -103,7 +103,7 @@
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2457f5" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
   </label>
   <div class="summary" id="summary"></div>
-  <div class="note">⭐ 추천: 대기업·외국계·Big4 관세법인·공공기관이면서 서울·인천 근무인 공고 (카톡으로 바로 알림, 나머지는 저녁에 요약)</div>
+  <div class="note">⭐ 추천: 대기업·외국계·Big4 관세법인·공공기관이면서 서울·인천 근무인 공고 (매주 월요일 아침 카톡 알림)</div>
 </div>
 
 <div class="bar"><div class="wrap" id="tabs"></div></div>
@@ -122,7 +122,7 @@
 
 <script>
 const DATA = /*__DATA__*/null;
-const S = { tab: "all", src: "all", sort: "deadline", q: "" };
+const S = { tab: location.hash === "#pick" ? "pick" : "all", src: "all", sort: "deadline", q: "" };
 const today = new Date(DATA.today + "T00:00:00");
 const dday = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
 const isNew = j => (today - new Date(j.first_seen + "T00:00:00")) / 86400000 <= 2;

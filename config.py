@@ -86,15 +86,19 @@ FOREIGN_SOURCES = {"linkedin", "peoplenjob"}
 # ---- 카톡 알림 조건 ----
 # 일반 기업(대기업·외국계 등) 공고는 항상 알림
 NOTIFY_COMPANY = True
-# True면 ⭐ 추천 공고만 바로 카톡 알림. 나머지는 대시보드에 쌓아 두고 저녁에 요약 1통으로 보냄
+# True면 카톡에 ⭐ 추천 공고만 목록으로 보여줌 (나머지는 '그 외 N건'으로 개수만)
 NOTIFY_ONLY_PICKS = True
-# 나머지 새 공고를 모아서 보내는 시각(한국시간). 이 시각 이후 첫 실행에 하루 한 번 보냄. None이면 요약을 보내지 않음
-DAILY_DIGEST_HOUR = 17
+# 카톡 알림 방식
+#   "weekly":  매주 한 번(아래 요일·시각)에 지난 한 주 새 공고를 1통으로
+#   "instant": 새 공고가 올라올 때마다 바로
+NOTIFY_MODE = "weekly"
+WEEKLY_WEEKDAY = 0  # 0=월요일 … 6=일요일
+WEEKLY_HOUR = 9     # 한국시간. .github/workflows/collect.yml 에 이 시각 실행이 있어야 함
 # 관세법인/관세사무소 공고는 제목에 '관세사'를 뽑는다고 있을 때만 수집
 FIRM_ONLY_IF_LICENSED = True
 
 # 마감 며칠 전에 리마인드할지 (0이면 끔)
-REMIND_DAYS_BEFORE = 3
+REMIND_DAYS_BEFORE = 0
 
 # 한 번 실행에 개별 카톡으로 보낼 최대 공고 수. 넘으면 요약 1건으로 보냄
 MAX_INDIVIDUAL_MESSAGES = 5
