@@ -32,6 +32,8 @@
   .job { display: block; background: var(--card); border-radius: 14px; padding: 14px 14px 12px; margin-bottom: 10px;
     text-decoration: none; color: inherit; border: 1px solid transparent; }
   .job:hover { border-color: var(--brand); }
+  .job { cursor: pointer; }
+  .go { display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--brand); text-decoration: none; }
   .row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
   .badge { font-size: 11px; font-weight: 600; padding: 3px 7px; border-radius: 6px; }
   .b-company { background: var(--brand-soft); color: var(--brand); }
@@ -112,8 +114,8 @@ function render() {
     const dtxt = d === null ? esc(j.deadline_text || "마감일 확인") : d === 0 ? "오늘 마감" : `D-${d}`;
     const dcls = d === null ? "" : d <= 3 ? "hot" : d <= 7 ? "warn" : "";
     const also = (j.also || []).length
-      ? `<div class="also">다른 사이트: ${j.also.map(a => `<a href="${esc(a.url)}" target="_blank" onclick="event.stopPropagation()">${esc(DATA.sources[a.source])}</a>`).join("")}</div>` : "";
-    return `<a class="job" href="${esc(j.url)}" target="_blank" rel="noopener">
+      ? `<div class="also">다른 사이트: ${j.also.map(a => `<a href="${esc(a.url)}" onclick="event.stopPropagation()">${esc(DATA.sources[a.source])}</a>`).join("")}</div>` : "";
+    return `<div class="job" data-url="${esc(j.url)}">
       <div class="row">
         <span class="badge ${j.tag === "기업" ? "b-company" : "b-firm"}">${esc(j.tag)}</span>
         <span class="badge b-src">${esc(DATA.sources[j.source])}</span>
@@ -124,10 +126,17 @@ function render() {
       <div class="company">${esc(j.company)}</div>
       <div class="meta">${esc([j.location, j.career].filter(Boolean).join(" · "))}</div>
       ${also}
-    </a>`;
+      <a class="go" href="${esc(j.url)}">${esc(DATA.sources[j.source])}에서 공고 보기 ›</a>
+    </div>`;
   }).join("") : '<div class="empty">조건에 맞는 공고가 없어요.</div>';
 }
 
+// 카드 아무 곳이나 누르면 같은 화면에서 공고 사이트로 이동 (새 탭을 막는 카톡/앱 브라우저 대응)
+document.getElementById("list").onclick = e => {
+  if (e.target.closest("a")) return;
+  const card = e.target.closest(".job");
+  if (card) location.href = card.dataset.url;
+};
 document.getElementById("q").oninput = e => { S.q = e.target.value; render(); };
 const errs = Object.entries(DATA.report || {}).filter(([, r]) => r.errors && r.errors.length).map(([s]) => DATA.sources[s]);
 document.getElementById("footer").textContent =
