@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 16:25",
+ "updated": "2026-12-14 16:30",
  "today": "2026-12-14",
  "sources": {
   "saramin": "사람인",
@@ -25,19 +25,25 @@
    "errors": []
   },
   "wanted": {
-   "count": 2,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%EA%B4%80%EC%84%B8&tab=p",
+    "통관: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%ED%86%B5%EA%B4%80&tab=p",
+    "Trade Compliance: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=Trade%20Compliance&tab=p"
+   ]
   },
   "linkedin": {
-   "count": 68,
-   "errors": []
+   "count": 60,
+   "errors": [
+    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+   ]
   },
   "incruit": {
    "count": 94,
    "errors": []
   },
   "work24": {
-   "count": 124,
+   "count": 123,
    "errors": []
   },
   "bzpp": {
