@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 16:30",
+ "updated": "2026-12-14 16:41",
  "today": "2026-12-14",
  "sources": {
   "saramin": "사람인",
@@ -13,7 +13,7 @@
  },
  "report": {
   "saramin": {
-   "count": 285,
+   "count": 279,
    "errors": []
   },
   "jobkorea": {
@@ -33,17 +33,15 @@
    ]
   },
   "linkedin": {
-   "count": 60,
-   "errors": [
-    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
-   ]
+   "count": 68,
+   "errors": []
   },
   "incruit": {
-   "count": 94,
+   "count": 93,
    "errors": []
   },
   "work24": {
-   "count": 123,
+   "count": 122,
    "errors": []
   },
   "bzpp": {
@@ -112,13 +110,13 @@
      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040000156"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
-    "관세사무원",
-    "통관",
     "무역사무원",
-    "FTA",
-    "수출입"
+    "통관",
+    "수출입",
+    "해외영업지원",
+    "무역중개인"
    ],
    "pick": null
   },
@@ -211,7 +209,7 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true,
+   "notify": false,
    "categories": [
     "물류·운송·배송",
     "관세사"
@@ -237,7 +235,7 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52081751&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "전기·전자·제어",
     "세무담당자",
@@ -269,7 +267,7 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261103A00098"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "생활화학·화장품",
     "재무담당자"
@@ -295,7 +293,7 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52028998&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "솔루션·SI·CRM·ERP",
     "경영·비즈니스기획",
@@ -404,7 +402,7 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true,
+   "notify": false,
    "categories": [],
    "pick": null
   },
@@ -463,7 +461,7 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52093656&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "법무·회계,",
     "상품기획·MD,",
@@ -487,7 +485,7 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true,
+   "notify": false,
    "categories": [],
    "pick": null
   },
@@ -510,7 +508,7 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55817643&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "관세사",
     "관세사무원",
@@ -534,7 +532,7 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true,
+   "notify": false,
    "categories": [
     "관세사",
     "관세사무원",
@@ -589,7 +587,7 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true,
+   "notify": false,
    "categories": [
     "관세",
     "통관",
@@ -617,7 +615,7 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261117A00220"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "FTA",
     "원산지관리사",
@@ -752,7 +750,7 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true,
+   "notify": false,
    "categories": [
     "Customs Analyst",
     "customs operations",
