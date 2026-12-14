@@ -86,6 +86,10 @@ FOREIGN_SOURCES = {"linkedin", "peoplenjob"}
 # ---- 카톡 알림 조건 ----
 # 일반 기업(대기업·외국계 등) 공고는 항상 알림
 NOTIFY_COMPANY = True
+# True면 ⭐ 추천 공고만 바로 카톡 알림. 나머지는 대시보드에 쌓아 두고 저녁에 요약 1통으로 보냄
+NOTIFY_ONLY_PICKS = True
+# 나머지 새 공고를 모아서 보내는 시각(한국시간). 이 시각 이후 첫 실행에 하루 한 번 보냄. None이면 요약을 보내지 않음
+DAILY_DIGEST_HOUR = 17
 # 관세법인/관세사무소 공고는 제목에 '관세사'를 뽑는다고 있을 때만 수집
 FIRM_ONLY_IF_LICENSED = True
 
