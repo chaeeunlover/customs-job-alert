@@ -15,6 +15,7 @@ import json
 import os
 import shutil
 import subprocess
+import time
 import sys
 import threading
 import urllib.parse
@@ -35,13 +36,49 @@ ENC_KEY_FILE = HERE / "kakao_enc_key.txt"    # 토큰 암호화 키 (GitHub에 �
 DASHBOARD = "https://chaeeunlover.github.io/customs-job-alert/#pick"
 
 
-def _read_or_ask(path: Path, prompt: str, optional: bool = False) -> str:
-    if path.exists() and path.read_text().strip():
-        return path.read_text().strip()
-    val = input(prompt).strip()
-    if val or not optional:
-        path.write_text(val or "")
-    return val
+def _clipboard() -> str:
+    try:
+        r = subprocess.run(["powershell", "-NoProfile", "-Command", "Get-Clipboard"],
+                           capture_output=True, text=True, encoding="utf-8", timeout=10)
+        return r.stdout.strip()
+    except Exception:
+        return ""
+
+
+def _is_rest_key(v: str) -> bool:
+    return len(v) == 32 and all(c in "0123456789abcdef" for c in v)
+
+
+def _is_secret(v: str) -> bool:
+    return len(v) == 32 and v.isalnum() and not _is_rest_key(v)
+
+
+def _collect_keys() -> tuple[str, str]:
+    """크롬에서 두 복사 아이콘을 아무 순서로 눌러도 클립보드를 보고 알아서 구분."""
+    key = KEY_FILE.read_text().strip() if KEY_FILE.exists() else ""
+    secret = SECRET_FILE.read_text().strip() if SECRET_FILE.exists() else ""
+    if not _is_rest_key(key):
+        key = ""
+    if not _is_secret(secret):
+        secret = ""
+    if key and secret:
+        return key, secret
+    print("크롬 카카오 화면에서 복사 아이콘 2개를 눌러 주세요 (순서 상관없음):")
+    print("  ① 맨 위 'REST API 키' 옆   ② 아래 '클라이언트 시크릿 > 카카오 로그인' 코드 옆")
+    print("(기다리는 중...)")
+    while not (key and secret):
+        v = _clipboard()
+        if not key and _is_rest_key(v):
+            key = v
+            KEY_FILE.write_text(v)
+            print("  ✔ REST API 키 확인" + ("" if secret else " — 이제 ② 시크릿 코드 복사 아이콘을 눌러 주세요"))
+        elif not secret and _is_secret(v):
+            secret = v
+            SECRET_FILE.write_text(v)
+            print("  ✔ 시크릿 코드 확인" + ("" if key else " — 이제 ① REST API 키 복사 아이콘을 눌러 주세요"))
+        time.sleep(1)
+    print()
+    return key, secret
 
 
 def _enc_key() -> str:
@@ -106,12 +143,13 @@ def _set_secret(name: str, value: str) -> bool:
 def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
-    key = _read_or_ask(KEY_FILE, "카카오 REST API 키를 붙여넣고 Enter: ")
-    secret = _read_or_ask(SECRET_FILE, "Client Secret 코드를 붙여넣고 Enter (없으면 그냥 Enter): ", optional=True)
+    key, secret = _collect_keys()
     os.environ["KAKAO_REST_API_KEY"] = key
     if secret:
         os.environ["KAKAO_CLIENT_SECRET"] = secret
-    name = (sys.argv[1] if len(sys.argv) > 1 else input("알림 받을 사람 이름 (예: 재영): ")).strip() or "나"
+    first = not TOKENS_FILE.exists()
+    default = "재영" if first else "여자친구"
+    name = (sys.argv[1] if len(sys.argv) > 1 else input(f"알림 받을 사람 이름 (그냥 Enter면 '{default}'): ")).strip() or default
 
     tok = _login(key, name)
 
