@@ -6,6 +6,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import difflib
 import json
 import os
 import re
@@ -36,15 +37,11 @@ def _has_term(text: str, terms: list[str]) -> bool:
     return False
 
 
-def level_of(job: dict) -> str | None:
-    """'core'(제목에 핵심어) / 'related'(직무분류에만 관련어) / None(무관)"""
-    if _has_term(job["title"], config.EXCLUDE_TERMS):
-        return None
-    if _has_term(job["title"], config.CORE_TERMS):
-        return "core"
-    if _has_term(job["title"] + " " + " ".join(job.get("categories", [])), config.RELATED_TERMS):
-        return "related"
-    return None
+def in_region(job: dict) -> bool:
+    loc = (job.get("location") or "").strip()
+    if loc.lower() in ("", "south korea", "korea", "대한민국", "한국"):
+        return True  # 근무지를 알 수 없으면 일단 남겨둠
+    return _has_term(loc + " " + job["title"], config.REGIONS)
 
 
 def tag_of(job: dict) -> str:
@@ -56,21 +53,57 @@ def wants_licensed(title: str) -> bool:
     return "관세사" in t or "licensed customs" in t.lower()
 
 
+def level_of(job: dict) -> str | None:
+    """조건에 맞으면 'core'/'related', 아니면 None."""
+    title_wo_office = re.sub(r"관세사?사무소", "", job["title"])  # '○○관세사무소'는 제외어로 보지 않음
+    if _has_term(title_wo_office, config.EXCLUDE_TERMS):
+        return None
+    if not in_region(job):
+        return None
+    if config.FIRM_ONLY_IF_LICENSED and tag_of(job) == "관세법인" and not wants_licensed(job["title"]):
+        return None
+    if _has_term(job["title"], config.CORE_TERMS):
+        return "core"
+    if config.INCLUDE_RELATED and _has_term(
+            job["title"] + " " + " ".join(job.get("categories", [])), config.RELATED_TERMS):
+        return "related"
+    return None
+
+
 def should_notify(job: dict) -> bool:
     if job.get("level") != "core":
         return False
-    if _has_term(job["title"], config.NOTIFY_EXCLUDE_TERMS):
-        return False
     if job.get("deadline") and job["deadline"] < sources.today().isoformat():
         return False
-    if job["tag"] == "관세법인":
-        return (not config.NOTIFY_FIRM_ONLY_IF_LICENSED) or wants_licensed(job["title"])
-    return config.NOTIFY_COMPANY
+    return job["tag"] == "관세법인" or config.NOTIFY_COMPANY
+
+
+def _norm_company(name: str) -> str:
+    return re.sub(r"\(주\)?|㈜|주식회사|\(유\)?|유한회사|[\s\W_]", "", name.lower())
+
+
+def is_same_posting(a: dict, b: dict) -> bool:
+    """회사 이름 앞부분이 같고 제목이 충분히 비슷하면 같은 공고로 봄 (사이트마다 제목이 조금씩 다름)."""
+    ca, cb = _norm_company(a["company"]), _norm_company(b["company"])
+    if not ca or not cb or ca[:4] != cb[:4]:
+        return False
+    ta = re.sub(r"[\s\W_]|\.\.\.", "", a["title"].lower()).replace(ca, "")
+    tb = re.sub(r"[\s\W_]|\.\.\.", "", b["title"].lower()).replace(cb, "")
+    short, long_ = sorted([ta, tb], key=len)
+    if len(short) >= 8 and long_.startswith(short):  # 고용24처럼 제목이 잘린 경우
+        return True
+    return difflib.SequenceMatcher(None, ta, tb).ratio() >= 0.6
+
+
+def merge_into(other: dict, job: dict) -> None:
+    also = other.setdefault("also", [])
+    if job["url"] != other["url"] and not any(a["url"] == job["url"] for a in also):
+        also.append({"source": job["source"], "url": job["url"]})
 
 
 def dup_keys(job: dict) -> list[str]:
     """같은 공고가 여러 사이트에 올라온 경우를 찾기 위한 키."""
-    c = re.sub(r"\(주\)|㈜|주식회사|\(유\)|유한회사|[\s\W_]", "", job["company"].lower())
+    c = _norm_company(job["company"])
     t = re.sub(r"[\s\W_]", "", job["title"].lower())
     keys = [f"{c}|{t}"]
     if len(t) >= 12:  # 제목이 충분히 구체적이면 회사 표기가 달라도 같은 공고로 봄
@@ -215,6 +248,8 @@ def main() -> None:
             continue
         keys = dup_keys(job)
         hit = next((by_key[k] for k in keys if k in by_key and by_key[k] in state["jobs"]), None)
+        if not hit:
+            hit = next((oid for oid, o in state["jobs"].items() if is_same_posting(o, job)), None)
         if hit:  # 다른 사이트에 같은 공고가 이미 있음
             other = state["jobs"][hit]
             also = other.setdefault("also", [])
@@ -240,6 +275,25 @@ def main() -> None:
         except Exception as e:
             print(f"[잡코리아 마감일] {job['url']} 실패: {e}")
 
+    # 저장된 공고끼리 중복이면 먼저 본 공고로 합침
+    kept: list[dict] = []
+    for jid, job in sorted(state["jobs"].items(), key=lambda kv: kv[1].get("first_seen", "")):
+        twin = next((k for k in kept if is_same_posting(k, job)), None)
+        if twin:
+            merge_into(twin, job)
+            for a in job.get("also", []):
+                merge_into(twin, a)
+            del state["jobs"][jid]
+        else:
+            kept.append(job)
+    new_jobs = [j for j in new_jobs if j["id"] in state["jobs"]]
+
+    # 기준이 바뀌었을 수 있으니 저장된 공고도 다시 검사해서 안 맞으면 제거
+    for jid, job in list(state["jobs"].items()):
+        job["level"] = level_of(job)
+        if not job["level"]:
+            del state["jobs"][jid]
+    new_jobs = [j for j in new_jobs if j["id"] in state["jobs"]]
     for job in state["jobs"].values():
         job["notify"] = should_notify(job)
 
