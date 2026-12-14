@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>관세 채용공고 모아보기</title>
+<style>
+  :root {
+    --bg: #f5f6f8; --card: #fff; --ink: #191f28; --sub: #6b7684; --line: #e5e8eb;
+    --brand: #1b3a8c; --brand-soft: #e8eefc; --firm: #6b4fbb; --firm-soft: #f1ecfc;
+    --hot: #e5484d; --warn: #d97706; --ok: #16a34a; --new: #0ea5e9;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  header { background: var(--brand); color: #fff; padding: 20px 16px 16px; }
+  header h1 { margin: 0; font-size: 20px; letter-spacing: -0.3px; }
+  header p { margin: 6px 0 0; font-size: 13px; opacity: .85; }
+  .stats { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+  .stat { background: rgba(255,255,255,.14); border-radius: 10px; padding: 8px 12px; font-size: 12px; }
+  .stat b { display: block; font-size: 18px; }
+  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 12px 16px 8px;
+    border-bottom: 1px solid var(--line); }
+  input[type=search] { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px;
+    font-size: 15px; background: #fff; }
+  .chips { display: flex; gap: 6px; margin-top: 8px; overflow-x: auto; padding-bottom: 2px; }
+  .chip { flex: none; border: 1px solid var(--line); background: #fff; color: var(--sub); border-radius: 999px;
+    padding: 6px 12px; font-size: 13px; cursor: pointer; white-space: nowrap; }
+  .chip.on { background: var(--ink); border-color: var(--ink); color: #fff; }
+  main { max-width: 860px; margin: 0 auto; padding: 12px 16px 40px; }
+  .count { font-size: 13px; color: var(--sub); margin: 4px 2px 10px; }
+  .job { display: block; background: var(--card); border-radius: 14px; padding: 14px 14px 12px; margin-bottom: 10px;
+    text-decoration: none; color: inherit; border: 1px solid transparent; }
+  .job:hover { border-color: var(--brand); }
+  .row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .badge { font-size: 11px; font-weight: 600; padding: 3px 7px; border-radius: 6px; }
+  .b-company { background: var(--brand-soft); color: var(--brand); }
+  .b-firm { background: var(--firm-soft); color: var(--firm); }
+  .b-src { background: #f2f4f6; color: var(--sub); }
+  .b-new { background: var(--new); color: #fff; }
+  .dday { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--sub); }
+  .dday.hot { color: var(--hot); } .dday.warn { color: var(--warn); }
+  .title { font-size: 16px; font-weight: 700; margin: 8px 0 4px; line-height: 1.4; letter-spacing: -0.2px; }
+  .company { font-size: 14px; color: var(--ink); }
+  .meta { font-size: 13px; color: var(--sub); margin-top: 4px; }
+  .also { font-size: 12px; color: var(--sub); margin-top: 6px; }
+  .also a { color: var(--brand); margin-right: 8px; }
+  .empty { text-align: center; color: var(--sub); padding: 40px 0; }
+  footer { text-align: center; font-size: 12px; color: var(--sub); padding: 10px 16px 30px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>관세 채용공고 모아보기</h1>
+  <p id="updated"></p>
+  <div class="stats" id="stats"></div>
+</header>
+<div class="controls">
+  <input type="search" id="q" placeholder="회사명, 직무 검색 (예: FTA, 삼성, Trade Compliance)">
+  <div class="chips" id="tagChips"></div>
+  <div class="chips" id="srcChips"></div>
+</div>
+<main>
+  <div class="count" id="count"></div>
+  <div id="list"></div>
+</main>
+<footer id="footer"></footer>
+<script>
+const DATA = /*__DATA__*/null;
+const S = { tag: "notify", src: "all", sort: "deadline", q: "" };
+const today = new Date(DATA.today + "T00:00:00");
+const dday = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
+const isNew = j => (today - new Date(j.first_seen + "T00:00:00")) / 86400000 <= 2;
+const esc = s => (s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+document.getElementById("updated").textContent = "마지막 업데이트 " + DATA.updated + " · 하루 3번 자동 갱신";
+const jobs = DATA.jobs;
+const stat = (n, l) => `<div class="stat"><b>${n}</b>${l}</div>`;
+document.getElementById("stats").innerHTML =
+  stat(jobs.filter(j => j.notify).length, "알림 대상") +
+  stat(jobs.filter(j => j.tag === "기업").length, "기업") +
+  stat(jobs.filter(j => j.tag === "관세법인").length, "관세법인") +
+  stat(jobs.filter(isNew).length, "최근 3일 신규");
+
+function chips(el, items, key) {
+  el.innerHTML = items.map(([v, l]) => `<button class="chip ${S[key] === v ? "on" : ""}" data-v="${v}">${l}</button>`).join("");
+  el.onclick = e => { const v = e.target.dataset.v; if (!v) return; S[key] = v; render(); };
+}
+
+function render() {
+  chips(document.getElementById("tagChips"), [
+    ["notify", "⭐ 알림 대상"], ["all", "전체"], ["기업", "기업"], ["관세법인", "관세법인"], ["new", "🆕 신규"],
+    ["sort:deadline", (S.sort === "deadline" ? "✓ " : "") + "마감 임박순"], ["sort:recent", (S.sort === "recent" ? "✓ " : "") + "최신순"],
+  ], "tag");
+  if (S.tag.startsWith("sort:")) { S.sort = S.tag.slice(5); S.tag = S._lastTag || "notify"; return render(); }
+  S._lastTag = S.tag;
+  chips(document.getElementById("srcChips"), [["all", "모든 사이트"], ...Object.entries(DATA.sources)], "src");
+
+  const q = S.q.trim().toLowerCase();
+  let list = jobs.filter(j =>
+    (S.tag === "all" || (S.tag === "notify" ? j.notify : S.tag === "new" ? isNew(j) : j.tag === S.tag)) &&
+    (S.src === "all" || j.source === S.src || (j.also || []).some(a => a.source === S.src)) &&
+    (!q || (j.title + " " + j.company + " " + (j.location || "")).toLowerCase().includes(q)) &&
+    (dday(j.deadline) === null || dday(j.deadline) >= 0));
+  list.sort(S.sort === "recent"
+    ? (a, b) => (b.first_seen || "").localeCompare(a.first_seen || "")
+    : (a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"));
+
+  document.getElementById("count").textContent = `${list.length}건`;
+  document.getElementById("list").innerHTML = list.length ? list.map(j => {
+    const d = dday(j.deadline);
+    const dtxt = d === null ? esc(j.deadline_text || "마감일 확인") : d === 0 ? "오늘 마감" : `D-${d}`;
+    const dcls = d === null ? "" : d <= 3 ? "hot" : d <= 7 ? "warn" : "";
+    const also = (j.also || []).length
+      ? `<div class="also">다른 사이트: ${j.also.map(a => `<a href="${esc(a.url)}" target="_blank" onclick="event.stopPropagation()">${esc(DATA.sources[a.source])}</a>`).join("")}</div>` : "";
+    return `<a class="job" href="${esc(j.url)}" target="_blank" rel="noopener">
+      <div class="row">
+        <span class="badge ${j.tag === "기업" ? "b-company" : "b-firm"}">${esc(j.tag)}</span>
+        <span class="badge b-src">${esc(DATA.sources[j.source])}</span>
+        ${isNew(j) ? '<span class="badge b-new">NEW</span>' : ""}
+        <span class="dday ${dcls}">${dtxt}</span>
+      </div>
+      <div class="title">${esc(j.title)}</div>
+      <div class="company">${esc(j.company)}</div>
+      <div class="meta">${esc([j.location, j.career].filter(Boolean).join(" · "))}</div>
+      ${also}
+    </a>`;
+  }).join("") : '<div class="empty">조건에 맞는 공고가 없어요.</div>';
+}
+
+document.getElementById("q").oninput = e => { S.q = e.target.value; render(); };
+const errs = Object.entries(DATA.report || {}).filter(([, r]) => r.errors && r.errors.length).map(([s]) => DATA.sources[s]);
+document.getElementById("footer").textContent =
+  "출처: " + Object.values(DATA.sources).join(" · ") + (errs.length ? ` (이번 수집 일부 실패: ${errs.join(", ")})` : "");
+render();
+</script>
+</body>
+</html>

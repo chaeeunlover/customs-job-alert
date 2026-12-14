@@ -1,0 +1,57 @@
+name: 관세 채용공고 수집
+
+on:
+  schedule:
+    - cron: "0 23 * * *" # 매일 08:00 (한국시간)
+    - cron: "0 3 * * *"  # 매일 12:00
+    - cron: "0 9 * * *"  # 매일 18:00
+  workflow_dispatch: # Actions 탭에서 수동 실행 가능
+
+permissions:
+  contents: write
+
+concurrency: collect
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 공고 수집 + 카톡 알림
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_TOKENS: ${{ secrets.KAKAO_TOKENS }}
+          KAKAO_TOKENS_OUT: ${{ runner.temp }}/kakao_tokens.json
+          DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: python main.py
+
+      - name: 갱신된 카카오 토큰 저장
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          f="$RUNNER_TEMP/kakao_tokens.json"
+          if [ -f "$f" ]; then
+            if [ -n "$GH_TOKEN" ]; then
+              gh secret set KAKAO_TOKENS --repo "$GITHUB_REPOSITORY" < "$f" && echo "KAKAO_TOKENS 갱신 완료"
+            else
+              echo "::warning::카카오 토큰이 갱신됐지만 GH_PAT 시크릿이 없어 저장하지 못했습니다. README의 GH_PAT 설정을 확인하세요."
+            fi
+          fi
+
+      - name: 수집 결과 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "공고 업데이트 $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M')"
+          git push
