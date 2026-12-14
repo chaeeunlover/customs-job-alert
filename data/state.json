@@ -639,7 +639,7 @@
     "통관",
     "포워더",
     "수출입",
-    "영업직"
+    "선적"
    ],
    "deadline": "2026-12-31",
    "deadline_text": "12/31(목)",
@@ -664,7 +664,7 @@
     "통관",
     "포워더",
     "수출입",
-    "관세환급"
+    "집하/분류"
    ],
    "deadline": "2026-12-31",
    "deadline_text": "12/31(목)",
@@ -689,7 +689,7 @@
     "무역사무원",
     "수출입",
     "해상무역",
-    "영업지원"
+    "무역거래"
    ],
    "deadline": null,
    "deadline_text": "채용시",
@@ -714,7 +714,7 @@
     "관세사무원",
     "관세법인",
     "전자상거래",
-    "세무회계사무소"
+    "회계법인"
    ],
    "deadline": null,
    "deadline_text": "상시채용",
@@ -787,9 +787,9 @@
    "categories": [
     "수출입",
     "무역영어",
-    "영업관리",
-    "영업MD",
-    "영업마케팅"
+    "해외영업관리",
+    "온라인영업",
+    "화장품판매"
    ],
    "deadline": null,
    "deadline_text": "채용시",
@@ -813,8 +813,8 @@
     "관세사",
     "통관",
     "포워더",
-    "포워더",
-    "LC(신용장)"
+    "창고관리",
+    "재고관리"
    ],
    "deadline": null,
    "deadline_text": "채용시",
@@ -864,7 +864,7 @@
     "통관",
     "포워더",
     "포워더",
-    "항공운송"
+    "선적"
    ],
    "deadline": "2027-01-07",
    "deadline_text": "01/07(목)",
@@ -910,11 +910,11 @@
    "location": "서울 강남구",
    "career": "경력 4~9년",
    "categories": [
-    "통관",
     "무역사무원",
-    "수출입",
+    "무역거래",
+    "통관",
     "무역영어",
-    "국제무역사"
+    "수출입"
    ],
    "deadline": "2026-12-23",
    "deadline_text": "12/23(수)",
@@ -985,11 +985,11 @@
    "location": "서울 강남구",
    "career": "경력 5~12년",
    "categories": [
-    "통관",
     "무역사무원",
-    "수출입",
+    "무역거래",
+    "통관",
     "무역영어",
-    "국제무역사"
+    "수출입"
    ],
    "deadline": "2027-02-06",
    "deadline_text": "02/06(토)",
@@ -1010,11 +1010,11 @@
    "location": "서울 강남구",
    "career": "경력 5~12년",
    "categories": [
-    "통관",
     "무역사무원",
-    "수출입",
+    "무역거래",
+    "통관",
     "무역영어",
-    "국제무역사"
+    "수출입"
    ],
    "deadline": "2027-02-06",
    "deadline_text": "02/06(토)",
@@ -1060,10 +1060,10 @@
    "location": "서울 성동구",
    "career": "경력 1~5년",
    "categories": [
-    "관세사",
-    "관세사무원",
     "통관",
-    "포워더",
+    "해외영업",
+    "해외영업지원",
+    "무역경리",
     "FTA"
    ],
    "deadline": "2027-01-07",
@@ -1085,11 +1085,11 @@
    "location": "서울 성동구",
    "career": "신입",
    "categories": [
-    "관세사",
-    "관세사무원",
     "통관",
     "FTA",
-    "관세환급"
+    "관세환급",
+    "관세사",
+    "관세사무원"
    ],
    "deadline": "2027-01-07",
    "deadline_text": "01/07(목)",
@@ -1352,11 +1352,11 @@
    "location": "경기 양주시",
    "career": "경력2년↑",
    "categories": [
-    "통관",
     "무역사무원",
+    "무역거래",
+    "통관",
     "무역영어",
-    "해외영업",
-    "무역거래"
+    "해외영업"
    ],
    "deadline": "2027-02-05",
    "deadline_text": "02/05(금)",
@@ -1379,8 +1379,8 @@
    "categories": [
     "관세환급",
     "수출입",
-    "계산서발행",
     "배차관리",
+    "물류사무원",
     "영업관리"
    ],
    "deadline": "2027-01-13",
@@ -1404,9 +1404,9 @@
    "categories": [
     "무역사무원",
     "해외시장개척",
+    "영업",
     "문서작성",
-    "사무행정",
-    "서류관리"
+    "영업지원"
    ],
    "deadline": "2027-01-13",
    "deadline_text": "01/13(수)",
@@ -1430,8 +1430,8 @@
     "관세환급",
     "통관",
     "수출입",
-    "거래처관리",
-    "거래처납품"
+    "수급관리",
+    "재고관리"
    ],
    "deadline": "2026-12-25",
    "deadline_text": "12/25(금)",
@@ -1453,7 +1453,6 @@
    "career": "경력 3~16년",
    "categories": [
     "보세사",
-    "서치펌",
     "헤드헌팅"
    ],
    "deadline": "2026-12-21",
@@ -1481,7 +1480,6 @@
    "career": "경력3년↑",
    "categories": [
     "반도체",
-    "바이오",
     "생명공학"
    ],
    "deadline": "2027-01-13",
@@ -1507,7 +1505,7 @@
     "무역사무원",
     "수출입",
     "회계",
-    "경리"
+    "인사"
    ],
    "deadline": null,
    "deadline_text": "채용시",
@@ -1551,7 +1549,6 @@
    "career": "경력5년↑",
    "categories": [
     "수출입",
-    "임대컨설팅",
     "부동산개발"
    ],
    "deadline": "2026-12-25",
@@ -1598,8 +1595,8 @@
     "수출입",
     "무역거래",
     "해외영업",
-    "바이어발굴/관리",
-    "라이브커머스"
+    "라이브커머스",
+    "바이어발굴/관리"
    ],
    "deadline": "2026-12-24",
    "deadline_text": "12/24(목)",
@@ -1621,7 +1618,6 @@
    "career": "경력무관",
    "categories": [
     "검역",
-    "물류업",
     "무역업"
    ],
    "deadline": "2027-01-10",
@@ -1645,7 +1641,6 @@
    "categories": [
     "회계",
     "기업회계",
-    "물류업",
     "무역업"
    ],
    "deadline": "2027-01-09",
@@ -1693,10 +1688,10 @@
    "career": "신입·경력",
    "categories": [
     "수출입",
-    "해외영업관리",
-    "해외영업",
-    "해외영업지원",
-    "기술지원"
+    "단순생산직",
+    "생산관리",
+    "외관검사원",
+    "가맹점관리"
    ],
    "deadline": "2027-01-08",
    "deadline_text": "01/08(금)",
@@ -1718,10 +1713,10 @@
    "career": "경력3년↑",
    "categories": [
     "무역영어",
+    "영업",
     "영업관리",
     "영업지원",
-    "원산지관리사",
-    "영업"
+    "원산지관리사"
    ],
    "deadline": "2026-12-31",
    "deadline_text": "12/31(목)",
@@ -1767,9 +1762,9 @@
    "categories": [
     "통관",
     "해외영업지원",
-    "영업지원",
     "선적",
-    "ERP"
+    "ERP",
+    "영업지원"
    ],
    "deadline": null,
    "deadline_text": "채용시",
@@ -1818,8 +1813,7 @@
     "수출입",
     "무역사무원",
     "총무",
-    "유통업",
-    "무역업"
+    "수입유통"
    ],
    "deadline": "2027-02-12",
    "deadline_text": "02/12(금)",
@@ -1893,7 +1887,7 @@
     "물류관리",
     "출고/출하",
     "구매관리",
-    "통관"
+    "조달구매"
    ],
    "deadline": null,
    "deadline_text": "상시채용",
@@ -1943,7 +1937,7 @@
     "무역사무원",
     "포워더",
     "포워더",
-    "해상운송"
+    "해상무역"
    ],
    "deadline": "2027-01-11",
    "deadline_text": "01/11(월)",
@@ -1967,8 +1961,8 @@
     "수출입",
     "물류관리",
     "재고관리",
-    "고객관리",
-    "생산관리"
+    "납기관리",
+    "생산"
    ],
    "deadline": "2026-12-18",
    "deadline_text": "12/18(금)",
@@ -2015,9 +2009,6 @@
    "career": "경력3년↑",
    "categories": [
     "포워더",
-    "해상운송",
-    "항공운송",
-    "보세운송",
     "창고·보관"
    ],
    "deadline": "2027-01-11",
@@ -2141,9 +2132,9 @@
    "categories": [
     "원산지관리사",
     "해외영업",
-    "기술영업",
     "영업관리",
-    "원가관리"
+    "원가관리",
+    "기술영업"
    ],
    "deadline": "2026-12-31",
    "deadline_text": "12/31(목)",
@@ -2164,11 +2155,11 @@
    "location": "대전 대덕구",
    "career": "경력5년↑",
    "categories": [
+    "거래처영업",
+    "영업",
     "영업관리",
     "영업지원",
-    "거래처납품",
-    "거래처영업",
-    "영업"
+    "거래처납품"
    ],
    "deadline": "2027-01-10",
    "deadline_text": "01/10(일)",
@@ -2222,8 +2213,8 @@
     "무역영어",
     "해외영업",
     "바이어발굴/관리",
-    "영업관리",
-    "영업직"
+    "거래처영업",
+    "FTA"
    ],
    "deadline": "2027-01-10",
    "deadline_text": "01/10(일)",
@@ -2269,11 +2260,11 @@
    "location": "경기 용인시 수지구",
    "career": "신입·경력",
    "categories": [
-    "무역거래",
     "통관",
-    "무역영어",
     "수출입",
-    "무역MR"
+    "무역MR",
+    "무역영어",
+    "국제무역사"
    ],
    "deadline": "2026-12-19",
    "deadline_text": "12/19(토)",
@@ -2385,7 +2376,12 @@
    "tag": "기업",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "also": [],
+   "also": [
+    {
+     "source": "saramin",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833643"
+    }
+   ],
    "notify": false
   },
   "saramin:55782295": {
@@ -2399,9 +2395,9 @@
    "categories": [
     "원산지관리사",
     "바이어발굴/관리",
-    "영업관리",
-    "영업지원",
-    "영업MD"
+    "영업MD",
+    "퍼포먼스마케팅",
+    "영업"
    ],
    "deadline": "2026-12-23",
    "deadline_text": "12/23(수)",
@@ -2425,8 +2421,8 @@
     "무역사무원",
     "통관",
     "수출입",
-    "문서작성",
-    "서류관리"
+    "무역경리",
+    "거래처관리"
    ],
    "deadline": "2026-12-18",
    "deadline_text": "12/18(금)",
@@ -2472,10 +2468,10 @@
    "career": "신입",
    "categories": [
     "수출입",
-    "영업관리",
-    "영업지원",
-    "거래처관리",
-    "고객관리"
+    "재고관리",
+    "수/발주",
+    "고객관리",
+    "입고/입하"
    ],
    "deadline": "2027-01-06",
    "deadline_text": "01/06(수)",
@@ -2498,8 +2494,8 @@
    "categories": [
     "수출입",
     "해외영업",
-    "영업전략",
-    "매출관리",
+    "재고관리",
+    "CRM마케팅",
     "매출관리"
    ],
    "deadline": "2026-12-22",
@@ -2555,9 +2551,9 @@
    "categories": [
     "수출입",
     "SAP",
-    "통관",
-    "물류관리",
-    "포워더"
+    "WMS",
+    "SCM",
+    "물류관리"
    ],
    "deadline": null,
    "deadline_text": "채용시",
@@ -5586,7 +5582,7 @@
    "title": "(주)신원 수출부문 Logis Solution(관세사) 경력 채용",
    "company": "㈜신원",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52093656&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun",
-   "location": "경력3년",
+   "location": "서울 마포구",
    "career": ") 경력 채용",
    "categories": [],
    "deadline": "2027-01-04",
@@ -5605,7 +5601,7 @@
    "title": "수출입 통관업무 사무원 모집",
    "company": "관세법인부일",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K120412612090026&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "인천광역시 영종구 자유무역로107번길",
    "career": "경력무관",
    "categories": [],
    "deadline": "2027-02-08",
@@ -5624,7 +5620,7 @@
    "title": "[송도/AEO] 해상·항공 수출입 포워딩 실무자 모집(신입·경력)",
    "company": "거성해운항공(주)",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55771504&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "인천 등",
    "career": "[송도/AEO] 해상·항공 수출입 포워딩 실무자 모집(신입·경력)",
    "categories": [],
    "deadline": "2027-01-06",
@@ -5662,7 +5658,7 @@
    "title": "관세법인 스마트패스 울산 수출입통관 담당자 모집(경력직) [울산고용...",
    "company": "관세법인스마트패스",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K131212612040028&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력3년",
+   "location": "울산광역시 울주군 청량읍",
    "career": "관세법인 스마트패스 울산 수출입통관 담당자 모집(경력직) [울산고용...",
    "categories": [],
    "deadline": "2027-02-01",
@@ -5681,7 +5677,7 @@
    "title": "수출입 통관 사무원 채용 - 인천사무소",
    "company": "관세법인조양",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55729816&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "인천 영종구 등",
    "career": "경력무관",
    "categories": [],
    "deadline": "2027-01-01",
@@ -5700,7 +5696,7 @@
    "title": "ㅡ[신규]수입/수출 관세사 수출입 통관 업무 신입/경력직 모집ㅡ",
    "company": "인우관세사사무소",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55729835&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "인천 미추홀구",
    "career": "수출입 통관 업무 신입/경력직 모집ㅡ",
    "categories": [],
    "deadline": "2027-01-01",
@@ -5738,7 +5734,7 @@
    "title": "중국광동 동관시 Liaobu 현지근무 / 생산품질관리 무역통관사무 ...",
    "company": "㈜스튜디오카일",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52023696&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun",
-   "location": "경력3년",
+   "location": "서울 영등포구",
    "career": "경력3년",
    "categories": [],
    "deadline": "2026-12-30",
@@ -5795,7 +5791,7 @@
    "title": "회계 및 수출입 업무 담당자 채용",
    "company": "반도디에스코리아 주식회사",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=KF10532611250002&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력1년",
+   "location": "경상남도 창원시 성산구",
    "career": "경력1년",
    "categories": [],
    "deadline": "2027-01-18",
@@ -5833,7 +5829,7 @@
    "title": "Global Trade Compliance (관세/무역 컴플라이언스...",
    "company": "써모피셔사이언티픽 코리아",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=51998681&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun",
-   "location": "경력4년",
+   "location": "서울 강남구",
    "career": "경력4년",
    "categories": [],
    "deadline": "2026-12-24",
@@ -5852,7 +5848,7 @@
    "title": "관세법인 신고서 입력 및 경리 직원 모집",
    "company": "관세법인 충정",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K150012611230008&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "인천광역시 연수구 송도과학로",
    "career": "경력무관",
    "categories": [],
    "deadline": "2027-01-19",
@@ -5871,7 +5867,7 @@
    "title": "관세법인 직무보조자(통관관련 사무원) 모집",
    "company": "관세법인광교",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55787663&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "부산 중구",
    "career": "경력무관",
    "categories": [],
    "deadline": "2026-12-14",
@@ -5909,7 +5905,7 @@
    "title": "보세창고 보세사(신입,경력)모집합니다",
    "company": "한국(주)",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180632612020021&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "경기도 안성시 일죽면",
    "career": "보세창고 보세사(신입,경력)모집합니다",
    "categories": [],
    "deadline": "2026-12-16",
@@ -5928,7 +5924,7 @@
    "title": "관세사사무소(법인) 사무원 모집 (신입,경력)",
    "company": "관세법인광교",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130042611300057&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "부산광역시 중구 충장대로5번길",
    "career": "사사무소(법인) 사무원 모집 (신입,경력)",
    "categories": [],
    "deadline": "2026-12-29",
@@ -5947,7 +5943,7 @@
    "title": "[CDRI] 화장품 SaaS 플랫폼의 크로스보더 관세환급 및 수출입...",
    "company": "㈜씨디알아이",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52028998&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun",
-   "location": "경력7년",
+   "location": "서울 강남구",
    "career": "경력7년",
    "categories": [],
    "deadline": "2027-01-28",
@@ -5966,7 +5962,7 @@
    "title": "[관세법인에이원 부산지점] 통관사무원 채용",
    "company": "관세법인에이원",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55665927&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "부산 중구",
    "career": "경력무관",
    "categories": [],
    "deadline": "2026-12-25",
@@ -5985,7 +5981,7 @@
    "title": "관세 사무소의 업무 효율성을 높이는 전산 자료 입력원을 모집합니다.",
    "company": "원스탑관세법인 김포지점",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K150122611240014&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력1년",
+   "location": "인천광역시 서해구 승학로506번안길",
    "career": "경력1년",
    "categories": [],
    "deadline": "2027-01-23",
@@ -6004,7 +6000,7 @@
    "title": "관세사무소 수출입통관업무 직원 채용 공고",
    "company": "근화관세법인",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K130042611230066&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "경기도 수원시 장안구",
    "career": "경력무관",
    "categories": [],
    "deadline": "2026-12-31",
@@ -6023,7 +6019,7 @@
    "title": "[유비스관세사무소] 수출입통관 관세사무원 신입/경력 채용",
    "company": "유비스관세사무소(Ubis Customs Service)",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55642931&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "서울 영등포구",
    "career": "사무원 신입/경력 채용",
    "categories": [],
    "deadline": "2026-12-23",
@@ -6042,7 +6038,7 @@
    "title": "[동탄] 반도체 3PL 수출입 직원 모집",
    "company": "에스피엔에스 주식회사",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K180032612140073&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "경기도 화성시 동탄구",
    "career": "경력무관",
    "categories": [],
    "deadline": "2027-02-13",
@@ -6080,7 +6076,7 @@
    "title": "관리부(일반사무,수입통관업무지원,재고관리) 직원 채용",
    "company": "㈜와이케이메디칼",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52085606&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun",
-   "location": "경력1년",
+   "location": "서울 성동구 등",
    "career": "경력1년",
    "categories": [],
    "deadline": "2026-12-15",
@@ -6137,7 +6133,7 @@
    "title": "CTR 샤시부문 TM팀(창원) FTA 원산지 및 국제통상 관리 경력...",
    "company": "씨티알",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=586489&infoTypeCd=CAT&infoTypeGroup=tb_workinfogubun",
-   "location": "경력",
+   "location": "경남 창원시 성산구 등",
    "career": "및 국제통상 관리 경력...",
    "categories": [],
    "deadline": "2026-12-31",
@@ -6156,7 +6152,7 @@
    "title": "수출입통관 업무를 담당할 관세사무원을 모집합니다",
    "company": "관세법인대하",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K140022610220009&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력무관",
+   "location": "대구광역시 달서구 화암로71길",
    "career": "경력무관",
    "categories": [],
    "deadline": "2026-12-21",
@@ -6175,7 +6171,7 @@
    "title": "관세법인 경력직 사무원을 찾습니다.",
    "company": "관세법인한림",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K150012610160055&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
-   "location": "경력3년",
+   "location": "인천광역시 제물포구 인항로",
    "career": "관세법인 경력직 사무원을 찾습니다.",
    "categories": [],
    "deadline": "2026-12-15",
@@ -6210,7 +6206,12 @@
    "tag": "기업",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
-   "also": [],
+   "also": [
+    {
+     "source": "work24",
+     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55817643&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+    }
+   ],
    "notify": true
   },
   "saramin:55827207": {
@@ -6262,6 +6263,104 @@
    "last_seen": "2026-12-14",
    "also": [],
    "notify": true
+  },
+  "saramin:55834041": {
+   "id": "saramin:55834041",
+   "source": "saramin",
+   "title": "[Dr.Jart+] 수출입 운영 관리",
+   "company": "해브앤비(유)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834041",
+   "location": "서울 강남구",
+   "career": "경력4년↑",
+   "categories": [
+    "재무",
+    "화장품",
+    "뷰티"
+   ],
+   "deadline": "2027-01-13",
+   "deadline_text": "01/13(수)",
+   "posted": "수정일 26/12/14",
+   "level": "related",
+   "tag": "기업",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "also": [],
+   "notify": false
+  },
+  "saramin:55833804": {
+   "id": "saramin:55833804",
+   "source": "saramin",
+   "title": "영업지원팀 신입 채용",
+   "company": "(주)보레다바이오텍",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833804",
+   "location": "경기 성남시 중원구",
+   "career": "신입",
+   "categories": [
+    "통관",
+    "수출입",
+    "영업관리",
+    "거래처관리",
+    "거래처영업"
+   ],
+   "deadline": "2027-02-12",
+   "deadline_text": "02/12(금)",
+   "posted": "26/12/14",
+   "level": "related",
+   "tag": "기업",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "also": [],
+   "notify": false
+  },
+  "saramin:55833483": {
+   "id": "saramin:55833483",
+   "source": "saramin",
+   "title": "㈜킴앤프렌즈 해외사업팀 모집 (신입 및 경력)",
+   "company": "(주)킴앤프렌즈",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833483",
+   "location": "서울 금천구",
+   "career": "경력무관",
+   "categories": [
+    "통관",
+    "수출입",
+    "수/발주",
+    "선적",
+    "주문관리"
+   ],
+   "deadline": "2027-02-12",
+   "deadline_text": "02/12(금)",
+   "posted": "26/12/14",
+   "level": "related",
+   "tag": "기업",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "also": [],
+   "notify": false
+  },
+  "saramin:55833403": {
+   "id": "saramin:55833403",
+   "source": "saramin",
+   "title": "[힐링쉴드] 해외 무역팀 채용",
+   "company": "(주)폰트리",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55833403",
+   "location": "경기 김포시",
+   "career": "경력무관",
+   "categories": [
+    "수출입",
+    "해외영업관리",
+    "영어",
+    "국제무역사",
+    "문구·팬시"
+   ],
+   "deadline": "2027-01-13",
+   "deadline_text": "01/13(수)",
+   "posted": "26/12/14",
+   "level": "related",
+   "tag": "기업",
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "also": [],
+   "notify": false
   }
  },
  "archived": []
