@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 16:47",
+ "updated": "2026-12-14 17:53",
  "today": "2026-12-14",
  "sources": {
   "saramin": "사람인",
@@ -13,22 +13,16 @@
  },
  "report": {
   "saramin": {
-   "count": 285,
+   "count": 279,
    "errors": []
   },
   "jobkorea": {
-   "count": 117,
+   "count": 116,
    "errors": []
   },
   "peoplenjob": {
-   "count": 0,
-   "errors": [
-    "관세: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EA%B4%80%EC%",
-    "통관: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%ED%86%B5%EA%",
-    "Trade Compliance: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Trade%20Compl",
-    "Customs: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Customs (Caus",
-    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EC%9B%90%EC%"
-   ]
+   "count": 104,
+   "errors": []
   },
   "wanted": {
    "count": 0,
@@ -39,17 +33,18 @@
    ]
   },
   "linkedin": {
-   "count": 60,
+   "count": 28,
    "errors": [
-    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 95,
+   "count": 96,
    "errors": []
   },
   "work24": {
-   "count": 122,
+   "count": 123,
    "errors": []
   },
   "bzpp": {
@@ -120,11 +115,11 @@
    ],
    "notify": false,
    "categories": [
-    "관세사무원",
-    "통관",
     "무역사무원",
-    "FTA",
-    "수출입"
+    "통관",
+    "수출입",
+    "해외영업지원",
+    "무역중개인"
    ],
    "pick": null
   },
