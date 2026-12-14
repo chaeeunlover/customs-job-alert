@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 15:17",
+ "updated": "2026-12-14 15:21",
  "today": "2026-12-14",
  "sources": {
   "saramin": "사람인",
@@ -12,7 +12,7 @@
  },
  "report": {
   "saramin": {
-   "count": 280,
+   "count": 284,
    "errors": []
   },
   "jobkorea": {
@@ -24,15 +24,17 @@
    "errors": []
   },
   "wanted": {
-   "count": 2,
-   "errors": []
-  },
-  "linkedin": {
    "count": 0,
    "errors": [
-    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "관세: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%EA%B4%80%EC%84%B8&tab=p",
+    "통관: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%ED%86%B5%EA%B4%80&tab=p",
+    "Trade Compliance: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=Trade%20Compliance&tab=p"
+   ]
+  },
+  "linkedin": {
+   "count": 40,
+   "errors": [
     "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
@@ -4550,6 +4552,38 @@
    "career": "경력무관",
    "deadline": "2027-01-13",
    "deadline_text": "01/13(수)",
+   "tag": "기업",
+   "level": "related",
+   "first_seen": "2026-12-14",
+   "also": [],
+   "notify": false
+  },
+  {
+   "id": "saramin:55834237",
+   "source": "saramin",
+   "title": "[셀디랩] 이커머스 SCM 생산MD 경력직 모집",
+   "company": "(주)셀디랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55834237",
+   "location": "서울 강서구",
+   "career": "경력2년↑",
+   "deadline": "2026-12-31",
+   "deadline_text": "12/31(목)",
+   "tag": "기업",
+   "level": "related",
+   "first_seen": "2026-12-14",
+   "also": [],
+   "notify": false
+  },
+  {
+   "id": "jobkorea:50421702",
+   "source": "jobkorea",
+   "title": "[신입] 오토박스코리아 [온라인 MD, 수출입 관리]",
+   "company": "㈜오토박스코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50421702",
+   "location": "경기 용인시",
+   "career": "퇴직금",
+   "deadline": "2026-12-24",
+   "deadline_text": "12/24",
    "tag": "기업",
    "level": "related",
    "first_seen": "2026-12-14",
