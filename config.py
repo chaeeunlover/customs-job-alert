@@ -45,6 +45,41 @@ REGIONS = [
 # 회사명/제목에 이 단어가 있으면 '관세법인' 태그
 FIRM_TERMS = ["관세법인", "관세사무소", "관세사사무소", "합동관세", "관세 법인", "customs firm"]
 
+# ---- ⭐ 추천 공고 ----
+# 아래 회사(회사명 기준)이면서 근무지가 PICK_REGIONS 안이면 ⭐ 추천으로 표시하고 먼저 알려줌.
+# 목록에 없는 좋은 회사가 보이면 여기에 이름만 추가하면 됩니다.
+PICK_REGIONS = ["서울", "인천", "seoul", "incheon"]
+PICK_COMPANIES = {
+    "대기업": [
+        "삼성", "현대", "기아", "lg", "엘지", "sk", "에스케이", "롯데", "포스코", "posco", "한화", "cj", "씨제이",
+        "gs", "두산", "hd한국조선", "hd현대", "효성", "신세계", "이마트", "아모레", "대한항공", "한진", "아시아나",
+        "쿠팡", "coupang", "네이버", "naver", "카카오", "셀트리온", "삼양", "농심", "오리온", "ls", "코오롱",
+        "한국지엠", "르노코리아", "kt", "hl", "한국타이어", "하이브", "무신사", "컬리", "올리브영",
+        "고려아연", "영풍", "대상", "오뚜기", "동원", "하림", "빙그레", "한샘", "현대글로비스", "판토스",
+    ],
+    "외국계": [
+        "amazon", "아마존", "apple", "애플", "google", "구글", "microsoft", "마이크로소프트", "bose", "thermo",
+        "써모피셔", "asml", "에이에스엠엘", "keysight", "키사이트", "hitachi", "히타치", "merck", "머크", "bms",
+        "pfizer", "화이자", "dhl", "디에이치엘", "fedex", "페덱스", "ups", "johnson", "존슨", "alibaba",
+        "general motors", "gm", "bmw", "mercedes", "벤츠", "tesla", "테슬라", "nike", "나이키", "intel", "인텔",
+        "applied materials", "어플라이드", "lam research", "램리서치", "kla", "tokyo electron", "도쿄일렉트론",
+        "siemens", "지멘스", "abb", "bosch", "보쉬", "basf", "바스프", "3m", "honeywell", "허니웰", "ge",
+        "philips", "필립스", "sony", "소니", "lvmh", "loreal", "로레알", "unilever", "유니레버", "p&g",
+        "nestle", "네슬레", "ikea", "이케아", "costco", "코스트코", "starbucks", "novartis", "노바티스",
+        "roche", "로슈", "sanofi", "사노피", "astrazeneca", "아스트라제네카", "gsk", "abbott", "애보트",
+        "medtronic", "메드트로닉", "volvo", "볼보", "maersk", "머스크", "kuehne", "퀴네", "expeditors",
+        "db schenker", "쉥커", "nvidia", "엔비디아", "qualcomm", "퀄컴", "micron", "마이크론", "dell", "hp",
+        "외국계",
+    ],
+    "Big4 관세법인": [
+        "딜로이트", "deloitte", "안진", "삼일", "pwc", "삼정", "kpmg", "한영", "ey", "ernst",
+    ],
+    "공공기관": [
+        "관세청", "무역협회", "kita", "kotra", "코트라", "무역보험", "관세평가분류원", "관세무역개발원",
+        "공사", "공단", "진흥원",
+    ],
+}
+
 # 외국계로 표시할 출처
 FOREIGN_SOURCES = {"linkedin", "peoplenjob"}
 

@@ -70,6 +70,33 @@ def level_of(job: dict) -> str | None:
     return None
 
 
+def _has_name(text: str, terms: list[str]) -> bool:
+    """회사명 매칭. 'sk', 'lg' 같은 영문 약어는 앞뒤가 영문자가 아닐 때만 (SK하이닉스 O, Desk X)."""
+    low = text.lower()
+    for t in terms:
+        t = t.lower()
+        if re.fullmatch(r"[a-z0-9&. ]+", t):
+            if re.search(rf"(?<![a-z]){re.escape(t)}(?![a-z])", low):
+                return True
+        elif t in low:
+            return True
+    return False
+
+
+def pick_of(job: dict) -> str | None:
+    """⭐ 추천 사유(대기업/외국계/Big4 관세법인/공공기관). 근무지가 서울·인천이 아니면 None."""
+    loc = job.get("location") or ""
+    if not _has_term(loc, config.PICK_REGIONS):
+        return None
+    company = "" if (job.get("company") or "").startswith("헤드헌팅") else job.get("company") or ""
+    for reason, names in config.PICK_COMPANIES.items():
+        if company and _has_name(company, names):
+            return reason
+    if "외국계" in job["title"]:  # 헤드헌팅 공고는 회사명이 없어서 제목으로 판단
+        return "외국계"
+    return None
+
+
 def should_notify(job: dict) -> bool:
     if job.get("level") != "core":
         return False
@@ -158,6 +185,8 @@ def job_message(job: dict, header: str) -> str:
     else:
         due = f"⏰ {job.get('deadline_text') or '마감일 공고 확인'}"
     meta = " · ".join(x for x in [job.get("location"), job.get("career")] if x)
+    if job.get("pick"):
+        header = f"⭐ {header.lstrip('🔔⏰ ')} · 추천({job['pick']})"
     lines = [
         f"{header} [{sources.SOURCE_LABELS[job['source']]}]",
         "",
@@ -174,7 +203,7 @@ def summary_message(jobs: list[dict], header: str) -> str:
     lines = [f"{header} {len(jobs)}건", ""]
     shown = 0
     for j in jobs:
-        line = f"• {j['company'][:12]} - {j['title'][:24]}"
+        line = f"{'⭐' if j.get('pick') else '•'} {j['company'][:12]} - {j['title'][:24]}"
         if len("\n".join(lines + [line])) > 170:
             break
         lines.append(line)
@@ -202,7 +231,7 @@ def render_dashboard(state: dict, report: dict) -> None:
     for j in state["jobs"].values():
         jobs.append({k: j.get(k) for k in [
             "id", "source", "title", "company", "url", "location", "career", "deadline",
-            "deadline_text", "tag", "level", "first_seen", "also", "notify", "categories"]})
+            "deadline_text", "tag", "level", "first_seen", "also", "notify", "categories", "pick"]})
     payload = {
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "today": now.date().isoformat(),
@@ -296,10 +325,11 @@ def main() -> None:
     new_jobs = [j for j in new_jobs if j["id"] in state["jobs"]]
     for job in state["jobs"].values():
         job["notify"] = should_notify(job)
+        job["pick"] = pick_of(job)
 
     to_notify = [j for j in new_jobs if j["notify"]]
-    to_notify.sort(key=lambda j: (j["tag"] != "기업", j.get("deadline") or "9999"))
-    print(f"[신규] {len(new_jobs)}건 (알림 대상 {len(to_notify)}건)")
+    to_notify.sort(key=lambda j: (not j["pick"], j["tag"] != "기업", j.get("deadline") or "9999"))
+    print(f"[신규] {len(new_jobs)}건 (알림 대상 {len(to_notify)}건, ⭐ 추천 {sum(bool(j['pick']) for j in to_notify)}건)")
 
     # 마감 임박 리마인드
     reminders = []

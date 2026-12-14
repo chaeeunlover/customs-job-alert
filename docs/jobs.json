@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 15:53",
+ "updated": "2026-12-14 16:25",
  "today": "2026-12-14",
  "sources": {
   "saramin": "사람인",
@@ -13,15 +13,15 @@
  },
  "report": {
   "saramin": {
-   "count": 284,
+   "count": 285,
    "errors": []
   },
   "jobkorea": {
-   "count": 116,
+   "count": 117,
    "errors": []
   },
   "peoplenjob": {
-   "count": 106,
+   "count": 105,
    "errors": []
   },
   "wanted": {
@@ -29,7 +29,7 @@
    "errors": []
   },
   "linkedin": {
-   "count": 69,
+   "count": 68,
    "errors": []
   },
   "incruit": {
@@ -76,7 +76,8 @@
     "관세사무원",
     "관세사",
     "관세법인"
-   ]
+   ],
+   "pick": "대기업"
   },
   {
    "id": "saramin:55803101",
@@ -112,7 +113,8 @@
     "무역사무원",
     "FTA",
     "수출입"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "saramin:55768811",
@@ -146,7 +148,8 @@
     "관세사",
     "관세사",
     "회계법인"
-   ]
+   ],
+   "pick": "Big4 관세법인"
   },
   {
    "id": "saramin:55657061",
@@ -185,7 +188,8 @@
     "재무",
     "바이오",
     "생명공학"
-   ]
+   ],
+   "pick": "외국계"
   },
   {
    "id": "jobkorea:50418228",
@@ -205,7 +209,8 @@
    "categories": [
     "물류·운송·배송",
     "관세사"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "jobkorea:50518182",
@@ -232,7 +237,8 @@
     "세무담당자",
     "관세사",
     "무역사무원"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "jobkorea:50178664",
@@ -261,7 +267,8 @@
    "categories": [
     "생활화학·화장품",
     "재무담당자"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "jobkorea:50458068",
@@ -288,7 +295,8 @@
     "경영·비즈니스기획",
     "회계담당자",
     "무역사무원"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "peoplenjob:6308481",
@@ -305,7 +313,8 @@
    "first_seen": "2026-12-14",
    "also": [],
    "notify": true,
-   "categories": []
+   "categories": [],
+   "pick": "외국계"
   },
   {
    "id": "wanted:381091",
@@ -331,7 +340,8 @@
     }
    ],
    "notify": true,
-   "categories": []
+   "categories": [],
+   "pick": "외국계"
   },
   {
    "id": "linkedin:4494628203",
@@ -348,7 +358,8 @@
    "first_seen": "2026-12-14",
    "also": [],
    "notify": true,
-   "categories": []
+   "categories": [],
+   "pick": "외국계"
   },
   {
    "id": "linkedin:4500256852",
@@ -370,7 +381,8 @@
     }
    ],
    "notify": true,
-   "categories": []
+   "categories": [],
+   "pick": "외국계"
   },
   {
    "id": "linkedin:4485567098",
@@ -387,7 +399,8 @@
    "first_seen": "2026-12-14",
    "also": [],
    "notify": true,
-   "categories": []
+   "categories": [],
+   "pick": null
   },
   {
    "id": "linkedin:4486947773",
@@ -404,7 +417,8 @@
    "first_seen": "2026-12-14",
    "also": [],
    "notify": true,
-   "categories": []
+   "categories": [],
+   "pick": "외국계"
   },
   {
    "id": "linkedin:4492906722",
@@ -421,7 +435,8 @@
    "first_seen": "2026-12-14",
    "also": [],
    "notify": true,
-   "categories": []
+   "categories": [],
+   "pick": "외국계"
   },
   {
    "id": "incruit:2612120000001",
@@ -449,7 +464,8 @@
     "무역사무,",
     "운송·물류,",
     "해외영업"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "work24:55729835",
@@ -466,7 +482,8 @@
    "first_seen": "2026-12-14",
    "also": [],
    "notify": true,
-   "categories": []
+   "categories": [],
+   "pick": null
   },
   {
    "id": "saramin:55832805",
@@ -494,7 +511,8 @@
     "통관",
     "무역사무원",
     "FTA"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "saramin:55827207",
@@ -517,7 +535,8 @@
     "무역사무원",
     "수출입",
     "국제무역사"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "bzpp:BR261210A00046",
@@ -547,7 +566,8 @@
     "과장",
     "차장",
     "부장"
-   ]
+   ],
+   "pick": "외국계"
   },
   {
    "id": "bzpp:BR261208A00460",
@@ -569,7 +589,8 @@
     "통관",
     "관세사",
     "원산지 관리사"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "bzpp:BR261201A00034",
@@ -609,7 +630,8 @@
     "영어",
     "자동차",
     "물류관리사"
-   ]
+   ],
+   "pick": null
   },
   {
    "id": "bzpp:BR260915A00045",
@@ -632,7 +654,8 @@
     "무역",
     "FTA",
     "관세사"
-   ]
+   ],
+   "pick": "대기업"
   },
   {
    "id": "bzpp:BR260730A00333",
@@ -657,7 +680,8 @@
     "무역규제",
     "FTA",
     "관세사"
-   ]
+   ],
+   "pick": "외국계"
   },
   {
    "id": "bzpp:BR261126A00189",
@@ -681,7 +705,8 @@
     "Supply Chain",
     "Import Export",
     "Pharmaceuticals"
-   ]
+   ],
+   "pick": "외국계"
   },
   {
    "id": "bzpp:BR260922A00293",
@@ -704,7 +729,8 @@
     "license applications",
     "import authorization",
     "regulatory requirements"
-   ]
+   ],
+   "pick": "외국계"
   },
   {
    "id": "bzpp:BR260827A00227",
@@ -727,7 +753,8 @@
     "Trade Compliance",
     "bonded factory",
     "customs declarations"
-   ]
+   ],
+   "pick": null
   }
  ]
 }

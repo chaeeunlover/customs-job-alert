@@ -60,6 +60,11 @@
   .pill.new { background: var(--blue); color: #fff; }
   .pill.firm { background: #f3efff; color: #6d28d9; }
   .pill.hh { background: var(--bg); color: var(--sub); }
+  .pill.pick { background: #fff7e0; color: #b45309; }
+  .item.pick { background: #fffcf3; }
+  .item.pick:hover { background: #fff8e6; }
+  .tab.star em { color: #d97706; }
+  .note { font-size: 12px; color: var(--mute); margin-top: 10px; }
   .title { font-size: 17px; font-weight: 700; margin: 5px 0 6px; line-height: 1.4; letter-spacing: -0.3px; }
   .item:hover .title { text-decoration: underline; }
   .meta { font-size: 13px; color: var(--sub); }
@@ -98,6 +103,7 @@
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2457f5" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
   </label>
   <div class="summary" id="summary"></div>
+  <div class="note">⭐ 추천: 대기업·외국계·Big4 관세법인·공공기관이면서 서울·인천 근무인 공고</div>
 </div>
 
 <div class="bar"><div class="wrap" id="tabs"></div></div>
@@ -130,12 +136,12 @@ const initial = n => (n || "?").replace(/\(주\)|㈜|주식회사|\(유\)|\s/g, 
 const jobs = DATA.jobs.filter(j => dday(j.deadline) === null || dday(j.deadline) >= 0);
 document.getElementById("updated").textContent = DATA.updated + " 업데이트";
 document.getElementById("summary").innerHTML = [
-  [jobs.length, "진행 중 공고"], [jobs.filter(isNew).length, "최근 3일 신규"],
+  [jobs.length, "진행 중 공고"], [jobs.filter(j => j.pick).length, "⭐ 추천"], [jobs.filter(isNew).length, "최근 3일 신규"],
   [jobs.filter(j => { const d = dday(j.deadline); return d !== null && d <= 7; }).length, "1주 내 마감"],
 ].map(([n, l]) => `<div><b>${n}</b>${l}</div>`).join("");
 
-const TABS = [["all", "전체 공고"], ["기업", "기업"], ["관세법인", "관세법인"], ["헤드헌팅", "헤드헌팅"], ["new", "신규"]];
-const inTab = (j, t) => t === "all" || (t === "new" ? isNew(j) : kind(j) === t);
+const TABS = [["all", "전체 공고"], ["pick", "⭐ 추천"], ["기업", "기업"], ["관세법인", "관세법인"], ["헤드헌팅", "헤드헌팅"], ["new", "신규"]];
+const inTab = (j, t) => t === "all" || (t === "new" ? isNew(j) : t === "pick" ? !!j.pick : kind(j) === t);
 const srcSel = document.getElementById("src");
 srcSel.innerHTML = [["all", "모든 사이트"], ...Object.entries(DATA.sources)].map(([v, l]) => `<option value="${v}">${l}</option>`).join("");
 srcSel.onchange = e => { S.src = e.target.value; render(); };
@@ -147,7 +153,7 @@ function render() {
     (!q || (j.title + " " + j.company + " " + (j.location || "") + " " + (j.categories || []).join(" ")).toLowerCase().includes(q)));
 
   document.getElementById("tabs").innerHTML = TABS.map(([v, l]) =>
-    `<button class="tab ${S.tab === v ? "on" : ""}" data-v="${v}">${l}<em>${base.filter(j => inTab(j, v)).length}</em></button>`).join("");
+    `<button class="tab ${S.tab === v ? "on" : ""} ${v === "pick" ? "star" : ""}" data-v="${v}">${l}<em>${base.filter(j => inTab(j, v)).length}</em></button>`).join("");
   document.getElementById("sort").innerHTML = [["deadline", "마감순"], ["recent", "등록순"]].map(([v, l]) =>
     `<a class="${S.sort === v ? "on" : ""}" data-v="${v}">${l}</a>`).join("");
 
@@ -167,10 +173,11 @@ function render() {
       ...others.map(a => `<a href="${esc(a.url)}">${esc(DATA.sources[a.source])}</a>`)].join(" · ");
     const tags = (j.categories || []).slice(0, 5).map(t => `<span>#${esc(t)}</span>`).join("");
     const meta = [j.career, j.location].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join("");
-    return `<div class="item" data-url="${esc(j.url)}">
+    return `<div class="item ${j.pick ? "pick" : ""}" data-url="${esc(j.url)}">
       <div class="mark ${k === "관세법인" ? "firm" : k === "헤드헌팅" ? "hh" : ""}">${k === "헤드헌팅" ? "HH" : esc(initial(j.company))}</div>
       <div>
         <div class="company">${esc(isHH(j) ? "회사 비공개" : j.company)}
+          ${j.pick ? `<span class="pill pick">⭐ ${esc(j.pick)}</span>` : ""}
           ${k !== "기업" ? `<span class="pill ${k === "관세법인" ? "firm" : "hh"}">${k}</span>` : ""}
           ${isNew(j) ? '<span class="pill new">NEW</span>' : ""}</div>
         <div class="title">${esc(j.title)}</div>

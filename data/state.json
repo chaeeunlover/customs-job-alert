@@ -33,7 +33,8 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612110001883&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": "대기업"
   },
   "saramin:55803101": {
    "id": "saramin:55803101",
@@ -71,7 +72,8 @@
      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040000156"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "saramin:55768811": {
    "id": "saramin:55768811",
@@ -107,7 +109,8 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261207A00170"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": "Big4 관세법인"
   },
   "saramin:55657061": {
    "id": "saramin:55657061",
@@ -148,7 +151,8 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261116A00406"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "jobkorea:50418228": {
    "id": "jobkorea:50418228",
@@ -170,7 +174,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "jobkorea:50518182": {
    "id": "jobkorea:50518182",
@@ -199,7 +204,8 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52081751&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "jobkorea:50178664": {
    "id": "jobkorea:50178664",
@@ -230,7 +236,8 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261103A00098"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "jobkorea:50458068": {
    "id": "jobkorea:50458068",
@@ -259,7 +266,8 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52028998&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "peoplenjob:6308481": {
    "id": "peoplenjob:6308481",
@@ -278,7 +286,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "wanted:381091": {
    "id": "wanted:381091",
@@ -306,7 +315,8 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR260814A00253"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "linkedin:4494628203": {
    "id": "linkedin:4494628203",
@@ -325,7 +335,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "linkedin:4500256852": {
    "id": "linkedin:4500256852",
@@ -349,7 +360,8 @@
      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100000278"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "linkedin:4485567098": {
    "id": "linkedin:4485567098",
@@ -368,7 +380,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "linkedin:4486947773": {
    "id": "linkedin:4486947773",
@@ -387,7 +400,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "linkedin:4492906722": {
    "id": "linkedin:4492906722",
@@ -406,7 +420,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "incruit:2612120000001": {
    "id": "incruit:2612120000001",
@@ -436,7 +451,8 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52093656&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "work24:55729835": {
    "id": "work24:55729835",
@@ -455,7 +471,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "saramin:55832805": {
    "id": "saramin:55832805",
@@ -485,7 +502,8 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55817643&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "saramin:55827207": {
    "id": "saramin:55827207",
@@ -510,7 +528,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "bzpp:BR261210A00046": {
    "id": "bzpp:BR261210A00046",
@@ -542,7 +561,8 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "bzpp:BR261208A00460": {
    "id": "bzpp:BR261208A00460",
@@ -566,7 +586,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "bzpp:BR261201A00034": {
    "id": "bzpp:BR261201A00034",
@@ -608,7 +629,8 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261117A00220"
     }
    ],
-   "notify": true
+   "notify": true,
+   "pick": null
   },
   "bzpp:BR260915A00045": {
    "id": "bzpp:BR260915A00045",
@@ -633,7 +655,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": "대기업"
   },
   "bzpp:BR260730A00333": {
    "id": "bzpp:BR260730A00333",
@@ -660,7 +683,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "bzpp:BR261126A00189": {
    "id": "bzpp:BR261126A00189",
@@ -686,7 +710,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "bzpp:BR260922A00293": {
    "id": "bzpp:BR260922A00293",
@@ -711,7 +736,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": "외국계"
   },
   "bzpp:BR260827A00227": {
    "id": "bzpp:BR260827A00227",
@@ -736,7 +762,8 @@
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "pick": null
   }
  },
  "archived": []
