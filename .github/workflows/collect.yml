@@ -35,22 +35,9 @@ jobs:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
           KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
           KAKAO_TOKENS: ${{ secrets.KAKAO_TOKENS }}
-          KAKAO_TOKENS_OUT: ${{ runner.temp }}/kakao_tokens.json
+          KAKAO_ENC_KEY: ${{ secrets.KAKAO_ENC_KEY }} # data/kakao_tokens.enc 를 여는 키 (토큰 갱신도 이 파일에 저장)
           DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python main.py
-
-      - name: 갱신된 카카오 토큰 저장
-        env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
-        run: |
-          f="$RUNNER_TEMP/kakao_tokens.json"
-          if [ -f "$f" ]; then
-            if [ -n "$GH_TOKEN" ]; then
-              gh secret set KAKAO_TOKENS --repo "$GITHUB_REPOSITORY" < "$f" && echo "KAKAO_TOKENS 갱신 완료"
-            else
-              echo "::warning::카카오 토큰이 갱신됐지만 GH_PAT 시크릿이 없어 저장하지 못했습니다. README의 GH_PAT 설정을 확인하세요."
-            fi
-          fi
 
       - name: 수집 결과 저장
         run: |
