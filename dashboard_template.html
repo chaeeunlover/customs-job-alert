@@ -6,141 +6,197 @@
 <title>관세 채용공고 모아보기</title>
 <style>
   :root {
-    --bg: #f5f6f8; --card: #fff; --ink: #191f28; --sub: #6b7684; --line: #e5e8eb;
-    --brand: #1b3a8c; --brand-soft: #e8eefc; --firm: #6b4fbb; --firm-soft: #f1ecfc;
-    --hot: #e5484d; --warn: #d97706; --ok: #16a34a; --new: #0ea5e9;
+    --blue: #2457f5; --blue-soft: #eef3ff; --ink: #111827; --sub: #6b7280; --mute: #9ca3af;
+    --line: #e5e7eb; --bg: #f7f8fa; --red: #ef4444; --orange: #f59e0b;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
+  body { margin: 0; background: #fff; color: var(--ink); -webkit-font-smoothing: antialiased;
     font-family: Pretendard, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
-  header { background: var(--brand); color: #fff; padding: 20px 16px 16px; }
-  header h1 { margin: 0; font-size: 20px; letter-spacing: -0.3px; }
-  header p { margin: 6px 0 0; font-size: 13px; opacity: .85; }
-  .stats { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
-  .stat { background: rgba(255,255,255,.14); border-radius: 10px; padding: 8px 12px; font-size: 12px; }
-  .stat b { display: block; font-size: 18px; }
-  .controls { position: sticky; top: 0; z-index: 5; background: var(--bg); padding: 12px 16px 8px;
-    border-bottom: 1px solid var(--line); }
-  input[type=search] { width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px;
-    font-size: 15px; background: #fff; }
-  .chips { display: flex; gap: 6px; margin-top: 8px; overflow-x: auto; padding-bottom: 2px; }
-  .chip { flex: none; border: 1px solid var(--line); background: #fff; color: var(--sub); border-radius: 999px;
-    padding: 6px 12px; font-size: 13px; cursor: pointer; white-space: nowrap; }
-  .chip.on { background: var(--ink); border-color: var(--ink); color: #fff; }
-  main { max-width: 860px; margin: 0 auto; padding: 12px 16px 40px; }
-  .count { font-size: 13px; color: var(--sub); margin: 4px 2px 10px; }
-  .job { display: block; background: var(--card); border-radius: 14px; padding: 14px 14px 12px; margin-bottom: 10px;
-    text-decoration: none; color: inherit; border: 1px solid transparent; }
-  .job:hover { border-color: var(--brand); }
-  .job { cursor: pointer; }
-  .go { display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 600; color: var(--brand); text-decoration: none; }
-  .row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-  .badge { font-size: 11px; font-weight: 600; padding: 3px 7px; border-radius: 6px; }
-  .b-company { background: var(--brand-soft); color: var(--brand); }
-  .b-firm { background: var(--firm-soft); color: var(--firm); }
-  .b-src { background: #f2f4f6; color: var(--sub); }
-  .b-new { background: var(--new); color: #fff; }
-  .dday { margin-left: auto; font-size: 13px; font-weight: 700; color: var(--sub); }
-  .dday.hot { color: var(--hot); } .dday.warn { color: var(--warn); }
-  .title { font-size: 16px; font-weight: 700; margin: 8px 0 4px; line-height: 1.4; letter-spacing: -0.2px; }
-  .company { font-size: 14px; color: var(--ink); }
-  .meta { font-size: 13px; color: var(--sub); margin-top: 4px; }
-  .also { font-size: 12px; color: var(--sub); margin-top: 6px; }
-  .also a { color: var(--brand); margin-right: 8px; }
-  .empty { text-align: center; color: var(--sub); padding: 40px 0; }
-  footer { text-align: center; font-size: 12px; color: var(--sub); padding: 10px 16px 30px; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  /* 상단 바 */
+  .gnb { border-bottom: 1px solid var(--line); background: #fff; }
+  .gnb .wrap { display: flex; align-items: center; height: 64px; gap: 10px; }
+  .logo { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 800; letter-spacing: -0.5px; }
+  .logo i { width: 22px; height: 22px; border-radius: 6px; background: var(--blue); display: inline-block; position: relative; }
+  .logo i::after { content: ""; position: absolute; left: 6px; top: 6px; width: 10px; height: 10px; border-radius: 2px; background: #fff; }
+  .logo b { color: var(--blue); }
+  .updated { margin-left: auto; font-size: 13px; color: var(--mute); }
+
+  /* 검색 */
+  .hero { padding: 28px 0 8px; }
+  .search { display: flex; align-items: center; border: 2px solid var(--blue); border-radius: 12px; padding: 0 16px; height: 52px; background: #fff; }
+  .search input { flex: 1; border: 0; outline: 0; font-size: 16px; font-family: inherit; background: transparent; }
+  .search svg { flex: none; }
+  .summary { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+  .summary div { background: var(--bg); border-radius: 10px; padding: 10px 14px; font-size: 13px; color: var(--sub); }
+  .summary b { color: var(--ink); font-size: 16px; margin-right: 4px; }
+
+  /* 탭 + 정렬 */
+  .bar { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid var(--line); margin-top: 18px; }
+  .bar .wrap { display: flex; align-items: center; gap: 4px; overflow-x: auto; }
+  .tab { flex: none; padding: 14px 12px 12px; font-size: 15px; color: var(--sub); border-bottom: 2px solid transparent; cursor: pointer; background: none; border-top: 0; border-left: 0; border-right: 0; font-family: inherit; }
+  .tab.on { color: var(--ink); font-weight: 700; border-bottom-color: var(--blue); }
+  .tab em { font-style: normal; color: var(--blue); font-weight: 700; margin-left: 3px; font-size: 13px; }
+  .tools { display: flex; align-items: center; justify-content: space-between; padding: 14px 0 6px; gap: 10px; flex-wrap: wrap; }
+  .count { font-size: 14px; color: var(--sub); }
+  .count b { color: var(--blue); }
+  .right { display: flex; align-items: center; gap: 12px; }
+  .sort a { font-size: 13px; color: var(--mute); cursor: pointer; margin-left: 10px; }
+  .sort a.on { color: var(--ink); font-weight: 700; }
+  select { font-family: inherit; font-size: 13px; padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: #fff; }
+
+  /* 공고 목록 */
+  .list { border-top: 1px solid var(--ink); }
+  .item { display: grid; grid-template-columns: 56px 1fr 190px; gap: 18px; padding: 22px 8px; border-bottom: 1px solid var(--line); cursor: pointer; align-items: center; }
+  .item:hover { background: #fafbff; }
+  .mark { width: 56px; height: 56px; border-radius: 12px; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 18px; color: var(--blue); background: var(--blue-soft); }
+  .mark.firm { color: #6d28d9; background: #f3efff; }
+  .mark.hh { color: var(--sub); background: var(--bg); }
+  .company { font-size: 14px; color: var(--blue); font-weight: 600; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .pill { font-size: 11px; font-weight: 700; padding: 2px 6px; border-radius: 4px; }
+  .pill.new { background: var(--blue); color: #fff; }
+  .pill.firm { background: #f3efff; color: #6d28d9; }
+  .pill.hh { background: var(--bg); color: var(--sub); }
+  .title { font-size: 17px; font-weight: 700; margin: 5px 0 6px; line-height: 1.4; letter-spacing: -0.3px; }
+  .item:hover .title { text-decoration: underline; }
+  .meta { font-size: 13px; color: var(--sub); }
+  .meta span + span::before { content: "·"; margin: 0 6px; color: var(--line); }
+  .tags { margin-top: 6px; font-size: 12px; color: var(--mute); }
+  .tags span { margin-right: 6px; }
+  .side { text-align: right; font-size: 13px; color: var(--sub); }
+  .due { font-size: 14px; color: var(--ink); font-weight: 600; }
+  .dday { display: inline-block; margin-left: 6px; font-weight: 700; color: var(--sub); }
+  .dday.hot { color: var(--red); } .dday.warn { color: var(--orange); }
+  .src { margin-top: 8px; }
+  .src a { color: var(--blue); }
+  .src a:hover { text-decoration: underline; }
+  .empty { text-align: center; color: var(--sub); padding: 60px 0; }
+  footer { text-align: center; font-size: 12px; color: var(--mute); padding: 30px 20px 50px; }
+
+  @media (max-width: 720px) {
+    .wrap { padding: 0 16px; }
+    .item { grid-template-columns: 44px 1fr; gap: 12px; padding: 18px 4px; align-items: start; }
+    .mark { width: 44px; height: 44px; font-size: 15px; border-radius: 10px; }
+    .side { grid-column: 2; text-align: left; margin-top: -6px; }
+    .src { margin-top: 4px; }
+    .title { font-size: 16px; }
+  }
 </style>
 </head>
 <body>
-<header>
-  <h1>관세 채용공고 모아보기</h1>
-  <p id="updated"></p>
-  <div class="stats" id="stats"></div>
-</header>
-<div class="controls">
-  <input type="search" id="q" placeholder="회사명, 직무 검색 (예: FTA, 삼성, Trade Compliance)">
-  <div class="chips" id="tagChips"></div>
-  <div class="chips" id="srcChips"></div>
+<div class="gnb"><div class="wrap">
+  <a class="logo" href="#"><i></i>관세<b>Jobs</b></a>
+  <span class="updated" id="updated"></span>
+</div></div>
+
+<div class="wrap hero">
+  <label class="search">
+    <input type="search" id="q" placeholder="회사명, 직무로 검색해 보세요 (예: FTA, 삼성, Trade Compliance)">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2457f5" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+  </label>
+  <div class="summary" id="summary"></div>
 </div>
-<main>
-  <div class="count" id="count"></div>
-  <div id="list"></div>
-</main>
+
+<div class="bar"><div class="wrap" id="tabs"></div></div>
+
+<div class="wrap">
+  <div class="tools">
+    <div class="count" id="count"></div>
+    <div class="right">
+      <select id="src" aria-label="사이트"></select>
+      <div class="sort" id="sort"></div>
+    </div>
+  </div>
+  <div class="list" id="list"></div>
+</div>
 <footer id="footer"></footer>
+
 <script>
 const DATA = /*__DATA__*/null;
-const S = { tag: "notify", src: "all", sort: "deadline", q: "" };
+const S = { tab: "all", src: "all", sort: "deadline", q: "" };
 const today = new Date(DATA.today + "T00:00:00");
 const dday = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
 const isNew = j => (today - new Date(j.first_seen + "T00:00:00")) / 86400000 <= 2;
+const isHH = j => (j.company || "").startsWith("헤드헌팅");
+const kind = j => isHH(j) ? "헤드헌팅" : j.tag;
 const esc = s => (s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const WD = "일월화수목금토";
+const dueText = d => { const x = new Date(d + "T00:00:00"); return `~ ${String(x.getMonth()+1).padStart(2,"0")}.${String(x.getDate()).padStart(2,"0")} (${WD[x.getDay()]})`; };
+const initial = n => (n || "?").replace(/\(주\)|㈜|주식회사|\(유\)|\s/g, "").slice(0, 2).toUpperCase();
 
-document.getElementById("updated").textContent = "마지막 업데이트 " + DATA.updated + " · 하루 3번 자동 갱신";
-const jobs = DATA.jobs;
-const stat = (n, l) => `<div class="stat"><b>${n}</b>${l}</div>`;
-document.getElementById("stats").innerHTML =
-  stat(jobs.filter(j => j.notify).length, "알림 대상") +
-  stat(jobs.filter(j => j.tag === "기업").length, "기업") +
-  stat(jobs.filter(j => j.tag === "관세법인").length, "관세법인") +
-  stat(jobs.filter(isNew).length, "최근 3일 신규");
+const jobs = DATA.jobs.filter(j => dday(j.deadline) === null || dday(j.deadline) >= 0);
+document.getElementById("updated").textContent = DATA.updated + " 업데이트";
+document.getElementById("summary").innerHTML = [
+  [jobs.length, "진행 중 공고"], [jobs.filter(isNew).length, "최근 3일 신규"],
+  [jobs.filter(j => { const d = dday(j.deadline); return d !== null && d <= 7; }).length, "1주 내 마감"],
+].map(([n, l]) => `<div><b>${n}</b>${l}</div>`).join("");
 
-function chips(el, items, key) {
-  el.innerHTML = items.map(([v, l]) => `<button class="chip ${S[key] === v ? "on" : ""}" data-v="${v}">${l}</button>`).join("");
-  el.onclick = e => { const v = e.target.dataset.v; if (!v) return; S[key] = v; render(); };
-}
+const TABS = [["all", "전체 공고"], ["기업", "기업"], ["관세법인", "관세법인"], ["헤드헌팅", "헤드헌팅"], ["new", "신규"]];
+const inTab = (j, t) => t === "all" || (t === "new" ? isNew(j) : kind(j) === t);
+const srcSel = document.getElementById("src");
+srcSel.innerHTML = [["all", "모든 사이트"], ...Object.entries(DATA.sources)].map(([v, l]) => `<option value="${v}">${l}</option>`).join("");
+srcSel.onchange = e => { S.src = e.target.value; render(); };
 
 function render() {
-  chips(document.getElementById("tagChips"), [
-    ["notify", "⭐ 알림 대상"], ["all", "전체"], ["기업", "기업"], ["관세법인", "관세법인"], ["new", "🆕 신규"],
-    ["sort:deadline", (S.sort === "deadline" ? "✓ " : "") + "마감 임박순"], ["sort:recent", (S.sort === "recent" ? "✓ " : "") + "최신순"],
-  ], "tag");
-  if (S.tag.startsWith("sort:")) { S.sort = S.tag.slice(5); S.tag = S._lastTag || "notify"; return render(); }
-  S._lastTag = S.tag;
-  chips(document.getElementById("srcChips"), [["all", "모든 사이트"], ...Object.entries(DATA.sources)], "src");
-
   const q = S.q.trim().toLowerCase();
-  let list = jobs.filter(j =>
-    (S.tag === "all" || (S.tag === "notify" ? j.notify : S.tag === "new" ? isNew(j) : j.tag === S.tag)) &&
+  const base = jobs.filter(j =>
     (S.src === "all" || j.source === S.src || (j.also || []).some(a => a.source === S.src)) &&
-    (!q || (j.title + " " + j.company + " " + (j.location || "")).toLowerCase().includes(q)) &&
-    (dday(j.deadline) === null || dday(j.deadline) >= 0));
+    (!q || (j.title + " " + j.company + " " + (j.location || "") + " " + (j.categories || []).join(" ")).toLowerCase().includes(q)));
+
+  document.getElementById("tabs").innerHTML = TABS.map(([v, l]) =>
+    `<button class="tab ${S.tab === v ? "on" : ""}" data-v="${v}">${l}<em>${base.filter(j => inTab(j, v)).length}</em></button>`).join("");
+  document.getElementById("sort").innerHTML = [["deadline", "마감순"], ["recent", "등록순"]].map(([v, l]) =>
+    `<a class="${S.sort === v ? "on" : ""}" data-v="${v}">${l}</a>`).join("");
+
+  const list = base.filter(j => inTab(j, S.tab));
   list.sort(S.sort === "recent"
-    ? (a, b) => (b.first_seen || "").localeCompare(a.first_seen || "")
+    ? (a, b) => (b.first_seen || "").localeCompare(a.first_seen || "") || (a.deadline || "9999").localeCompare(b.deadline || "9999")
     : (a, b) => (a.deadline || "9999").localeCompare(b.deadline || "9999"));
 
-  document.getElementById("count").textContent = `${list.length}건`;
+  document.getElementById("count").innerHTML = `채용정보 <b>${list.length}</b>건`;
   document.getElementById("list").innerHTML = list.length ? list.map(j => {
-    const d = dday(j.deadline);
-    const dtxt = d === null ? esc(j.deadline_text || "마감일 확인") : d === 0 ? "오늘 마감" : `D-${d}`;
-    const dcls = d === null ? "" : d <= 3 ? "hot" : d <= 7 ? "warn" : "";
-    const also = (j.also || []).length
-      ? `<div class="also">다른 사이트: ${j.also.map(a => `<a href="${esc(a.url)}" onclick="event.stopPropagation()">${esc(DATA.sources[a.source])}</a>`).join("")}</div>` : "";
-    return `<div class="job" data-url="${esc(j.url)}">
-      <div class="row">
-        <span class="badge ${j.tag === "기업" ? "b-company" : "b-firm"}">${esc(j.tag)}</span>
-        <span class="badge b-src">${esc(DATA.sources[j.source])}</span>
-        ${isNew(j) ? '<span class="badge b-new">NEW</span>' : ""}
-        <span class="dday ${dcls}">${dtxt}</span>
+    const d = dday(j.deadline), k = kind(j);
+    const dd = d === null ? "" : `<span class="dday ${d <= 3 ? "hot" : d <= 7 ? "warn" : ""}">${d === 0 ? "오늘 마감" : "D-" + d}</span>`;
+    const due = j.deadline ? dueText(j.deadline) : esc(j.deadline_text || "채용 시 마감");
+    const seen = new Set([j.source]);
+    const others = (j.also || []).filter(a => !seen.has(a.source) && seen.add(a.source));
+    const links = [`<a href="${esc(j.url)}">${esc(DATA.sources[j.source])}</a>`,
+      ...others.map(a => `<a href="${esc(a.url)}">${esc(DATA.sources[a.source])}</a>`)].join(" · ");
+    const tags = (j.categories || []).slice(0, 5).map(t => `<span>#${esc(t)}</span>`).join("");
+    const meta = [j.career, j.location].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join("");
+    return `<div class="item" data-url="${esc(j.url)}">
+      <div class="mark ${k === "관세법인" ? "firm" : k === "헤드헌팅" ? "hh" : ""}">${k === "헤드헌팅" ? "HH" : esc(initial(j.company))}</div>
+      <div>
+        <div class="company">${esc(isHH(j) ? "회사 비공개" : j.company)}
+          ${k !== "기업" ? `<span class="pill ${k === "관세법인" ? "firm" : "hh"}">${k}</span>` : ""}
+          ${isNew(j) ? '<span class="pill new">NEW</span>' : ""}</div>
+        <div class="title">${esc(j.title)}</div>
+        <div class="meta">${meta}</div>
+        ${tags ? `<div class="tags">${tags}</div>` : ""}
       </div>
-      <div class="title">${esc(j.title)}</div>
-      <div class="company">${esc(j.company)}</div>
-      <div class="meta">${esc([j.location, j.career].filter(Boolean).join(" · "))}</div>
-      ${also}
-      <a class="go" href="${esc(j.url)}">${esc(DATA.sources[j.source])}에서 공고 보기 ›</a>
+      <div class="side">
+        <div class="due">${due}${dd}</div>
+        <div class="src">${links}</div>
+      </div>
     </div>`;
   }).join("") : '<div class="empty">조건에 맞는 공고가 없어요.</div>';
 }
 
-// 카드 아무 곳이나 누르면 같은 화면에서 공고 사이트로 이동 (새 탭을 막는 카톡/앱 브라우저 대응)
+document.getElementById("tabs").onclick = e => { const b = e.target.closest(".tab"); if (b) { S.tab = b.dataset.v; render(); } };
+document.getElementById("sort").onclick = e => { const v = e.target.dataset.v; if (v) { S.sort = v; render(); } };
+// 공고를 누르면 같은 화면에서 공고 사이트로 이동 (새 탭을 막는 카톡/앱 브라우저 대응)
 document.getElementById("list").onclick = e => {
   if (e.target.closest("a")) return;
-  const card = e.target.closest(".job");
-  if (card) location.href = card.dataset.url;
+  const item = e.target.closest(".item");
+  if (item) location.href = item.dataset.url;
 };
 document.getElementById("q").oninput = e => { S.q = e.target.value; render(); };
-const errs = Object.entries(DATA.report || {}).filter(([, r]) => r.errors && r.errors.length).map(([s]) => DATA.sources[s]);
+const errs = Object.entries(DATA.report || {}).filter(([, r]) => r.errors && r.errors.length && !r.count).map(([s]) => DATA.sources[s]);
 document.getElementById("footer").textContent =
-  "출처: " + Object.values(DATA.sources).join(" · ") + (errs.length ? ` (이번 수집 일부 실패: ${errs.join(", ")})` : "");
+  "출처: " + Object.values(DATA.sources).join(" · ") + " · 하루 3번 자동 업데이트" + (errs.length ? ` (이번에 못 가져온 사이트: ${errs.join(", ")})` : "");
 render();
 </script>
 </body>

@@ -8,11 +8,12 @@
   "wanted": "원티드",
   "linkedin": "LinkedIn",
   "incruit": "인크루트",
-  "work24": "고용24"
+  "work24": "고용24",
+  "bzpp": "비즈니스피플"
  },
  "report": {
   "saramin": {
-   "count": 280,
+   "count": 284,
    "errors": []
   },
   "jobkorea": {
@@ -42,6 +43,10 @@
   "work24": {
    "count": 124,
    "errors": []
+  },
+  "bzpp": {
+   "count": 247,
+   "errors": []
   }
  },
  "jobs": [
@@ -68,7 +73,14 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612110001883&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "관세사",
+    "관세사무원",
+    "관세사무원",
+    "관세사",
+    "관세법인"
+   ]
   },
   {
    "id": "saramin:55803101",
@@ -97,7 +109,14 @@
      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612040000156"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "관세사무원",
+    "통관",
+    "무역사무원",
+    "FTA",
+    "수출입"
+   ]
   },
   {
    "id": "saramin:55768811",
@@ -120,9 +139,18 @@
     {
      "source": "peoplenjob",
      "url": "https://www.peoplenjob.com/jobs/6332334"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261207A00170"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "관세사",
+    "관세사",
+    "회계법인"
+   ]
   },
   {
    "id": "saramin:55657061",
@@ -149,9 +177,19 @@
     {
      "source": "work24",
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=51998681&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261116A00406"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "재무기획",
+    "재무",
+    "바이오",
+    "생명공학"
+   ]
   },
   {
    "id": "jobkorea:50418228",
@@ -167,7 +205,11 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "물류·운송·배송",
+    "관세사"
+   ]
   },
   {
    "id": "jobkorea:50518182",
@@ -188,7 +230,13 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52081751&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "전기·전자·제어",
+    "세무담당자",
+    "관세사",
+    "무역사무원"
+   ]
   },
   {
    "id": "jobkorea:50178664",
@@ -207,9 +255,17 @@
     {
      "source": "wanted",
      "url": "https://www.wanted.co.kr/wd/392675"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261103A00098"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "생활화학·화장품",
+    "재무담당자"
+   ]
   },
   {
    "id": "jobkorea:50458068",
@@ -230,7 +286,13 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52028998&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "솔루션·SI·CRM·ERP",
+    "경영·비즈니스기획",
+    "회계담당자",
+    "무역사무원"
+   ]
   },
   {
    "id": "peoplenjob:6308481",
@@ -246,7 +308,8 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "categories": []
   },
   {
    "id": "wanted:381091",
@@ -265,9 +328,14 @@
     {
      "source": "linkedin",
      "url": "https://www.linkedin.com/jobs/view/4455799816"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR260814A00253"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": []
   },
   {
    "id": "linkedin:4494628203",
@@ -283,7 +351,8 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "categories": []
   },
   {
    "id": "linkedin:4500256852",
@@ -304,7 +373,8 @@
      "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612100000278"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": []
   },
   {
    "id": "linkedin:4485567098",
@@ -320,7 +390,8 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "categories": []
   },
   {
    "id": "linkedin:4486947773",
@@ -336,7 +407,8 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "categories": []
   },
   {
    "id": "linkedin:4492906722",
@@ -352,7 +424,8 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "categories": []
   },
   {
    "id": "incruit:2612120000001",
@@ -373,7 +446,14 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52093656&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "법무·회계,",
+    "상품기획·MD,",
+    "무역사무,",
+    "운송·물류,",
+    "해외영업"
+   ]
   },
   {
    "id": "work24:55729835",
@@ -389,7 +469,8 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "categories": []
   },
   {
    "id": "saramin:55832805",
@@ -410,7 +491,14 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55817643&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "관세사",
+    "관세사무원",
+    "통관",
+    "무역사무원",
+    "FTA"
+   ]
   },
   {
    "id": "saramin:55827207",
@@ -426,7 +514,224 @@
    "level": "core",
    "first_seen": "2026-12-14",
    "also": [],
-   "notify": true
+   "notify": true,
+   "categories": [
+    "관세사",
+    "관세사무원",
+    "무역사무원",
+    "수출입",
+    "국제무역사"
+   ]
+  },
+  {
+   "id": "bzpp:BR261210A00046",
+   "source": "bzpp",
+   "title": "유명 외국계 한국법인 - trade compliance",
+   "company": "헤드헌팅(회사 비공개)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261210A00046",
+   "location": "서울 강남구",
+   "career": "10년 이상",
+   "deadline": "2026-12-16",
+   "deadline_text": "12/16",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-14",
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261203A00089"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
+    }
+   ],
+   "notify": true,
+   "categories": [
+    "과장",
+    "차장",
+    "부장"
+   ]
+  },
+  {
+   "id": "bzpp:BR261208A00460",
+   "source": "bzpp",
+   "title": "관세 담당자 · [H&L Advanced] 2026년 하반기 경력사원 채용",
+   "company": "H&L Advanced",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261208A00460",
+   "location": "서울 강남구",
+   "career": "3년 이상",
+   "deadline": "2026-12-21",
+   "deadline_text": "12/21",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-14",
+   "also": [],
+   "notify": true,
+   "categories": [
+    "관세",
+    "통관",
+    "관세사",
+    "원산지 관리사"
+   ]
+  },
+  {
+   "id": "bzpp:BR261201A00034",
+   "source": "bzpp",
+   "title": "[현대1차 중견, 부품기업, 인천] 수출입관리팀 원산지관리사(사원 ~ 대리)",
+   "company": "헤드헌팅(회사 비공개)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261201A00034",
+   "location": "인천 남동구",
+   "career": "3~7년",
+   "deadline": "2026-12-18",
+   "deadline_text": "12/18",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-14",
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261117A00220"
+    }
+   ],
+   "notify": true,
+   "categories": [
+    "FTA",
+    "원산지관리사",
+    "수출",
+    "관세환급",
+    "세관대응",
+    "수입",
+    "외자구매",
+    "통관",
+    "발주",
+    "선적",
+    "수요",
+    "납입율",
+    "PO",
+    "사후관리",
+    "영어",
+    "자동차",
+    "물류관리사"
+   ]
+  },
+  {
+   "id": "bzpp:BR260915A00045",
+   "source": "bzpp",
+   "title": "글로벌 관세대응 및 FTA, 통상업무 담당자 · 9월 경력채용",
+   "company": "현대자동차(주)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR260915A00045",
+   "location": "서울 서초구",
+   "career": "2년 이상",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-14",
+   "also": [],
+   "notify": true,
+   "categories": [
+    "관세",
+    "통상",
+    "무역",
+    "FTA",
+    "관세사"
+   ]
+  },
+  {
+   "id": "bzpp:BR260730A00333",
+   "source": "bzpp",
+   "title": "Customs Specialist",
+   "company": "디에이치엘서플라이체인코리아 (DHL)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR260730A00333",
+   "location": "인천",
+   "career": "1~5년",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-14",
+   "also": [],
+   "notify": true,
+   "categories": [
+    "수출입",
+    "통관",
+    "관세",
+    "HS Code",
+    "무역규제",
+    "FTA",
+    "관세사"
+   ]
+  },
+  {
+   "id": "bzpp:BR261126A00189",
+   "source": "bzpp",
+   "title": "Sr. Specialist, Customs & Trade Compliance APAC (Fixed)",
+   "company": "한국BMS제약",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261126A00189",
+   "location": "서울",
+   "career": "2년 이상",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-14",
+   "also": [],
+   "notify": true,
+   "categories": [
+    "Customs Compliance",
+    "Trade Compliance",
+    "Logistics",
+    "Supply Chain",
+    "Import Export",
+    "Pharmaceuticals"
+   ]
+  },
+  {
+   "id": "bzpp:BR260922A00293",
+   "source": "bzpp",
+   "title": "Trade Compliance Coordinator (바이오 제품 수출입 규제)",
+   "company": "한국머크",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR260922A00293",
+   "location": "서울",
+   "career": "경력, 신입",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-14",
+   "also": [],
+   "notify": true,
+   "categories": [
+    "product review",
+    "controlled products",
+    "license applications",
+    "import authorization",
+    "regulatory requirements"
+   ]
+  },
+  {
+   "id": "bzpp:BR260827A00227",
+   "source": "bzpp",
+   "title": "[Cymer Korea] Customs Analyst (Pyeongtaek Factory)",
+   "company": "에이에스엠엘코리아 (ASML)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR260827A00227",
+   "location": "경기 평택시",
+   "career": "5~8년",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-14",
+   "also": [],
+   "notify": true,
+   "categories": [
+    "Customs Analyst",
+    "customs operations",
+    "Trade Compliance",
+    "bonded factory",
+    "customs declarations"
+   ]
   }
  ]
 }

@@ -202,7 +202,7 @@ def render_dashboard(state: dict, report: dict) -> None:
     for j in state["jobs"].values():
         jobs.append({k: j.get(k) for k in [
             "id", "source", "title", "company", "url", "location", "career", "deadline",
-            "deadline_text", "tag", "level", "first_seen", "also", "notify"]})
+            "deadline_text", "tag", "level", "first_seen", "also", "notify", "categories"]})
     payload = {
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "today": now.date().isoformat(),

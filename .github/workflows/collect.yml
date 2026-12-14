@@ -26,6 +26,9 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: 브라우저 설치 (비즈니스피플 수집용)
+        run: python -m playwright install --with-deps chromium
+
       - name: 공고 수집 + 카톡 알림
         env:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}

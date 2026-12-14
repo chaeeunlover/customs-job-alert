@@ -9,6 +9,7 @@ SEARCH_KEYWORDS = {
     "linkedin": ["customs", "trade compliance", "관세", "통관"],
     "incruit": ["관세사", "관세", "통관", "원산지"],
     "work24": ["관세사", "관세", "통관", "원산지"],
+    "bzpp": ["관세", "원산지", "Trade Compliance", "Customs", "FTA"],
 }
 
 # 공고 '제목'에 이 단어가 있어야 수집 (단순 '통관' 직무는 제외하려고 '통관'은 넣지 않음)

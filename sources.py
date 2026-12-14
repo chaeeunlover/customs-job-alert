@@ -353,6 +353,76 @@ def work24(keyword: str) -> list[dict]:
     return out
 
 
+# --------------------------------------------------------------------------- 비즈니스피플 (bzpp.co.kr)
+# 검색 결과를 화면에서 그리는 사이트라, 실제 브라우저(Playwright)로 검색 페이지를 열어 읽음
+_pw = {"playwright": None, "browser": None}
+
+
+def _browser():
+    if _pw["browser"] is None:
+        import atexit
+
+        from playwright.sync_api import sync_playwright
+        _pw["playwright"] = sync_playwright().start()
+        _pw["browser"] = _pw["playwright"].chromium.launch()
+
+        def _close():
+            _pw["browser"].close()
+            _pw["playwright"].stop()
+        atexit.register(_close)
+    return _pw["browser"]
+
+
+_BZPP_JS = """() => [...document.querySelectorAll('.section_rebox_item')].map(i => {
+  const q = s => (i.querySelector(s)?.innerText || '').trim();
+  return {href: i.querySelector('h4 a')?.getAttribute('href') || '', job: q('h4'), text: q('p.text'),
+          company: q('.companyName'), career: q('.careers'), area: q('.area'),
+          deadline: q('.deadline-date.date'), always: q('.deadline-date.success'),
+          tags: [...i.querySelectorAll('.tag span')].map(s => s.innerText.trim())};
+})"""
+
+
+def bzpp(keyword: str, pages: int = 2) -> list[dict]:
+    page = _browser().new_page(user_agent=UA, locale="ko-KR")
+    out = []
+    try:
+        page.goto(f"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnterpriseList={quote(keyword)}",
+                  wait_until="domcontentloaded", timeout=45000)
+        for n in range(1, pages + 1):
+            if n > 1:
+                page.evaluate(f"goPage({n})")
+                page.wait_for_timeout(1500)
+            page.wait_for_selector(".section_rebox_item", timeout=20000)
+            for r in page.evaluate(_BZPP_JS):
+                m = re.search(r"businessDetailView/(\w+)", r["href"])
+                if not m:
+                    continue
+                job, text = _clean(r["job"]), _clean(r["text"])
+                title = text if job and job in text else (f"{job} · {text}" if text else job)
+                deadline, deadline_text = None, _clean(r["always"]) or ""
+                dm = re.search(r"(\d{1,2})\.(\d{1,2})", r["deadline"])
+                if dm:
+                    deadline = _month_day_to_date(int(dm.group(1)), int(dm.group(2)))
+                    deadline_text = f"{int(dm.group(1)):02d}/{int(dm.group(2)):02d}"
+                out.append({
+                    "id": f"bzpp:{m.group(1)}",
+                    "source": "bzpp",
+                    "title": title,
+                    "company": _clean(r["company"]) or "헤드헌팅(회사 비공개)",
+                    "url": f"https://www.bzpp.co.kr/biz/businessDetailView/{m.group(1)}",
+                    "location": _clean(r["area"]),
+                    "career": _clean(r["career"]),
+                    "categories": [t.lstrip("#") for t in r["tags"]],
+                    "deadline": deadline,
+                    "deadline_text": deadline_text or "채용 시 마감",
+                    "posted": "",
+                })
+            time.sleep(1.2)
+    finally:
+        page.close()
+    return out
+
+
 COLLECTORS = {
     "saramin": saramin,
     "jobkorea": jobkorea,
@@ -361,6 +431,7 @@ COLLECTORS = {
     "linkedin": linkedin,
     "incruit": incruit,
     "work24": work24,
+    "bzpp": bzpp,
 }
 
 SOURCE_LABELS = {
@@ -371,4 +442,5 @@ SOURCE_LABELS = {
     "linkedin": "LinkedIn",
     "incruit": "인크루트",
     "work24": "고용24",
+    "bzpp": "비즈니스피플",
 }
