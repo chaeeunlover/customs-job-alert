@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 15:40",
+ "updated": "2026-12-14 15:53",
  "today": "2026-12-14",
  "sources": {
   "saramin": "사람인",
@@ -25,12 +25,8 @@
    "errors": []
   },
   "wanted": {
-   "count": 0,
-   "errors": [
-    "관세: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%EA%B4%80%EC%84%B8&tab=p",
-    "통관: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%ED%86%B5%EA%B4%80&tab=p",
-    "Trade Compliance: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=Trade%20Compliance&tab=p"
-   ]
+   "count": 2,
+   "errors": []
   },
   "linkedin": {
    "count": 69,
