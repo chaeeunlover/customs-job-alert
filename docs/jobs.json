@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 16:41",
+ "updated": "2026-12-14 16:47",
  "today": "2026-12-14",
  "sources": {
   "saramin": "사람인",
@@ -13,7 +13,7 @@
  },
  "report": {
   "saramin": {
-   "count": 279,
+   "count": 285,
    "errors": []
   },
   "jobkorea": {
@@ -21,8 +21,14 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 105,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EA%B4%80%EC%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%ED%86%B5%EA%",
+    "Trade Compliance: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Trade%20Compl",
+    "Customs: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Customs (Caus",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EC%9B%90%EC%"
+   ]
   },
   "wanted": {
    "count": 0,
@@ -33,11 +39,13 @@
    ]
   },
   "linkedin": {
-   "count": 68,
-   "errors": []
+   "count": 60,
+   "errors": [
+    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+   ]
   },
   "incruit": {
-   "count": 93,
+   "count": 95,
    "errors": []
   },
   "work24": {
@@ -112,11 +120,11 @@
    ],
    "notify": false,
    "categories": [
-    "무역사무원",
+    "관세사무원",
     "통관",
-    "수출입",
-    "해외영업지원",
-    "무역중개인"
+    "무역사무원",
+    "FTA",
+    "수출입"
    ],
    "pick": null
   },
