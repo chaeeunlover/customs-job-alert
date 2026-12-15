@@ -22,7 +22,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "incruit",
@@ -57,7 +57,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "peoplenjob",
@@ -94,7 +94,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "jobkorea",
@@ -132,7 +132,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "peoplenjob",
@@ -197,43 +197,11 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "work24",
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52081751&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
-    }
-   ],
-   "notify": false,
-   "pick": null
-  },
-  "jobkorea:50178664": {
-   "id": "jobkorea:50178664",
-   "source": "jobkorea",
-   "title": "[재무] 재무기획(재무/세무/관세/외환) Sr.매니저",
-   "company": "㈜더파운더즈",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50178664",
-   "location": "서울 강남구",
-   "career": "휴가제도",
-   "categories": [
-    "생활화학·화장품",
-    "재무담당자"
-   ],
-   "deadline": "2026-12-14",
-   "deadline_text": "12/14",
-   "posted": "",
-   "level": "core",
-   "tag": "기업",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
-   "also": [
-    {
-     "source": "wanted",
-     "url": "https://www.wanted.co.kr/wd/392675"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261103A00098"
     }
    ],
    "notify": false,
@@ -259,7 +227,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "work24",
@@ -284,7 +252,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -304,7 +272,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "linkedin",
@@ -353,7 +321,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "incruit",
@@ -444,7 +412,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "work24",
@@ -473,7 +441,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": false,
    "pick": null
@@ -499,7 +467,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "work24",
@@ -538,7 +506,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "jobkorea",
@@ -567,7 +535,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "bzpp",
@@ -601,7 +569,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": false,
    "pick": null
@@ -639,7 +607,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "bzpp",
@@ -670,7 +638,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": true,
    "pick": "대기업"
@@ -698,7 +666,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -725,7 +693,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -751,7 +719,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -777,7 +745,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": false,
    "pick": null
@@ -803,7 +771,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "also": [
     {
      "source": "incruit",
@@ -816,9 +784,53 @@
    ],
    "pick": null,
    "notify": false
+  },
+  "peoplenjob:6337535": {
+   "id": "peoplenjob:6337535",
+   "source": "peoplenjob",
+   "title": "[의류기업] 관세사 경력",
+   "company": "(주)HR컨설팅그룹",
+   "url": "https://www.peoplenjob.com/jobs/6337535",
+   "location": "서울",
+   "career": "사원 / 대리.과장",
+   "categories": [],
+   "deadline": "2026-12-23",
+   "deadline_text": "12.23",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "incruit:2612150003340": {
+   "id": "incruit:2612150003340",
+   "source": "incruit",
+   "title": "[의류기업] 관세사 경력",
+   "company": "(주)에이치알컨설팅그룹",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003340",
+   "location": "서울",
+   "career": "경력 3~5년",
+   "categories": [
+    "무역사무"
+   ],
+   "deadline": "2026-12-29",
+   "deadline_text": "12/29",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "also": [],
+   "pick": null,
+   "notify": false
   }
  },
- "archived": [],
+ "archived": [
+  "jobkorea:50178664"
+ ],
  "digest_pending": [],
  "weekly_pending": [],
  "weekly_sent": "2026-W51"

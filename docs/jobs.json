@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15 15:02",
- "today": "2026-12-15",
+ "updated": "2026-12-16 01:37",
+ "today": "2026-12-16",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -13,15 +13,15 @@
  },
  "report": {
   "saramin": {
-   "count": 278,
+   "count": 280,
    "errors": []
   },
   "jobkorea": {
-   "count": 113,
+   "count": 114,
    "errors": []
   },
   "peoplenjob": {
-   "count": 108,
+   "count": 106,
    "errors": []
   },
   "wanted": {
@@ -33,12 +33,10 @@
    ]
   },
   "linkedin": {
-   "count": 0,
+   "count": 39,
    "errors": [
     "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
@@ -50,7 +48,7 @@
    "errors": []
   },
   "bzpp": {
-   "count": 247,
+   "count": 246,
    "errors": []
   }
  },
@@ -246,36 +244,6 @@
     "세무담당자",
     "관세사",
     "무역사무원"
-   ],
-   "pick": null
-  },
-  {
-   "id": "jobkorea:50178664",
-   "source": "jobkorea",
-   "title": "[재무] 재무기획(재무/세무/관세/외환) Sr.매니저",
-   "company": "㈜더파운더즈",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50178664",
-   "location": "서울 강남구",
-   "career": "휴가제도",
-   "deadline": "2026-12-14",
-   "deadline_text": "12/14",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-14",
-   "also": [
-    {
-     "source": "wanted",
-     "url": "https://www.wanted.co.kr/wd/392675"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261103A00098"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "생활화학·화장품",
-    "재무담당자"
    ],
    "pick": null
   },
@@ -812,6 +780,44 @@
     "수출입",
     "관세사",
     "관세환급"
+   ],
+   "pick": null
+  },
+  {
+   "id": "peoplenjob:6337535",
+   "source": "peoplenjob",
+   "title": "[의류기업] 관세사 경력",
+   "company": "(주)HR컨설팅그룹",
+   "url": "https://www.peoplenjob.com/jobs/6337535",
+   "location": "서울",
+   "career": "사원 / 대리.과장",
+   "deadline": "2026-12-23",
+   "deadline_text": "12.23",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-16",
+   "also": [],
+   "notify": false,
+   "categories": [],
+   "pick": null
+  },
+  {
+   "id": "incruit:2612150003340",
+   "source": "incruit",
+   "title": "[의류기업] 관세사 경력",
+   "company": "(주)에이치알컨설팅그룹",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150003340",
+   "location": "서울",
+   "career": "경력 3~5년",
+   "deadline": "2026-12-29",
+   "deadline_text": "12/29",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-16",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "무역사무"
    ],
    "pick": null
   }
