@@ -22,7 +22,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "incruit",
@@ -57,7 +57,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "peoplenjob",
@@ -94,7 +94,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "jobkorea",
@@ -132,7 +132,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "peoplenjob",
@@ -197,7 +197,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "work24",
@@ -225,7 +225,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "wanted",
@@ -259,7 +259,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "work24",
@@ -284,7 +284,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -304,7 +304,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "linkedin",
@@ -353,7 +353,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "incruit",
@@ -444,11 +444,15 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "work24",
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52093656&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
+    },
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50532285"
     }
    ],
    "notify": false,
@@ -469,7 +473,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [],
    "notify": false,
    "pick": null
@@ -495,11 +499,19 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "work24",
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55817643&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
+    },
+    {
+     "source": "saramin",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55844172"
+    },
+    {
+     "source": "work24",
+     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55844172&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun"
     }
    ],
    "notify": false,
@@ -526,8 +538,13 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "also": [],
+   "last_seen": "2026-12-15",
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531214"
+    }
+   ],
    "notify": false,
    "pick": null
   },
@@ -550,7 +567,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "bzpp",
@@ -584,7 +601,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [],
    "notify": false,
    "pick": null
@@ -622,7 +639,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [
     {
      "source": "bzpp",
@@ -653,7 +670,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [],
    "notify": true,
    "pick": "대기업"
@@ -681,7 +698,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -708,7 +725,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -734,7 +751,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -760,10 +777,45 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "also": [],
    "notify": false,
    "pick": null
+  },
+  "saramin:55840546": {
+   "id": "saramin:55840546",
+   "source": "saramin",
+   "title": "상장기업 관세사 채용",
+   "company": "탑커리어인사이트",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840546",
+   "location": "서울 마포구",
+   "career": "경력 3~5년",
+   "categories": [
+    "관세사",
+    "통관",
+    "수출입",
+    "관세사",
+    "관세환급"
+   ],
+   "deadline": "2026-12-21",
+   "deadline_text": "12/21(월)",
+   "posted": "수정일 26/12/15",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "also": [
+    {
+     "source": "incruit",
+     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000030"
+    },
+    {
+     "source": "work24",
+     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612150000030&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
+    }
+   ],
+   "pick": null,
+   "notify": false
   }
  },
  "archived": [],
