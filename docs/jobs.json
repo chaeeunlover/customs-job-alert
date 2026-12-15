@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 01:37",
+ "updated": "2026-12-16 07:34",
  "today": "2026-12-16",
  "sources": {
   "saramin": "사람인",
@@ -13,7 +13,7 @@
  },
  "report": {
   "saramin": {
-   "count": 280,
+   "count": 271,
    "errors": []
   },
   "jobkorea": {
@@ -33,14 +33,13 @@
    ]
   },
   "linkedin": {
-   "count": 39,
+   "count": 59,
    "errors": [
-    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 99,
+   "count": 97,
    "errors": []
   },
   "work24": {
@@ -818,6 +817,33 @@
    "notify": false,
    "categories": [
     "무역사무"
+   ],
+   "pick": null
+  },
+  {
+   "id": "bzpp:BR261103A00098",
+   "source": "bzpp",
+   "title": "[재무] 재무기획(재무/세무/관세/외환) Sr.매니저",
+   "company": "더파운더즈",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261103A00098",
+   "location": "서울 강남구",
+   "career": "3~8년",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-16",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "재무기획",
+    "재무",
+    "세무",
+    "관세",
+    "외환",
+    "회계사",
+    "세무사",
+    "관세사"
    ],
    "pick": null
   }
