@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 22:58",
- "today": "2026-12-16",
+ "updated": "2026-12-17 04:19",
+ "today": "2026-12-17",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -13,15 +13,15 @@
  },
  "report": {
   "saramin": {
-   "count": 270,
+   "count": 282,
    "errors": []
   },
   "jobkorea": {
-   "count": 113,
+   "count": 114,
    "errors": []
   },
   "peoplenjob": {
-   "count": 108,
+   "count": 106,
    "errors": []
   },
   "wanted": {
@@ -33,10 +33,11 @@
    ]
   },
   "linkedin": {
-   "count": 39,
+   "count": 20,
    "errors": [
-    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
@@ -44,7 +45,7 @@
    "errors": []
   },
   "work24": {
-   "count": 121,
+   "count": 122,
    "errors": []
   },
   "bzpp": {
@@ -81,8 +82,8 @@
     "관세사",
     "관세사무원",
     "관세사무원",
-    "관세법인",
-    "관세사"
+    "관세사",
+    "관세법인"
    ],
    "pick": "대기업"
   },
@@ -559,7 +560,7 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "과장",
     "차장",
@@ -847,6 +848,10 @@
     {
      "source": "wanted",
      "url": "https://www.wanted.co.kr/wd/392675"
+    },
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541185"
     }
    ],
    "notify": false,

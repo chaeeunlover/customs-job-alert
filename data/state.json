@@ -13,8 +13,8 @@
     "관세사",
     "관세사무원",
     "관세사무원",
-    "관세법인",
-    "관세사"
+    "관세사",
+    "관세법인"
    ],
    "deadline": "2026-12-21",
    "deadline_text": "12/21(월)",
@@ -22,7 +22,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "incruit",
@@ -57,7 +57,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "peoplenjob",
@@ -94,7 +94,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "jobkorea",
@@ -132,7 +132,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "peoplenjob",
@@ -197,7 +197,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "work24",
@@ -231,7 +231,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "work24",
@@ -256,7 +256,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -276,7 +276,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "linkedin",
@@ -305,7 +305,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -325,7 +325,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "incruit",
@@ -350,7 +350,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": false,
    "pick": null
@@ -370,7 +370,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -390,7 +390,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -416,7 +416,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "work24",
@@ -445,7 +445,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": false,
    "pick": null
@@ -471,7 +471,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "work24",
@@ -510,7 +510,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "jobkorea",
@@ -539,7 +539,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "bzpp",
@@ -550,7 +550,7 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
     }
    ],
-   "notify": true,
+   "notify": false,
    "pick": "외국계"
   },
   "bzpp:BR261208A00460": {
@@ -573,7 +573,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "bzpp",
@@ -616,7 +616,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "bzpp",
@@ -647,7 +647,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": true,
    "pick": "대기업"
@@ -675,7 +675,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -702,7 +702,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -728,7 +728,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -754,7 +754,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "notify": false,
    "pick": null
@@ -809,7 +809,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "pick": null,
    "notify": false
@@ -831,7 +831,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [],
    "pick": null,
    "notify": false
@@ -860,11 +860,15 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "also": [
     {
      "source": "wanted",
      "url": "https://www.wanted.co.kr/wd/392675"
+    },
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541185"
     }
    ],
    "pick": null,
