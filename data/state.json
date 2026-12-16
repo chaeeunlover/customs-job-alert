@@ -11,10 +11,10 @@
    "career": "경력7년↑",
    "categories": [
     "관세사",
+    "관세법인",
     "관세사무원",
     "관세사무원",
-    "관세사",
-    "관세법인"
+    "관세사"
    ],
    "deadline": "2026-12-21",
    "deadline_text": "12/21(월)",
@@ -202,6 +202,10 @@
     {
      "source": "work24",
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52081751&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
+    },
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4503003782"
     }
    ],
    "notify": false,
@@ -366,7 +370,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -570,7 +574,12 @@
    "tag": "기업",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "also": [],
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261216A00036"
+    }
+   ],
    "notify": false,
    "pick": null
   },
