@@ -11,9 +11,9 @@
    "career": "경력7년↑",
    "categories": [
     "관세사",
+    "관세사무원",
+    "관세사무원",
     "관세법인",
-    "관세사무원",
-    "관세사무원",
     "관세사"
    ],
    "deadline": "2026-12-21",
@@ -861,7 +861,12 @@
    "tag": "기업",
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
-   "also": [],
+   "also": [
+    {
+     "source": "wanted",
+     "url": "https://www.wanted.co.kr/wd/392675"
+    }
+   ],
    "pick": null,
    "notify": false
   }
