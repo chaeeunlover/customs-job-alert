@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 04:19",
+ "updated": "2026-12-17 12:14",
  "today": "2026-12-17",
  "sources": {
   "saramin": "사람인",
@@ -13,7 +13,7 @@
  },
  "report": {
   "saramin": {
-   "count": 282,
+   "count": 284,
    "errors": []
   },
   "jobkorea": {
@@ -21,7 +21,7 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 106,
+   "count": 108,
    "errors": []
   },
   "wanted": {
@@ -41,16 +41,22 @@
    ]
   },
   "incruit": {
-   "count": 95,
+   "count": 94,
    "errors": []
   },
   "work24": {
-   "count": 122,
+   "count": 124,
    "errors": []
   },
   "bzpp": {
-   "count": 246,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
+   ]
   }
  },
  "jobs": [
@@ -801,12 +807,17 @@
    "url": "https://www.peoplenjob.com/jobs/6337535",
    "location": "서울",
    "career": "사원 / 대리.과장",
-   "deadline": "2026-12-23",
-   "deadline_text": "12.23",
+   "deadline": "2026-12-22",
+   "deadline_text": "12.22",
    "tag": "기업",
    "level": "core",
    "first_seen": "2026-12-16",
-   "also": [],
+   "also": [
+    {
+     "source": "saramin",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864130"
+    }
+   ],
    "notify": false,
    "categories": [],
    "pick": null
