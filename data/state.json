@@ -10,11 +10,11 @@
    "location": "인천 부평구",
    "career": "경력7년↑",
    "categories": [
+    "관세법인",
     "관세사",
     "관세사무원",
-    "관세사무원",
     "관세사",
-    "관세법인"
+    "관세사무원"
    ],
    "deadline": "2026-12-21",
    "deadline_text": "12/21(월)",
@@ -149,6 +149,10 @@
     {
      "source": "bzpp",
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261116A00406"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00380"
     }
    ],
    "notify": true,
@@ -548,6 +552,10 @@
     {
      "source": "bzpp",
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00106"
     }
    ],
    "notify": false,
@@ -876,6 +884,30 @@
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541185"
     }
    ],
+   "pick": null,
+   "notify": false
+  },
+  "incruit:2612170001772": {
+   "id": "incruit:2612170001772",
+   "source": "incruit",
+   "title": "Counsel, Global Trade Regulations (AP)",
+   "company": "한국레노버(유)",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170001772",
+   "location": "서울",
+   "career": "경력 8년↑",
+   "categories": [
+    "법무·회계,",
+    "임원·컨설팅,",
+    "무역사무"
+   ],
+   "deadline": null,
+   "deadline_text": "채용시  홈페이지 지원",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "also": [],
    "pick": null,
    "notify": false
   }

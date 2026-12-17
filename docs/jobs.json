@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 12:14",
+ "updated": "2026-12-17 18:15",
  "today": "2026-12-17",
  "sources": {
   "saramin": "사람인",
@@ -13,15 +13,15 @@
  },
  "report": {
   "saramin": {
-   "count": 284,
+   "count": 280,
    "errors": []
   },
   "jobkorea": {
-   "count": 114,
+   "count": 115,
    "errors": []
   },
   "peoplenjob": {
-   "count": 108,
+   "count": 107,
    "errors": []
   },
   "wanted": {
@@ -33,30 +33,23 @@
    ]
   },
   "linkedin": {
-   "count": 20,
+   "count": 40,
    "errors": [
-    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 94,
+   "count": 96,
    "errors": []
   },
   "work24": {
-   "count": 124,
+   "count": 123,
    "errors": []
   },
   "bzpp": {
-   "count": 0,
-   "errors": [
-    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
-   ]
+   "count": 244,
+   "errors": []
   }
  },
  "jobs": [
@@ -85,11 +78,11 @@
    ],
    "notify": true,
    "categories": [
+    "관세법인",
     "관세사",
     "관세사무원",
-    "관세사무원",
     "관세사",
-    "관세법인"
+    "관세사무원"
    ],
    "pick": "대기업"
   },
@@ -194,6 +187,10 @@
     {
      "source": "bzpp",
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261116A00406"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00380"
     }
    ],
    "notify": true,
@@ -564,6 +561,10 @@
     {
      "source": "bzpp",
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00106"
     }
    ],
    "notify": false,
@@ -875,6 +876,28 @@
     "회계사",
     "세무사",
     "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "incruit:2612170001772",
+   "source": "incruit",
+   "title": "Counsel, Global Trade Regulations (AP)",
+   "company": "한국레노버(유)",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170001772",
+   "location": "서울",
+   "career": "경력 8년↑",
+   "deadline": null,
+   "deadline_text": "채용시  홈페이지 지원",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-17",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "법무·회계,",
+    "임원·컨설팅,",
+    "무역사무"
    ],
    "pick": null
   }
