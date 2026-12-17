@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17 18:15",
- "today": "2026-12-17",
+ "updated": "2026-12-18 00:36",
+ "today": "2026-12-18",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -13,8 +13,14 @@
  },
  "report": {
   "saramin": {
-   "count": 280,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EA%B4%80%EC%84%B8%EC%8",
+    "관세: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EA%B4%80%EC%84%B8&recr",
+    "통관: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%86%B5%EA%B4%80&recr",
+    "원산지: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%9B%90%EC%82%B0%EC%A",
+    "Trade Compliance: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=Trade%20Compliance&recr"
+   ]
   },
   "jobkorea": {
    "count": 115,
@@ -33,10 +39,12 @@
    ]
   },
   "linkedin": {
-   "count": 40,
+   "count": 0,
    "errors": [
     "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
@@ -44,7 +52,7 @@
    "errors": []
   },
   "work24": {
-   "count": 123,
+   "count": 121,
    "errors": []
   },
   "bzpp": {
@@ -541,41 +549,6 @@
    "pick": null
   },
   {
-   "id": "bzpp:BR261210A00046",
-   "source": "bzpp",
-   "title": "유명 외국계 한국법인 - trade compliance",
-   "company": "헤드헌팅(회사 비공개)",
-   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261210A00046",
-   "location": "서울 강남구",
-   "career": "10년 이상",
-   "deadline": "2026-12-16",
-   "deadline_text": "12/16",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-14",
-   "also": [
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261203A00089"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00106"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "과장",
-    "차장",
-    "부장"
-   ],
-   "pick": "외국계"
-  },
-  {
    "id": "bzpp:BR261208A00460",
    "source": "bzpp",
    "title": "관세 담당자 · [H&L Advanced] 2026년 하반기 경력사원 채용",
@@ -898,6 +871,32 @@
     "법무·회계,",
     "임원·컨설팅,",
     "무역사무"
+   ],
+   "pick": null
+  },
+  {
+   "id": "incruit:2612170002800",
+   "source": "incruit",
+   "title": "관세사 수출입 신고 및 통관 담당자분 모집",
+   "company": "한우리관세사무소",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612170002800",
+   "location": "서울 성동구",
+   "career": "경력무관",
+   "deadline": "2027-01-16",
+   "deadline_text": "01/16",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-18",
+   "also": [
+    {
+     "source": "work24",
+     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612170002800&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
+    }
+   ],
+   "notify": false,
+   "categories": [
+    "법무·회계,",
+    "사무담당자"
    ],
    "pick": null
   }
