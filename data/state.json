@@ -901,6 +901,66 @@
    ],
    "pick": null,
    "notify": false
+  },
+  "saramin:55875195": {
+   "id": "saramin:55875195",
+   "source": "saramin",
+   "title": "한국관세사회 직원 채용",
+   "company": "한국관세사회",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875195",
+   "location": "서울 강남구",
+   "career": "신입·경력",
+   "categories": [
+    "사무직",
+    "협회"
+   ],
+   "deadline": "2027-01-08",
+   "deadline_text": "01/08(금)",
+   "posted": "26/12/18",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "bzpp:BR261217A00106": {
+   "id": "bzpp:BR261217A00106",
+   "source": "bzpp",
+   "title": "유명 외국계 한국법인 - trade compliance",
+   "company": "헤드헌팅(회사 비공개)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00106",
+   "location": "서울 강남구",
+   "career": "10년 이상",
+   "categories": [
+    "과장",
+    "차장",
+    "부장"
+   ],
+   "deadline": "2026-12-23",
+   "deadline_text": "12/23",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261210A00046"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261203A00089"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
+    }
+   ],
+   "pick": "외국계",
+   "notify": true
   }
  },
  "archived": [

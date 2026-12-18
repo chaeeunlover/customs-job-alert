@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 00:36",
+ "updated": "2026-12-18 11:06",
  "today": "2026-12-18",
  "sources": {
   "saramin": "사람인",
@@ -13,21 +13,15 @@
  },
  "report": {
   "saramin": {
-   "count": 0,
-   "errors": [
-    "관세사: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EA%B4%80%EC%84%B8%EC%8",
-    "관세: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EA%B4%80%EC%84%B8&recr",
-    "통관: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%86%B5%EA%B4%80&recr",
-    "원산지: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=%EC%9B%90%EC%82%B0%EC%A",
-    "Trade Compliance: HTTPError 404 Client Error: Not Found for url: https://www.saramin.co.kr/zf_user/search/recruit?searchword=Trade%20Compliance&recr"
-   ]
+   "count": 291,
+   "errors": []
   },
   "jobkorea": {
-   "count": 115,
+   "count": 113,
    "errors": []
   },
   "peoplenjob": {
-   "count": 107,
+   "count": 105,
    "errors": []
   },
   "wanted": {
@@ -48,11 +42,11 @@
    ]
   },
   "incruit": {
-   "count": 96,
+   "count": 95,
    "errors": []
   },
   "work24": {
-   "count": 121,
+   "count": 123,
    "errors": []
   },
   "bzpp": {
@@ -899,6 +893,62 @@
     "사무담당자"
    ],
    "pick": null
+  },
+  {
+   "id": "saramin:55875195",
+   "source": "saramin",
+   "title": "한국관세사회 직원 채용",
+   "company": "한국관세사회",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55875195",
+   "location": "서울 강남구",
+   "career": "신입·경력",
+   "deadline": "2027-01-08",
+   "deadline_text": "01/08(금)",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-18",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "사무직",
+    "협회"
+   ],
+   "pick": null
+  },
+  {
+   "id": "bzpp:BR261217A00106",
+   "source": "bzpp",
+   "title": "유명 외국계 한국법인 - trade compliance",
+   "company": "헤드헌팅(회사 비공개)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00106",
+   "location": "서울 강남구",
+   "career": "10년 이상",
+   "deadline": "2026-12-23",
+   "deadline_text": "12/23",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-18",
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261210A00046"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261203A00089"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
+    }
+   ],
+   "notify": true,
+   "categories": [
+    "과장",
+    "차장",
+    "부장"
+   ],
+   "pick": "외국계"
   }
  ]
 }
