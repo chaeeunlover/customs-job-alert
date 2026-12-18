@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 11:06",
+ "updated": "2026-12-18 18:11",
  "today": "2026-12-18",
  "sources": {
   "saramin": "사람인",
@@ -13,7 +13,7 @@
  },
  "report": {
   "saramin": {
-   "count": 291,
+   "count": 292,
    "errors": []
   },
   "jobkorea": {
@@ -21,8 +21,14 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 105,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EA%B4%80%EC%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%ED%86%B5%EA%",
+    "Trade Compliance: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Trade%20Compl",
+    "Customs: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Customs (Caus",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EC%9B%90%EC%"
+   ]
   },
   "wanted": {
    "count": 0,
@@ -33,24 +39,23 @@
    ]
   },
   "linkedin": {
-   "count": 0,
+   "count": 20,
    "errors": [
-    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 95,
+   "count": 96,
    "errors": []
   },
   "work24": {
-   "count": 123,
+   "count": 125,
    "errors": []
   },
   "bzpp": {
-   "count": 244,
+   "count": 242,
    "errors": []
   }
  },
@@ -80,9 +85,9 @@
    ],
    "notify": true,
    "categories": [
-    "관세법인",
     "관세사",
     "관세사무원",
+    "관세법인",
     "관세사",
     "관세사무원"
    ],

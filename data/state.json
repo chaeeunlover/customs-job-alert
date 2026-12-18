@@ -10,9 +10,9 @@
    "location": "인천 부평구",
    "career": "경력7년↑",
    "categories": [
-    "관세법인",
     "관세사",
     "관세사무원",
+    "관세법인",
     "관세사",
     "관세사무원"
    ],
@@ -309,7 +309,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -354,7 +354,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "also": [],
    "notify": false,
    "pick": null
@@ -374,7 +374,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -394,7 +394,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "also": [],
    "notify": true,
    "pick": "외국계"
