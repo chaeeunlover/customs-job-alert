@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 18:11",
- "today": "2026-12-18",
+ "updated": "2026-12-19 00:39",
+ "today": "2026-12-19",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -13,41 +13,34 @@
  },
  "report": {
   "saramin": {
-   "count": 292,
+   "count": 290,
    "errors": []
   },
   "jobkorea": {
-   "count": 113,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
+   ]
   },
   "peoplenjob": {
-   "count": 0,
-   "errors": [
-    "관세: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EA%B4%80%EC%",
-    "통관: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%ED%86%B5%EA%",
-    "Trade Compliance: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Trade%20Compl",
-    "Customs: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Customs (Caus",
-    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EC%9B%90%EC%"
-   ]
+   "count": 106,
+   "errors": []
   },
   "wanted": {
-   "count": 0,
-   "errors": [
-    "관세: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%EA%B4%80%EC%84%B8&tab=p",
-    "통관: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%ED%86%B5%EA%B4%80&tab=p",
-    "Trade Compliance: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=Trade%20Compliance&tab=p"
-   ]
+   "count": 2,
+   "errors": []
   },
   "linkedin": {
-   "count": 20,
+   "count": 59,
    "errors": [
-    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 96,
+   "count": 0,
    "errors": []
   },
   "work24": {
@@ -55,8 +48,14 @@
    "errors": []
   },
   "bzpp": {
-   "count": 242,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
+   ]
   }
  },
  "jobs": [
@@ -85,9 +84,9 @@
    ],
    "notify": true,
    "categories": [
+    "관세법인",
     "관세사",
     "관세사무원",
-    "관세법인",
     "관세사",
     "관세사무원"
    ],

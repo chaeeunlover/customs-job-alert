@@ -10,9 +10,9 @@
    "location": "인천 부평구",
    "career": "경력7년↑",
    "categories": [
+    "관세법인",
     "관세사",
     "관세사무원",
-    "관세법인",
     "관세사",
     "관세사무원"
    ],
@@ -22,7 +22,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "incruit",
@@ -57,7 +57,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "peoplenjob",
@@ -94,7 +94,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "jobkorea",
@@ -132,7 +132,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "peoplenjob",
@@ -201,7 +201,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "work24",
@@ -235,7 +235,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "work24",
@@ -260,7 +260,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -280,7 +280,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "linkedin",
@@ -309,7 +309,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -329,7 +329,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "incruit",
@@ -354,7 +354,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": false,
    "pick": null
@@ -394,7 +394,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -420,7 +420,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "work24",
@@ -449,7 +449,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": false,
    "pick": null
@@ -780,7 +780,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "saramin",
@@ -836,7 +836,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "wanted",
@@ -892,7 +892,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "work24",
@@ -920,7 +920,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "pick": null,
    "notify": false
