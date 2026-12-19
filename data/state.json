@@ -374,8 +374,13 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
-   "also": [],
+   "last_seen": "2026-12-19",
+   "also": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4502952843"
+    }
+   ],
    "notify": true,
    "pick": "외국계"
   },
@@ -807,7 +812,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "pick": null,
    "notify": false
@@ -869,7 +874,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "pick": null,
    "notify": false

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 00:39",
+ "updated": "2026-12-19 11:05",
  "today": "2026-12-19",
  "sources": {
   "saramin": "사람인",
@@ -13,8 +13,11 @@
  },
  "report": {
   "saramin": {
-   "count": 290,
-   "errors": []
+   "count": 218,
+   "errors": [
+    "관세: ConnectionError ('Connection aborted.', BrokenPipeError(32, 'Broken pipe'))",
+    "원산지: ConnectionError ('Connection aborted.', BrokenPipeError(32, 'Broken pipe'))"
+   ]
   },
   "jobkorea": {
    "count": 0,
@@ -26,7 +29,7 @@
    ]
   },
   "peoplenjob": {
-   "count": 106,
+   "count": 107,
    "errors": []
   },
   "wanted": {
@@ -34,13 +37,13 @@
    "errors": []
   },
   "linkedin": {
-   "count": 59,
+   "count": 50,
    "errors": [
-    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 0,
+   "count": 97,
    "errors": []
   },
   "work24": {
@@ -406,7 +409,12 @@
    "tag": "기업",
    "level": "core",
    "first_seen": "2026-12-14",
-   "also": [],
+   "also": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4502952843"
+    }
+   ],
    "notify": true,
    "categories": [],
    "pick": "외국계"
