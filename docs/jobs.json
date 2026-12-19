@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 17:53",
+ "updated": "2026-12-19 23:54",
  "today": "2026-12-19",
  "sources": {
   "saramin": "사람인",
@@ -13,12 +13,17 @@
  },
  "report": {
   "saramin": {
-   "count": 291,
+   "count": 293,
    "errors": []
   },
   "jobkorea": {
-   "count": 117,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
+   ]
   },
   "peoplenjob": {
    "count": 107,
