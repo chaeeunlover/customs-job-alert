@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 11:05",
+ "updated": "2026-12-19 17:53",
  "today": "2026-12-19",
  "sources": {
   "saramin": "사람인",
@@ -13,34 +13,28 @@
  },
  "report": {
   "saramin": {
-   "count": 218,
-   "errors": [
-    "관세: ConnectionError ('Connection aborted.', BrokenPipeError(32, 'Broken pipe'))",
-    "원산지: ConnectionError ('Connection aborted.', BrokenPipeError(32, 'Broken pipe'))"
-   ]
+   "count": 291,
+   "errors": []
   },
   "jobkorea": {
-   "count": 0,
-   "errors": [
-    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
-    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
-    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
-    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
-   ]
+   "count": 117,
+   "errors": []
   },
   "peoplenjob": {
    "count": 107,
    "errors": []
   },
   "wanted": {
-   "count": 2,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%EA%B4%80%EC%84%B8&tab=p",
+    "통관: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%ED%86%B5%EA%B4%80&tab=p",
+    "Trade Compliance: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=Trade%20Compliance&tab=p"
+   ]
   },
   "linkedin": {
-   "count": 50,
-   "errors": [
-    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
-   ]
+   "count": 69,
+   "errors": []
   },
   "incruit": {
    "count": 97,
@@ -51,14 +45,8 @@
    "errors": []
   },
   "bzpp": {
-   "count": 0,
-   "errors": [
-    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
-   ]
+   "count": 242,
+   "errors": []
   }
  },
  "jobs": [

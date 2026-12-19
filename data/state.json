@@ -519,7 +519,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "jobkorea",
@@ -549,7 +549,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "bzpp",
@@ -592,7 +592,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "bzpp",
@@ -623,7 +623,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": true,
    "pick": "대기업"
@@ -651,7 +651,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -678,7 +678,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -704,7 +704,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -730,7 +730,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [],
    "notify": false,
    "pick": null
@@ -949,7 +949,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "also": [
     {
      "source": "bzpp",
