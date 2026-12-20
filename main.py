@@ -56,6 +56,8 @@ def wants_licensed(title: str) -> bool:
 
 def level_of(job: dict) -> str | None:
     """조건에 맞으면 'core'/'related', 아니면 None."""
+    if job.get("licensed"):  # 관세사회 게시판의 '모집분야: 관세사' 공고는 제목과 상관없이 수집
+        return "core" if in_region(job) else None
     title_wo_office = re.sub(r"관세사?사무소", "", job["title"])  # '○○관세사무소'는 제외어로 보지 않음
     if _has_term(title_wo_office, config.EXCLUDE_TERMS):
         return None
@@ -115,7 +117,9 @@ def _norm_company(name: str) -> str:
 def is_same_posting(a: dict, b: dict) -> bool:
     """회사 이름 앞부분이 같고 제목이 충분히 비슷하면 같은 공고로 봄 (사이트마다 제목이 조금씩 다름)."""
     ca, cb = _norm_company(a["company"]), _norm_company(b["company"])
-    if not ca or not cb or ca[:4] != cb[:4]:
+    # '관세법인○○' / '○○관세사무소'처럼 흔한 말은 빼고 진짜 이름끼리 비교 (관세법인율림 ≠ 관세법인조양)
+    na, nb = (re.sub(r"관세법인|합동관세사무소|관세사사무소|관세사무소|회계법인|customs", "", c) for c in (ca, cb))
+    if not na or not nb or na[:4] != nb[:4]:
         return False
     ta = re.sub(r"[\s\W_]|\.\.\.", "", a["title"].lower()).replace(ca, "")
     tb = re.sub(r"[\s\W_]|\.\.\.", "", b["title"].lower()).replace(cb, "")

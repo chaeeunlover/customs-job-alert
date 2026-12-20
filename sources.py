@@ -423,6 +423,98 @@ def bzpp(keyword: str, pages: int = 2) -> list[dict]:
     return out
 
 
+# --------------------------------------------------------------------------- 한국관세사회 구인/구직 게시판
+# 관세법인·관세사무소가 관세사를 직접 구하는 곳. 표에 '모집분야'가 있어서 '관세사' 공고만 가져옴.
+KRCAA_LIST = "https://www.krcaa.or.kr/_Document/Notify/N20201L.aspx?MenuCode=N20201"
+
+
+def krcaa(keyword: str = "", pages: int = 4) -> list[dict]:
+    def soup_of(r: requests.Response) -> BeautifulSoup:
+        r.raise_for_status()
+        r.encoding = r.apparent_encoding
+        return BeautifulSoup(r.text, "html.parser")
+
+    soup = soup_of(_session.get(KRCAA_LIST, timeout=25))
+    out = []
+    for n in range(1, pages + 1):
+        if n > 1:  # 페이지 이동은 화면의 검색 폼을 다시 보내는 방식
+            form = soup.select("form")[-1]
+            data = {i["name"]: i.get("value", "") for i in form.select("input[name]")
+                    if i["name"] not in ("btnSearch", "btnNew")}
+            data["gotopage"] = str(n)
+            time.sleep(1.2)
+            soup = soup_of(_session.post(KRCAA_LIST, data=data, timeout=25))
+        rows = soup.select("table.tableList tr")[1:]
+        for tr in rows:
+            tds = tr.select("td")
+            m = re.search(r"fView\('(\d+)'\)", str(tr))
+            if len(tds) < 6 or not m:
+                continue
+            title, company, area, field, career, due = (_clean(td.get_text(" ")) for td in tds[:6])
+            if field != "관세사":  # 사무직원·보세사 등은 제외
+                continue
+            dm = re.match(r"\d{4}-\d{2}-\d{2}", due)
+            out.append({
+                "id": f"krcaa:{m.group(1)}",
+                "source": "krcaa",
+                "title": title,
+                "company": company,
+                "url": f"https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ={m.group(1)}",
+                "location": area,
+                "career": career,
+                "categories": ["관세사"],
+                "deadline": dm.group(0) if dm else None,
+                "deadline_text": due[5:].replace("-", "/") if dm else due,
+                "posted": "",
+                "licensed": True,  # 관세사를 뽑는 공고임이 확실함 (제목에 '사무원'이 같이 있어도 남김)
+            })
+        if not rows:
+            break
+    return out
+
+
+# --------------------------------------------------------------------------- 잡알리오 (공공기관 채용정보)
+ALIO_URL = "https://job.alio.go.kr/recruit.do"
+_ALIO_FIELDS = {"": "", "elig": "관세사 자격", "pref_con": "관세사 우대"}
+
+
+def alio(keyword: str) -> list[dict]:
+    """진행 중인 공공기관 공고 검색. '관세사'는 지원자격·우대조건에서도 찾아 제목 뒤에 표시."""
+    _session.get(ALIO_URL, timeout=25)
+    out = []
+    for st, note in (_ALIO_FIELDS.items() if keyword == "관세사" else [("", "")]):
+        r = _session.post(ALIO_URL, data={"pageNo": "1", "keyword": keyword, "search_type": st,
+                                          "ing": "2", "pageSet": "50"}, timeout=25)
+        r.raise_for_status()
+        r.encoding = "utf-8"
+        time.sleep(1.2)
+        soup = BeautifulSoup(r.text, "html.parser")
+        table = next((t for t in soup.select("table") if "채용제목" in t.get_text()), None)
+        for tr in (table.select("tr")[1:] if table else []):
+            a = tr.select_one("a[href*='recruitview.do']")
+            tds = tr.select("td")
+            m = re.search(r"idx=(\d+)", a["href"]) if a else None
+            if not m or len(tds) < 7:
+                continue
+            title, org, area, kind, _, due = (_clean(td.get_text(" ")) for td in tds[1:7])
+            dm = re.match(r"(\d{2})\.(\d{2})\.(\d{2})", due)
+            deadline = f"20{dm.group(1)}-{dm.group(2)}-{dm.group(3)}" if dm else None
+            out.append({
+                "id": f"alio:{m.group(1)}",
+                "source": "alio",
+                "title": f"{title} · {note}" if note and "관세" not in title else title,
+                "company": org,
+                "url": f"https://job.alio.go.kr/recruitview.do?idx={m.group(1)}",
+                "location": area,
+                "career": kind,
+                "categories": ["공공기관"],
+                "deadline": deadline,
+                "deadline_text": deadline[5:].replace("-", "/") if deadline else due,
+                "posted": "",
+            })
+    return out
+
+
 COLLECTORS = {
     "saramin": saramin,
     "jobkorea": jobkorea,
@@ -432,6 +524,8 @@ COLLECTORS = {
     "incruit": incruit,
     "work24": work24,
     "bzpp": bzpp,
+    "krcaa": krcaa,
+    "alio": alio,
 }
 
 SOURCE_LABELS = {
@@ -443,4 +537,6 @@ SOURCE_LABELS = {
     "incruit": "인크루트",
     "work24": "고용24",
     "bzpp": "비즈니스피플",
+    "krcaa": "관세사회",
+    "alio": "잡알리오",
 }
