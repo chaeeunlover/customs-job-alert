@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 18:00",
- "today": "2026-12-20",
+ "updated": "2026-12-21 00:04",
+ "today": "2026-12-21",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -15,15 +15,20 @@
  },
  "report": {
   "saramin": {
-   "count": 291,
+   "count": 295,
    "errors": []
   },
   "jobkorea": {
-   "count": 113,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
+   ]
   },
   "peoplenjob": {
-   "count": 106,
+   "count": 103,
    "errors": []
   },
   "wanted": {
@@ -35,15 +40,17 @@
    ]
   },
   "linkedin": {
-   "count": 68,
-   "errors": []
+   "count": 58,
+   "errors": [
+    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+   ]
   },
   "incruit": {
-   "count": 97,
+   "count": 94,
    "errors": []
   },
   "work24": {
-   "count": 125,
+   "count": 127,
    "errors": []
   },
   "bzpp": {
@@ -85,11 +92,11 @@
    ],
    "notify": true,
    "categories": [
-    "관세법인",
     "관세사",
     "관세사무원",
+    "관세사무원",
     "관세사",
-    "관세사무원"
+    "관세법인"
    ],
    "pick": "대기업"
   },
