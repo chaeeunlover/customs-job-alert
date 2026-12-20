@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:39",
+ "updated": "2026-12-20 14:52",
  "today": "2026-12-20",
  "sources": {
   "saramin": "사람인",
@@ -9,9 +9,56 @@
   "linkedin": "LinkedIn",
   "incruit": "인크루트",
   "work24": "고용24",
-  "bzpp": "비즈니스피플"
+  "bzpp": "비즈니스피플",
+  "krcaa": "관세사회",
+  "alio": "잡알리오"
  },
- "report": {},
+ "report": {
+  "saramin": {
+   "count": 295,
+   "errors": []
+  },
+  "jobkorea": {
+   "count": 113,
+   "errors": []
+  },
+  "peoplenjob": {
+   "count": 106,
+   "errors": []
+  },
+  "wanted": {
+   "count": 0,
+   "errors": [
+    "관세: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%EA%B4%80%EC%84%B8&tab=p",
+    "통관: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=%ED%86%B5%EA%B4%80&tab=p",
+    "Trade Compliance: HTTPError 403 Client Error: Forbidden for url: https://www.wanted.co.kr/api/chaos/search/v1/results?query=Trade%20Compliance&tab=p"
+   ]
+  },
+  "linkedin": {
+   "count": 68,
+   "errors": []
+  },
+  "incruit": {
+   "count": 94,
+   "errors": []
+  },
+  "work24": {
+   "count": 125,
+   "errors": []
+  },
+  "bzpp": {
+   "count": 242,
+   "errors": []
+  },
+  "krcaa": {
+   "count": 23,
+   "errors": []
+  },
+  "alio": {
+   "count": 0,
+   "errors": []
+  }
+ },
  "jobs": [
   {
    "id": "saramin:55819086",
@@ -40,9 +87,9 @@
    "categories": [
     "관세사",
     "관세사무원",
-    "관세법인",
+    "관세사무원",
     "관세사",
-    "관세사무원"
+    "관세법인"
    ],
    "pick": "대기업"
   },
@@ -108,6 +155,10 @@
     {
      "source": "bzpp",
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261207A00170"
+    },
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16018"
     }
    ],
    "notify": true,
@@ -871,6 +922,269 @@
     "부장"
    ],
    "pick": "외국계"
+  },
+  {
+   "id": "bzpp:BR261117A00220",
+   "source": "bzpp",
+   "title": "[현대1차 중견, 부품기업, 인천] 수출입관리팀 원산지관리사(사원 ~ 대리)",
+   "company": "헤드헌팅(회사 비공개)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261117A00220",
+   "location": "인천 남동구",
+   "career": "3~7년",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "FTA",
+    "원산지관리사",
+    "수출",
+    "관세환급",
+    "세관대응",
+    "수입",
+    "외자구매",
+    "통관",
+    "발주",
+    "선적",
+    "수요",
+    "납입율",
+    "PO",
+    "사후관리",
+    "영어",
+    "자동차",
+    "물류관리사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16053",
+   "source": "krcaa",
+   "title": "[위더스합동관세사무소] 함께 웃고 함께 성장할 관세사님 및 경력사무원님 모십니다.",
+   "company": "위더스합동관세사무소",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16053",
+   "location": "서울",
+   "career": "무관",
+   "deadline": "2027-01-17",
+   "deadline_text": "01/17",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16025"
+    }
+   ],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16052",
+   "source": "krcaa",
+   "title": "[관세법인 우신] 통관 경력 관세사 채용 공고",
+   "company": "관세법인 우신",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16052",
+   "location": "서울",
+   "career": "경력5년 미만",
+   "deadline": "2027-01-16",
+   "deadline_text": "01/16",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16050",
+   "source": "krcaa",
+   "title": "(관세법인 율림 ) 수습관세사 채용 공고",
+   "company": "관세법인 율림",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16050",
+   "location": "경기",
+   "career": "신입",
+   "deadline": "2027-01-16",
+   "deadline_text": "01/16",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16047",
+   "source": "krcaa",
+   "title": "[관세법인 라온] 평택본사 신입/경력 관세사 채용공고",
+   "company": "관세법인라온",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16047",
+   "location": "경기",
+   "career": "경력9년 미만",
+   "deadline": "2026-12-30",
+   "deadline_text": "12/30",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16046"
+    }
+   ],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16041",
+   "source": "krcaa",
+   "title": "관세법인 디앤에이치 관세사 채용공고",
+   "company": "관세법인 디앤에이치",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16041",
+   "location": "인천",
+   "career": "경력3년 미만",
+   "deadline": "2027-01-13",
+   "deadline_text": "01/13",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16040",
+   "source": "krcaa",
+   "title": "[관세법인 스카이브릿지] 수습관세사 채용공고",
+   "company": "관세법인 스카이브릿지",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16040",
+   "location": "서울",
+   "career": "신입",
+   "deadline": "2026-12-31",
+   "deadline_text": "12/31",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16038",
+   "source": "krcaa",
+   "title": "(5년차 이상 제한 없음) 제이더블유관세법인 경력직 관세사 채용(업계최고 수준 대우)",
+   "company": "제이더블유관세법인",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16038",
+   "location": "서울",
+   "career": "경력9년 미만",
+   "deadline": "2026-12-31",
+   "deadline_text": "12/31",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16037"
+    },
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16034"
+    },
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16033"
+    },
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16019"
+    }
+   ],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16021",
+   "source": "krcaa",
+   "title": "[관세법인대인 서울] 관세사 채용 공고",
+   "company": "관세법인대인",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16021",
+   "location": "서울",
+   "career": "무관",
+   "deadline": "2026-12-31",
+   "deadline_text": "12/31",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16015",
+   "source": "krcaa",
+   "title": "[관세법인 정상] 관세사 채용 공고(동탄)",
+   "company": "관세법인 정상",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16015",
+   "location": "경기",
+   "career": "무관",
+   "deadline": "2026-12-31",
+   "deadline_text": "12/31",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "krcaa:16011",
+   "source": "krcaa",
+   "title": "[다인합동관세사무소] 수습 및 경력 관세사 채용공고 (서울)",
+   "company": "다인합동관세사무소",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16011",
+   "location": "서울",
+   "career": "무관",
+   "deadline": "2026-12-31",
+   "deadline_text": "12/31",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-20",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
   }
  ]
 }
