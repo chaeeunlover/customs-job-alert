@@ -10,11 +10,11 @@
    "location": "인천 부평구",
    "career": "경력7년↑",
    "categories": [
+    "관세법인",
     "관세사",
     "관세사무원",
-    "관세사무원",
     "관세사",
-    "관세법인"
+    "관세사무원"
    ],
    "deadline": "2026-12-21",
    "deadline_text": "내일마감",
@@ -962,7 +962,12 @@
    "tag": "기업",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
-   "also": [],
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261201A00034"
+    }
+   ],
    "pick": null,
    "notify": false
   },
@@ -1230,7 +1235,8 @@
   "bzpp:BR261201A00034",
   "krcaa:16048",
   "krcaa:16035",
-  "krcaa:16024"
+  "krcaa:16024",
+  "krcaa:16036"
  ],
  "digest_pending": [],
  "weekly_pending": [],

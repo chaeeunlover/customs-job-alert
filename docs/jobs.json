@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:52",
+ "updated": "2026-12-20 18:00",
  "today": "2026-12-20",
  "sources": {
   "saramin": "사람인",
@@ -15,7 +15,7 @@
  },
  "report": {
   "saramin": {
-   "count": 295,
+   "count": 291,
    "errors": []
   },
   "jobkorea": {
@@ -39,7 +39,7 @@
    "errors": []
   },
   "incruit": {
-   "count": 94,
+   "count": 97,
    "errors": []
   },
   "work24": {
@@ -85,11 +85,11 @@
    ],
    "notify": true,
    "categories": [
+    "관세법인",
     "관세사",
     "관세사무원",
-    "관세사무원",
     "관세사",
-    "관세법인"
+    "관세사무원"
    ],
    "pick": "대기업"
   },
@@ -936,7 +936,12 @@
    "tag": "기업",
    "level": "core",
    "first_seen": "2026-12-20",
-   "also": [],
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261201A00034"
+    }
+   ],
    "notify": false,
    "categories": [
     "FTA",
