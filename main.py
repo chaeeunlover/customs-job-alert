@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 from pathlib import Path
 
 import config
@@ -215,12 +216,20 @@ def summary_message(jobs: list[dict], header: str) -> str:
     return "\n".join(lines)
 
 
+def job_link(job: dict) -> str:
+    """카톡 링크는 등록된 도메인(대시보드)으로만 열려서, 대시보드에서 그 공고를 띄우는 주소로 보냄.
+    (사람인 등 다른 사이트 주소를 넣으면 카카오가 기본 도메인 첫 화면으로 바꿔 버림)"""
+    if not DASHBOARD_URL:
+        return job["url"]
+    return DASHBOARD_URL + "#job=" + urllib.parse.quote(job["id"], safe="")
+
+
 def notify(kakao: KakaoNotifier, jobs: list[dict], header: str) -> None:
     if not jobs:
         return
     if len(jobs) <= config.MAX_INDIVIDUAL_MESSAGES:
         for j in jobs:
-            kakao.send(job_message(j, header), j["url"])
+            kakao.send(job_message(j, header), job_link(j))
     else:
         if all(j.get("pick") for j in jobs):
             header = "⭐ 새 추천 관세 공고"

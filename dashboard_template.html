@@ -63,6 +63,13 @@
   .pill.pick { background: #fff7e0; color: #b45309; }
   .item.pick { background: #fffcf3; }
   .item.pick:hover { background: #fff8e6; }
+  /* 카톡에서 연 공고 */
+  .focus { border: 2px solid var(--blue); border-radius: 14px; padding: 18px 20px; margin: 18px 0 4px; background: var(--blue-soft); }
+  .focus .label { font-size: 12px; font-weight: 700; color: var(--blue); }
+  .focus .title { margin: 6px 0; }
+  .focus .go { display: inline-block; margin-top: 12px; padding: 12px 18px; border-radius: 10px; background: var(--blue); color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; }
+  .focus .close { float: right; font-size: 13px; color: var(--sub); cursor: pointer; }
+  .item.hl { outline: 2px solid var(--blue); outline-offset: -2px; }
   .tab.star em { color: #d97706; }
   .note { font-size: 12px; color: var(--mute); margin-top: 10px; }
   .title { font-size: 17px; font-weight: 700; margin: 5px 0 6px; line-height: 1.4; letter-spacing: -0.3px; }
@@ -109,6 +116,7 @@
 <div class="bar"><div class="wrap" id="tabs"></div></div>
 
 <div class="wrap">
+  <div id="focus"></div>
   <div class="tools">
     <div class="count" id="count"></div>
     <div class="right">
@@ -123,6 +131,8 @@
 <script>
 const DATA = /*__DATA__*/null;
 const S = { tab: location.hash === "#pick" ? "pick" : "all", src: "all", sort: "deadline", q: "" };
+// 카톡 링크(#job=공고ID)로 들어오면 그 공고를 맨 위에 크게 보여줌
+const focusId = location.hash.startsWith("#job=") ? decodeURIComponent(location.hash.slice(5)) : null;
 const today = new Date(DATA.today + "T00:00:00");
 const dday = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
 const isNew = j => (today - new Date(j.first_seen + "T00:00:00")) / 86400000 <= 2;
@@ -173,7 +183,7 @@ function render() {
       ...others.map(a => `<a href="${esc(a.url)}">${esc(DATA.sources[a.source])}</a>`)].join(" · ");
     const tags = (j.categories || []).slice(0, 5).map(t => `<span>#${esc(t)}</span>`).join("");
     const meta = [j.career, j.location].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join("");
-    return `<div class="item ${j.pick ? "pick" : ""}" data-url="${esc(j.url)}">
+    return `<div class="item ${j.pick ? "pick" : ""} ${j.id === focusId ? "hl" : ""}" data-url="${esc(j.url)}">
       <div class="mark ${k === "관세법인" ? "firm" : k === "헤드헌팅" ? "hh" : ""}">${k === "헤드헌팅" ? "HH" : esc(initial(j.company))}</div>
       <div>
         <div class="company">${esc(isHH(j) ? "회사 비공개" : j.company)}
@@ -205,6 +215,25 @@ const errs = Object.entries(DATA.report || {}).filter(([, r]) => r.errors && r.e
 document.getElementById("footer").textContent =
   "출처: " + Object.values(DATA.sources).join(" · ") + " · 하루 3번 자동 업데이트" + (errs.length ? ` (이번에 못 가져온 사이트: ${errs.join(", ")})` : "");
 render();
+if (focusId) {
+  const box = document.getElementById("focus");
+  const j = DATA.jobs.find(x => x.id === focusId);
+  if (j) {
+    const d = dday(j.deadline);
+    const due = j.deadline ? dueText(j.deadline) + (d !== null && d >= 0 ? ` · ${d === 0 ? "오늘 마감" : "D-" + d}` : " · 마감됨")
+                           : esc(j.deadline_text || "채용 시 마감");
+    box.innerHTML = `<div class="focus"><span class="close" id="focusClose">닫기 ✕</span>
+      <div class="label">카톡에서 연 공고${j.pick ? " · ⭐ " + esc(j.pick) : ""}</div>
+      <div class="company">${esc(isHH(j) ? "회사 비공개" : j.company)}</div>
+      <div class="title">${esc(j.title)}</div>
+      <div class="meta">${[j.career, j.location, due].filter(Boolean).map(x => `<span>${x === due ? x : esc(x)}</span>`).join("")}</div>
+      <a class="go" href="${esc(j.url)}">${esc(DATA.sources[j.source])}에서 공고 원문 보기 →</a></div>`;
+  } else {
+    box.innerHTML = `<div class="focus"><span class="close" id="focusClose">닫기 ✕</span>
+      <div class="label">카톡에서 연 공고</div><div class="title">이 공고는 마감되어 목록에서 빠졌어요.</div></div>`;
+  }
+  document.getElementById("focusClose").onclick = () => { box.innerHTML = ""; history.replaceState(null, "", location.pathname); };
+}
 </script>
 </body>
 </html>

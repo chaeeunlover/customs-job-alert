@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 10:49",
+ "updated": "2026-12-20 14:39",
  "today": "2026-12-20",
  "sources": {
   "saramin": "사람인",
@@ -11,45 +11,7 @@
   "work24": "고용24",
   "bzpp": "비즈니스피플"
  },
- "report": {
-  "saramin": {
-   "count": 296,
-   "errors": []
-  },
-  "jobkorea": {
-   "count": 0,
-   "errors": [
-    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
-    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
-    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
-    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
-   ]
-  },
-  "peoplenjob": {
-   "count": 106,
-   "errors": []
-  },
-  "wanted": {
-   "count": 2,
-   "errors": []
-  },
-  "linkedin": {
-   "count": 67,
-   "errors": []
-  },
-  "incruit": {
-   "count": 95,
-   "errors": []
-  },
-  "work24": {
-   "count": 125,
-   "errors": []
-  },
-  "bzpp": {
-   "count": 242,
-   "errors": []
-  }
- },
+ "report": {},
  "jobs": [
   {
    "id": "saramin:55819086",
