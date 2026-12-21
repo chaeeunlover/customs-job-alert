@@ -10,9 +10,9 @@
    "location": "인천 부평구",
    "career": "경력7년↑",
    "categories": [
+    "관세법인",
     "관세사",
     "관세사무원",
-    "관세법인",
     "관세사",
     "관세사무원"
    ],
@@ -450,7 +450,7 @@
    "company": "인우관세사사무소",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55729835&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun",
    "location": "인천 미추홀구",
-   "career": "수출입 통관 업무 신입/경력직 모집ㅡ",
+   "career": "ㅡ[신규]수입/수출 관세사 수출입 통관 업무 신입/경력직 모집ㅡ",
    "categories": [],
    "deadline": "2027-01-01",
    "deadline_text": "01/01",
@@ -966,6 +966,10 @@
     {
      "source": "bzpp",
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261201A00034"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261221A00110"
     }
    ],
    "pick": null,
@@ -1229,6 +1233,55 @@
    "tag": "관세법인",
    "first_seen": "2026-12-20",
    "last_seen": "2026-12-20",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "saramin:55894333": {
+   "id": "saramin:55894333",
+   "source": "saramin",
+   "title": "[상공회의소]원산지증명센터 무역사무 직원 채용",
+   "company": "아이비커리어(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894333",
+   "location": "서울 중구",
+   "career": "경력무관",
+   "categories": [
+    "관세사",
+    "관세사무원",
+    "통관",
+    "포워더",
+    "무역사무원"
+   ],
+   "deadline": "2027-01-20",
+   "deadline_text": "01/20(수)",
+   "posted": "수정일 26/12/21",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "krcaa:16058": {
+   "id": "krcaa:16058",
+   "source": "krcaa",
+   "title": "수습관세사 채용 공고",
+   "company": "AK웅진관세법인 (본사)",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16058",
+   "location": "인천",
+   "career": "무관",
+   "categories": [
+    "관세사"
+   ],
+   "deadline": "2027-01-20",
+   "deadline_text": "01/20",
+   "posted": "",
+   "licensed": true,
+   "level": "core",
+   "tag": "관세법인",
+   "first_seen": "2026-12-21",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
