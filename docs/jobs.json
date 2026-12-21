@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 19:02",
- "today": "2026-12-21",
+ "updated": "2026-12-22 03:28",
+ "today": "2026-12-22",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -15,11 +15,11 @@
  },
  "report": {
   "saramin": {
-   "count": 300,
+   "count": 295,
    "errors": []
   },
   "jobkorea": {
-   "count": 113,
+   "count": 111,
    "errors": []
   },
   "peoplenjob": {
@@ -35,19 +35,19 @@
    ]
   },
   "linkedin": {
-   "count": 68,
+   "count": 69,
    "errors": []
   },
   "incruit": {
-   "count": 98,
+   "count": 95,
    "errors": []
   },
   "work24": {
-   "count": 125,
+   "count": 124,
    "errors": []
   },
   "bzpp": {
-   "count": 242,
+   "count": 241,
    "errors": []
   },
   "krcaa": {
@@ -83,7 +83,7 @@
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612110001883&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "관세법인",
     "관세사",
@@ -161,7 +161,7 @@
      "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16018"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "관세사",
     "관세사",
@@ -255,6 +255,10 @@
     {
      "source": "linkedin",
      "url": "https://www.linkedin.com/jobs/view/4503003782"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261221A00448"
     }
    ],
    "notify": false,
@@ -479,7 +483,7 @@
    "company": "인우관세사사무소",
    "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=55729835&infoTypeCd=CSI&infoTypeGroup=tb_workinfogubun",
    "location": "인천 미추홀구",
-   "career": "ㅡ[신규]수입/수출 관세사 수출입 통관 업무 신입/경력직 모집ㅡ",
+   "career": "수출입 통관 업무 신입/경력직 모집ㅡ",
    "deadline": "2027-01-01",
    "deadline_text": "01/01",
    "tag": "관세법인",
@@ -832,7 +836,16 @@
    "tag": "기업",
    "level": "core",
    "first_seen": "2026-12-17",
-   "also": [],
+   "also": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4502125586"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261221A00450"
+    }
+   ],
    "notify": false,
    "categories": [
     "법무·회계,",
