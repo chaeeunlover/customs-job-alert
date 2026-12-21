@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 00:04",
+ "updated": "2026-12-21 10:59",
  "today": "2026-12-21",
  "sources": {
   "saramin": "사람인",
@@ -15,20 +15,15 @@
  },
  "report": {
   "saramin": {
-   "count": 295,
+   "count": 296,
    "errors": []
   },
   "jobkorea": {
-   "count": 0,
-   "errors": [
-    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
-    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
-    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
-    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
-   ]
+   "count": 112,
+   "errors": []
   },
   "peoplenjob": {
-   "count": 103,
+   "count": 105,
    "errors": []
   },
   "wanted": {
@@ -40,13 +35,11 @@
    ]
   },
   "linkedin": {
-   "count": 58,
-   "errors": [
-    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
-   ]
+   "count": 67,
+   "errors": []
   },
   "incruit": {
-   "count": 94,
+   "count": 93,
    "errors": []
   },
   "work24": {
@@ -62,7 +55,7 @@
    "errors": []
   },
   "alio": {
-   "count": 0,
+   "count": 1,
    "errors": []
   }
  },
@@ -76,7 +69,7 @@
    "location": "인천 부평구",
    "career": "경력7년↑",
    "deadline": "2026-12-21",
-   "deadline_text": "내일마감",
+   "deadline_text": "오늘마감",
    "tag": "기업",
    "level": "core",
    "first_seen": "2026-12-14",
@@ -94,9 +87,9 @@
    "categories": [
     "관세사",
     "관세사무원",
-    "관세사무원",
+    "관세법인",
     "관세사",
-    "관세법인"
+    "관세사무원"
    ],
    "pick": "대기업"
   },
@@ -1009,7 +1002,12 @@
    "tag": "관세법인",
    "level": "core",
    "first_seen": "2026-12-20",
-   "also": [],
+   "also": [
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16054"
+    }
+   ],
    "notify": false,
    "categories": [
     "관세사"

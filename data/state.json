@@ -12,17 +12,17 @@
    "categories": [
     "관세사",
     "관세사무원",
-    "관세사무원",
+    "관세법인",
     "관세사",
-    "관세법인"
+    "관세사무원"
    ],
    "deadline": "2026-12-21",
-   "deadline_text": "내일마감",
+   "deadline_text": "오늘마감",
    "posted": "수정일 26/12/11",
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "incruit",
@@ -57,7 +57,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "peoplenjob",
@@ -94,7 +94,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "jobkorea",
@@ -136,7 +136,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "peoplenjob",
@@ -205,7 +205,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "work24",
@@ -239,7 +239,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "work24",
@@ -264,7 +264,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -284,7 +284,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "linkedin",
@@ -313,7 +313,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -333,7 +333,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "incruit",
@@ -358,7 +358,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": false,
    "pick": null
@@ -378,7 +378,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "linkedin",
@@ -403,7 +403,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -429,7 +429,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "work24",
@@ -458,7 +458,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": false,
    "pick": null
@@ -523,7 +523,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "jobkorea",
@@ -553,7 +553,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "bzpp",
@@ -584,7 +584,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": true,
    "pick": "대기업"
@@ -612,7 +612,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -639,7 +639,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -665,7 +665,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -691,7 +691,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "notify": false,
    "pick": null
@@ -746,7 +746,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "saramin",
@@ -773,7 +773,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
@@ -802,7 +802,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "wanted",
@@ -835,7 +835,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
@@ -858,7 +858,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "work24",
@@ -886,7 +886,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
@@ -910,7 +910,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "bzpp",
@@ -961,7 +961,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "bzpp",
@@ -989,7 +989,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "krcaa",
@@ -1017,8 +1017,13 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
-   "also": [],
+   "last_seen": "2026-12-21",
+   "also": [
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16054"
+    }
+   ],
    "pick": null,
    "notify": false
   },
@@ -1040,7 +1045,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
@@ -1063,7 +1068,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "krcaa",
@@ -1091,7 +1096,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
@@ -1114,7 +1119,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
@@ -1137,7 +1142,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [
     {
      "source": "krcaa",
@@ -1177,7 +1182,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
@@ -1200,7 +1205,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "also": [],
    "pick": null,
    "notify": false
