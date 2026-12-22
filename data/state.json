@@ -1329,6 +1329,35 @@
    "also": [],
    "pick": null,
    "notify": false
+  },
+  "incruit:2612220002961": {
+   "id": "incruit:2612220002961",
+   "source": "incruit",
+   "title": "배관세정원 모집",
+   "company": "(주)지케이공사",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002961",
+   "location": "서울 구로구",
+   "career": "경력무관",
+   "categories": [
+    "설치·정비·A/S,",
+    "전기·소방·설비,",
+    "환경·화학기능"
+   ],
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "also": [
+    {
+     "source": "work24",
+     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K120612612220048&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun"
+    }
+   ],
+   "pick": "공공기관",
+   "notify": true
   }
  },
  "archived": [

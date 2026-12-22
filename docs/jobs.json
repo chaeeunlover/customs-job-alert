@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 12:49",
+ "updated": "2026-12-22 18:53",
  "today": "2026-12-22",
  "sources": {
   "saramin": "사람인",
@@ -15,7 +15,7 @@
  },
  "report": {
   "saramin": {
-   "count": 298,
+   "count": 296,
    "errors": []
   },
   "jobkorea": {
@@ -23,7 +23,7 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 106,
+   "count": 107,
    "errors": []
   },
   "wanted": {
@@ -35,19 +35,22 @@
    ]
   },
   "linkedin": {
-   "count": 69,
-   "errors": []
+   "count": 29,
+   "errors": [
+    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+   ]
   },
   "incruit": {
-   "count": 98,
+   "count": 101,
    "errors": []
   },
   "work24": {
-   "count": 126,
+   "count": 125,
    "errors": []
   },
   "bzpp": {
-   "count": 243,
+   "count": 245,
    "errors": []
   },
   "krcaa": {
@@ -1284,6 +1287,33 @@
     "관세사"
    ],
    "pick": null
+  },
+  {
+   "id": "incruit:2612220002961",
+   "source": "incruit",
+   "title": "배관세정원 모집",
+   "company": "(주)지케이공사",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612220002961",
+   "location": "서울 구로구",
+   "career": "경력무관",
+   "deadline": null,
+   "deadline_text": "채용시",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-22",
+   "also": [
+    {
+     "source": "work24",
+     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K120612612220048&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun"
+    }
+   ],
+   "notify": true,
+   "categories": [
+    "설치·정비·A/S,",
+    "전기·소방·설비,",
+    "환경·화학기능"
+   ],
+   "pick": "공공기관"
   }
  ]
 }
