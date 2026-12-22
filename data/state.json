@@ -1176,6 +1176,14 @@
     {
      "source": "krcaa",
      "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16019"
+    },
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16064"
+    },
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16063"
     }
    ],
    "pick": null,
@@ -1294,6 +1302,29 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "krcaa:16061": {
+   "id": "krcaa:16061",
+   "source": "krcaa",
+   "title": "[관세법인 진솔] 경력 & 수습 관세사 채용 공고",
+   "company": "관세법인 진솔",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16061",
+   "location": "인천",
+   "career": "무관",
+   "categories": [
+    "관세사"
+   ],
+   "deadline": "2027-01-21",
+   "deadline_text": "01/21",
+   "posted": "",
+   "licensed": true,
+   "level": "core",
+   "tag": "관세법인",
+   "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
    "also": [],
    "pick": null,
