@@ -1,41 +1,6 @@
 {
  "initialized": true,
  "jobs": {
-  "saramin:55819086": {
-   "id": "saramin:55819086",
-   "source": "saramin",
-   "title": "한국지엠(주) Customs Manager 경력 채용 공고",
-   "company": "한국지엠(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819086",
-   "location": "인천 부평구",
-   "career": "경력7년↑",
-   "categories": [
-    "관세법인",
-    "관세사",
-    "관세사무원",
-    "관세사",
-    "관세사무원"
-   ],
-   "deadline": "2026-12-21",
-   "deadline_text": "오늘마감",
-   "posted": "수정일 26/12/11",
-   "level": "core",
-   "tag": "기업",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-21",
-   "also": [
-    {
-     "source": "incruit",
-     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001883"
-    },
-    {
-     "source": "work24",
-     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612110001883&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
-    }
-   ],
-   "notify": false,
-   "pick": "대기업"
-  },
   "saramin:55803101": {
    "id": "saramin:55803101",
    "source": "saramin",
@@ -57,7 +22,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "peoplenjob",
@@ -74,47 +39,6 @@
    ],
    "notify": false,
    "pick": null
-  },
-  "saramin:55768811": {
-   "id": "saramin:55768811",
-   "source": "saramin",
-   "title": "[딜로이트관세법인] 관세사 신입/경력",
-   "company": "안진회계법인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768811",
-   "location": "서울 영등포구",
-   "career": "경력무관",
-   "categories": [
-    "관세사",
-    "관세사",
-    "회계법인"
-   ],
-   "deadline": "2026-12-21",
-   "deadline_text": "12/21(월)",
-   "posted": "수정일 26/12/07",
-   "level": "core",
-   "tag": "관세법인",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493274"
-    },
-    {
-     "source": "peoplenjob",
-     "url": "https://www.peoplenjob.com/jobs/6332334"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261207A00170"
-    },
-    {
-     "source": "krcaa",
-     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16018"
-    }
-   ],
-   "notify": false,
-   "pick": "Big4 관세법인"
   },
   "saramin:55657061": {
    "id": "saramin:55657061",
@@ -136,7 +60,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "peoplenjob",
@@ -185,44 +109,6 @@
    "notify": false,
    "pick": null
   },
-  "jobkorea:50518182": {
-   "id": "jobkorea:50518182",
-   "source": "jobkorea",
-   "title": "Sr. Customs Tax Specialist",
-   "company": "에이에스엠엘코리아 유한회사",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518182",
-   "location": "경기 화성시",
-   "career": "경력10년↑",
-   "categories": [
-    "전기·전자·제어",
-    "세무담당자",
-    "관세사",
-    "무역사무원"
-   ],
-   "deadline": "2026-12-21",
-   "deadline_text": "12/21",
-   "posted": "",
-   "level": "core",
-   "tag": "기업",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
-   "also": [
-    {
-     "source": "work24",
-     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52081751&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4503003782"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261221A00448"
-    }
-   ],
-   "notify": false,
-   "pick": null
-  },
   "jobkorea:50458068": {
    "id": "jobkorea:50458068",
    "source": "jobkorea",
@@ -243,7 +129,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "work24",
@@ -268,7 +154,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -288,7 +174,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "linkedin",
@@ -317,7 +203,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -337,7 +223,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "incruit",
@@ -362,7 +248,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "notify": false,
    "pick": null
@@ -382,7 +268,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "linkedin",
@@ -407,7 +293,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -433,7 +319,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "work24",
@@ -527,41 +413,11 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "jobkorea",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50531214"
-    }
-   ],
-   "notify": false,
-   "pick": null
-  },
-  "bzpp:BR261208A00460": {
-   "id": "bzpp:BR261208A00460",
-   "source": "bzpp",
-   "title": "관세 담당자 · [H&L Advanced] 2026년 하반기 경력사원 채용",
-   "company": "H&L Advanced",
-   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261208A00460",
-   "location": "서울 강남구",
-   "career": "3년 이상",
-   "categories": [
-    "관세",
-    "통관",
-    "관세사",
-    "원산지 관리사"
-   ],
-   "deadline": "2026-12-21",
-   "deadline_text": "12/21",
-   "posted": "",
-   "level": "core",
-   "tag": "기업",
-   "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
-   "also": [
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261216A00036"
     }
    ],
    "notify": false,
@@ -588,7 +444,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "notify": true,
    "pick": "대기업"
@@ -643,7 +499,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -669,7 +525,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -695,45 +551,10 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "notify": false,
    "pick": null
-  },
-  "saramin:55840546": {
-   "id": "saramin:55840546",
-   "source": "saramin",
-   "title": "상장기업 관세사 채용",
-   "company": "탑커리어인사이트",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840546",
-   "location": "서울 마포구",
-   "career": "경력 3~5년",
-   "categories": [
-    "관세사",
-    "통관",
-    "수출입",
-    "관세사",
-    "관세환급"
-   ],
-   "deadline": "2026-12-21",
-   "deadline_text": "12/21(월)",
-   "posted": "수정일 26/12/15",
-   "level": "core",
-   "tag": "기업",
-   "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16",
-   "also": [
-    {
-     "source": "incruit",
-     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000030"
-    },
-    {
-     "source": "work24",
-     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612150000030&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
-    }
-   ],
-   "pick": null,
-   "notify": false
   },
   "peoplenjob:6337535": {
    "id": "peoplenjob:6337535",
@@ -750,7 +571,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "saramin",
@@ -777,7 +598,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "pick": null,
    "notify": false
@@ -806,7 +627,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "wanted",
@@ -839,7 +660,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "linkedin",
@@ -871,7 +692,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "work24",
@@ -899,7 +720,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "pick": null,
    "notify": false
@@ -923,7 +744,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "bzpp",
@@ -974,7 +795,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "bzpp",
@@ -1006,7 +827,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "krcaa",
@@ -1034,7 +855,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "krcaa",
@@ -1062,7 +883,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "pick": null,
    "notify": false
@@ -1085,7 +906,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "krcaa",
@@ -1113,7 +934,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "pick": null,
    "notify": false
@@ -1136,7 +957,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "pick": null,
    "notify": false
@@ -1159,7 +980,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "krcaa",
@@ -1279,7 +1100,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "pick": null,
    "notify": false
@@ -1302,7 +1123,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "pick": null,
    "notify": false
@@ -1325,7 +1146,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [],
    "pick": null,
    "notify": false
@@ -1349,7 +1170,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "also": [
     {
      "source": "work24",
@@ -1358,6 +1179,29 @@
    ],
    "pick": "공공기관",
    "notify": true
+  },
+  "krcaa:16065": {
+   "id": "krcaa:16065",
+   "source": "krcaa",
+   "title": "[유비스관세사무소] 경력 관세사 채용",
+   "company": "유비스관세사무소",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16065",
+   "location": "서울",
+   "career": "무관",
+   "categories": [
+    "관세사"
+   ],
+   "deadline": "2027-01-21",
+   "deadline_text": "01/21",
+   "posted": "",
+   "licensed": true,
+   "level": "core",
+   "tag": "관세법인",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "also": [],
+   "pick": null,
+   "notify": false
   }
  },
  "archived": [
@@ -1367,7 +1211,12 @@
   "krcaa:16048",
   "krcaa:16035",
   "krcaa:16024",
-  "krcaa:16036"
+  "krcaa:16036",
+  "saramin:55819086",
+  "saramin:55768811",
+  "jobkorea:50518182",
+  "bzpp:BR261208A00460",
+  "saramin:55840546"
  ],
  "digest_pending": [],
  "weekly_pending": [],

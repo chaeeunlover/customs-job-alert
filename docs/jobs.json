@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 18:53",
- "today": "2026-12-22",
+ "updated": "2026-12-23 01:25",
+ "today": "2026-12-23",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -15,7 +15,7 @@
  },
  "report": {
   "saramin": {
-   "count": 296,
+   "count": 300,
    "errors": []
   },
   "jobkorea": {
@@ -23,7 +23,7 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 107,
+   "count": 108,
    "errors": []
   },
   "wanted": {
@@ -35,14 +35,11 @@
    ]
   },
   "linkedin": {
-   "count": 29,
-   "errors": [
-    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
-   ]
+   "count": 68,
+   "errors": []
   },
   "incruit": {
-   "count": 101,
+   "count": 103,
    "errors": []
   },
   "work24": {
@@ -54,7 +51,7 @@
    "errors": []
   },
   "krcaa": {
-   "count": 22,
+   "count": 23,
    "errors": []
   },
   "alio": {
@@ -63,39 +60,6 @@
   }
  },
  "jobs": [
-  {
-   "id": "saramin:55819086",
-   "source": "saramin",
-   "title": "한국지엠(주) Customs Manager 경력 채용 공고",
-   "company": "한국지엠(주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819086",
-   "location": "인천 부평구",
-   "career": "경력7년↑",
-   "deadline": "2026-12-21",
-   "deadline_text": "오늘마감",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-14",
-   "also": [
-    {
-     "source": "incruit",
-     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612110001883"
-    },
-    {
-     "source": "work24",
-     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612110001883&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "관세법인",
-    "관세사",
-    "관세사무원",
-    "관세사",
-    "관세사무원"
-   ],
-   "pick": "대기업"
-  },
   {
    "id": "saramin:55803101",
    "source": "saramin",
@@ -132,45 +96,6 @@
     "수출입"
    ],
    "pick": null
-  },
-  {
-   "id": "saramin:55768811",
-   "source": "saramin",
-   "title": "[딜로이트관세법인] 관세사 신입/경력",
-   "company": "안진회계법인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768811",
-   "location": "서울 영등포구",
-   "career": "경력무관",
-   "deadline": "2026-12-21",
-   "deadline_text": "12/21(월)",
-   "tag": "관세법인",
-   "level": "core",
-   "first_seen": "2026-12-14",
-   "also": [
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50493274"
-    },
-    {
-     "source": "peoplenjob",
-     "url": "https://www.peoplenjob.com/jobs/6332334"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261207A00170"
-    },
-    {
-     "source": "krcaa",
-     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16018"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "관세사",
-    "관세사",
-    "회계법인"
-   ],
-   "pick": "Big4 관세법인"
   },
   {
    "id": "saramin:55657061",
@@ -234,42 +159,6 @@
    "categories": [
     "물류·운송·배송",
     "관세사"
-   ],
-   "pick": null
-  },
-  {
-   "id": "jobkorea:50518182",
-   "source": "jobkorea",
-   "title": "Sr. Customs Tax Specialist",
-   "company": "에이에스엠엘코리아 유한회사",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50518182",
-   "location": "경기 화성시",
-   "career": "경력10년↑",
-   "deadline": "2026-12-21",
-   "deadline_text": "12/21",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-14",
-   "also": [
-    {
-     "source": "work24",
-     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=52081751&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
-    },
-    {
-     "source": "linkedin",
-     "url": "https://www.linkedin.com/jobs/view/4503003782"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261221A00448"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "전기·전자·제어",
-    "세무담당자",
-    "관세사",
-    "무역사무원"
    ],
    "pick": null
   },
@@ -564,34 +453,6 @@
    "pick": null
   },
   {
-   "id": "bzpp:BR261208A00460",
-   "source": "bzpp",
-   "title": "관세 담당자 · [H&L Advanced] 2026년 하반기 경력사원 채용",
-   "company": "H&L Advanced",
-   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261208A00460",
-   "location": "서울 강남구",
-   "career": "3년 이상",
-   "deadline": "2026-12-21",
-   "deadline_text": "12/21",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-14",
-   "also": [
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261216A00036"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "관세",
-    "통관",
-    "관세사",
-    "원산지 관리사"
-   ],
-   "pick": null
-  },
-  {
    "id": "bzpp:BR260915A00045",
    "source": "bzpp",
    "title": "글로벌 관세대응 및 FTA, 통상업무 담당자 · 9월 경력채용",
@@ -711,39 +572,6 @@
     "Trade Compliance",
     "bonded factory",
     "customs declarations"
-   ],
-   "pick": null
-  },
-  {
-   "id": "saramin:55840546",
-   "source": "saramin",
-   "title": "상장기업 관세사 채용",
-   "company": "탑커리어인사이트",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55840546",
-   "location": "서울 마포구",
-   "career": "경력 3~5년",
-   "deadline": "2026-12-21",
-   "deadline_text": "12/21(월)",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-15",
-   "also": [
-    {
-     "source": "incruit",
-     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612150000030"
-    },
-    {
-     "source": "work24",
-     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612150000030&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "관세사",
-    "통관",
-    "수출입",
-    "관세사",
-    "관세환급"
    ],
    "pick": null
   },
@@ -1314,6 +1142,26 @@
     "환경·화학기능"
    ],
    "pick": "공공기관"
+  },
+  {
+   "id": "krcaa:16065",
+   "source": "krcaa",
+   "title": "[유비스관세사무소] 경력 관세사 채용",
+   "company": "유비스관세사무소",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16065",
+   "location": "서울",
+   "career": "무관",
+   "deadline": "2027-01-21",
+   "deadline_text": "01/21",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-23",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
   }
  ]
 }
