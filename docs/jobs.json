@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23 18:31",
- "today": "2026-12-23",
+ "updated": "2026-12-24 01:19",
+ "today": "2026-12-24",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -15,15 +15,20 @@
  },
  "report": {
   "saramin": {
-   "count": 303,
+   "count": 302,
    "errors": []
   },
   "jobkorea": {
-   "count": 110,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
+   ]
   },
   "peoplenjob": {
-   "count": 109,
+   "count": 108,
    "errors": []
   },
   "wanted": {
@@ -35,28 +40,39 @@
    ]
   },
   "linkedin": {
-   "count": 69,
+   "count": 67,
    "errors": []
   },
   "incruit": {
-   "count": 105,
+   "count": 104,
    "errors": []
   },
   "work24": {
-   "count": 122,
+   "count": 123,
    "errors": []
   },
   "bzpp": {
-   "count": 245,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
+   ]
   },
   "krcaa": {
    "count": 21,
    "errors": []
   },
   "alio": {
-   "count": 1,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "FTA: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo"
+   ]
   }
  },
  "jobs": [
@@ -581,29 +597,6 @@
    "pick": null
   },
   {
-   "id": "peoplenjob:6337535",
-   "source": "peoplenjob",
-   "title": "[의류기업] 관세사 경력",
-   "company": "(주)HR컨설팅그룹",
-   "url": "https://www.peoplenjob.com/jobs/6337535",
-   "location": "서울",
-   "career": "사원 / 대리.과장",
-   "deadline": "2026-12-22",
-   "deadline_text": "12.22",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-16",
-   "also": [
-    {
-     "source": "saramin",
-     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55864130"
-    }
-   ],
-   "notify": false,
-   "categories": [],
-   "pick": null
-  },
-  {
    "id": "incruit:2612150003340",
    "source": "incruit",
    "title": "[의류기업] 관세사 경력",
@@ -764,7 +757,7 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "과장",
     "차장",
