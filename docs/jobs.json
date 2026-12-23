@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 01:25",
+ "updated": "2026-12-23 12:15",
  "today": "2026-12-23",
  "sources": {
   "saramin": "사람인",
@@ -15,11 +15,14 @@
  },
  "report": {
   "saramin": {
-   "count": 300,
-   "errors": []
+   "count": 231,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchwo",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchwo"
+   ]
   },
   "jobkorea": {
-   "count": 110,
+   "count": 109,
    "errors": []
   },
   "peoplenjob": {
@@ -35,15 +38,15 @@
    ]
   },
   "linkedin": {
-   "count": 68,
+   "count": 69,
    "errors": []
   },
   "incruit": {
-   "count": 103,
+   "count": 104,
    "errors": []
   },
   "work24": {
-   "count": 125,
+   "count": 127,
    "errors": []
   },
   "bzpp": {
@@ -51,7 +54,7 @@
    "errors": []
   },
   "krcaa": {
-   "count": 23,
+   "count": 22,
    "errors": []
   },
   "alio": {
@@ -1068,11 +1071,11 @@
    "also": [],
    "notify": false,
    "categories": [
-    "관세사",
-    "관세사무원",
-    "통관",
-    "포워더",
-    "무역사무원"
+    "원산지관리사",
+    "무역사무원",
+    "해상무역",
+    "무역영어",
+    "항공무역"
    ],
    "pick": null
   },
@@ -1160,6 +1163,94 @@
    "notify": false,
    "categories": [
     "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "linkedin:4503003782",
+   "source": "linkedin",
+   "title": "Sr. Customs Tax Specialist",
+   "company": "ASML",
+   "url": "https://www.linkedin.com/jobs/view/4503003782",
+   "location": "화성시",
+   "career": "",
+   "deadline": null,
+   "deadline_text": "",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-23",
+   "also": [],
+   "notify": false,
+   "categories": [],
+   "pick": null
+  },
+  {
+   "id": "bzpp:BR261216A00036",
+   "source": "bzpp",
+   "title": "관세 · [H&L Advanced] 2026년 하반기 경력사원 채용",
+   "company": "H&L Advanced",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261216A00036",
+   "location": "서울 강남구",
+   "career": "3년 이상",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-23",
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261208A00460"
+    }
+   ],
+   "notify": false,
+   "categories": [
+    "관세",
+    "통관",
+    "환급",
+    "품목분류",
+    "원산지증명",
+    "관세사"
+   ],
+   "pick": null
+  },
+  {
+   "id": "bzpp:BR261207A00170",
+   "source": "bzpp",
+   "title": "[딜로이트관세법인] 관세사 신입/경력",
+   "company": "안진회계법인",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261207A00170",
+   "location": "서울 영등포구",
+   "career": "경력 무관",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-23",
+   "also": [],
+   "notify": true,
+   "categories": [
+    "관세사"
+   ],
+   "pick": "Big4 관세법인"
+  },
+  {
+   "id": "bzpp:BR261221A00448",
+   "source": "bzpp",
+   "title": "Sr. Customs Tax SpecialistSr. Customs Tax Specialist",
+   "company": "에이에스엠엘코리아 (ASML)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261221A00448",
+   "location": "경기 화성시",
+   "career": "10~15년",
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-23",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "Coordinate AEO compliance"
    ],
    "pick": null
   }
