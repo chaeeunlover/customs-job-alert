@@ -500,7 +500,12 @@
    "tag": "기업",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-23",
-   "also": [],
+   "also": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4495256160"
+    }
+   ],
    "notify": true,
    "pick": "외국계"
   },
@@ -1088,11 +1093,11 @@
    "location": "서울 중구",
    "career": "경력무관",
    "categories": [
-    "원산지관리사",
-    "무역사무원",
-    "해상무역",
-    "무역영어",
-    "항공무역"
+    "관세사",
+    "관세사무원",
+    "통관",
+    "포워더",
+    "무역사무원"
    ],
    "deadline": "2027-01-20",
    "deadline_text": "01/20(수)",
@@ -1290,6 +1295,48 @@
    ],
    "deadline": null,
    "deadline_text": "채용 시 마감",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "incruit:2612230002705": {
+   "id": "incruit:2612230002705",
+   "source": "incruit",
+   "title": "국제무역 분야, 경험을 쌓고 성장하고 싶은 관세/무역 전문가를 모집합니다",
+   "company": "(주)에브라임",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230002705",
+   "location": "서울 금천구",
+   "career": "경력 1년↑",
+   "categories": [
+    "무역사무"
+   ],
+   "deadline": "2027-01-08",
+   "deadline_text": "01/08",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "work24:K120612612230034": {
+   "id": "work24:K120612612230034",
+   "source": "work24",
+   "title": "국제무역 분야, 경험을 쌓고 성장하고 싶은 관세/무역 전문가를 모...",
+   "company": "(주)아이블에프앤씨",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K120612612230034&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
+   "location": "서울특별시 금천구 디지털로",
+   "career": "경력1년",
+   "categories": [],
+   "deadline": "2027-01-08",
+   "deadline_text": "01/08",
    "posted": "",
    "level": "core",
    "tag": "기업",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 12:15",
+ "updated": "2026-12-23 18:31",
  "today": "2026-12-23",
  "sources": {
   "saramin": "사람인",
@@ -15,18 +15,15 @@
  },
  "report": {
   "saramin": {
-   "count": 231,
-   "errors": [
-    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchwo",
-    "관세: ConnectTimeout HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchwo"
-   ]
+   "count": 303,
+   "errors": []
   },
   "jobkorea": {
-   "count": 109,
+   "count": 110,
    "errors": []
   },
   "peoplenjob": {
-   "count": 108,
+   "count": 109,
    "errors": []
   },
   "wanted": {
@@ -42,11 +39,11 @@
    "errors": []
   },
   "incruit": {
-   "count": 104,
+   "count": 105,
    "errors": []
   },
   "work24": {
-   "count": 127,
+   "count": 122,
    "errors": []
   },
   "bzpp": {
@@ -54,7 +51,7 @@
    "errors": []
   },
   "krcaa": {
-   "count": 22,
+   "count": 21,
    "errors": []
   },
   "alio": {
@@ -518,7 +515,12 @@
    "tag": "기업",
    "level": "core",
    "first_seen": "2026-12-14",
-   "also": [],
+   "also": [
+    {
+     "source": "linkedin",
+     "url": "https://www.linkedin.com/jobs/view/4495256160"
+    }
+   ],
    "notify": true,
    "categories": [
     "Customs Compliance",
@@ -1071,11 +1073,11 @@
    "also": [],
    "notify": false,
    "categories": [
-    "원산지관리사",
-    "무역사무원",
-    "해상무역",
-    "무역영어",
-    "항공무역"
+    "관세사",
+    "관세사무원",
+    "통관",
+    "포워더",
+    "무역사무원"
    ],
    "pick": null
   },
@@ -1252,6 +1254,44 @@
    "categories": [
     "Coordinate AEO compliance"
    ],
+   "pick": null
+  },
+  {
+   "id": "incruit:2612230002705",
+   "source": "incruit",
+   "title": "국제무역 분야, 경험을 쌓고 성장하고 싶은 관세/무역 전문가를 모집합니다",
+   "company": "(주)에브라임",
+   "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2612230002705",
+   "location": "서울 금천구",
+   "career": "경력 1년↑",
+   "deadline": "2027-01-08",
+   "deadline_text": "01/08",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-23",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "무역사무"
+   ],
+   "pick": null
+  },
+  {
+   "id": "work24:K120612612230034",
+   "source": "work24",
+   "title": "국제무역 분야, 경험을 쌓고 성장하고 싶은 관세/무역 전문가를 모...",
+   "company": "(주)아이블에프앤씨",
+   "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=K120612612230034&infoTypeCd=VALIDATION&infoTypeGroup=tb_workinfogubun",
+   "location": "서울특별시 금천구 디지털로",
+   "career": "경력1년",
+   "deadline": "2027-01-08",
+   "deadline_text": "01/08",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-23",
+   "also": [],
+   "notify": false,
+   "categories": [],
    "pick": null
   }
  ]
