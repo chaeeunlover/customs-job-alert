@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24 18:47",
- "today": "2026-12-24",
+ "updated": "2026-12-25 01:07",
+ "today": "2026-12-25",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -23,7 +23,7 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 109,
+   "count": 108,
    "errors": []
   },
   "wanted": {
@@ -39,7 +39,7 @@
    "errors": []
   },
   "incruit": {
-   "count": 103,
+   "count": 102,
    "errors": []
   },
   "work24": {
@@ -47,8 +47,14 @@
    "errors": []
   },
   "bzpp": {
-   "count": 245,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
+   ]
   },
   "krcaa": {
    "count": 22,
@@ -132,7 +138,7 @@
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00380"
     }
    ],
-   "notify": true,
+   "notify": false,
    "categories": [
     "재무기획",
     "재무",
@@ -140,27 +146,6 @@
     "생명공학"
    ],
    "pick": "외국계"
-  },
-  {
-   "id": "jobkorea:50418228",
-   "source": "jobkorea",
-   "title": "관세사 채용의건",
-   "company": "관세법인조양",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50418228",
-   "location": "서울 강서구",
-   "career": "경력1년↑",
-   "deadline": "2026-12-23",
-   "deadline_text": "12/23",
-   "tag": "관세법인",
-   "level": "core",
-   "first_seen": "2026-12-14",
-   "also": [],
-   "notify": false,
-   "categories": [
-    "물류·운송·배송",
-    "관세사"
-   ],
-   "pick": null
   },
   {
    "id": "jobkorea:50458068",
@@ -713,41 +698,6 @@
     "협회"
    ],
    "pick": null
-  },
-  {
-   "id": "bzpp:BR261217A00106",
-   "source": "bzpp",
-   "title": "유명 외국계 한국법인 - trade compliance",
-   "company": "헤드헌팅(회사 비공개)",
-   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00106",
-   "location": "서울 강남구",
-   "career": "10년 이상",
-   "deadline": "2026-12-23",
-   "deadline_text": "12/23",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-18",
-   "also": [
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261210A00046"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261203A00089"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "과장",
-    "차장",
-    "부장"
-   ],
-   "pick": "외국계"
   },
   {
    "id": "bzpp:BR261117A00220",
