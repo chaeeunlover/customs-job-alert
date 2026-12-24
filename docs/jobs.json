@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 01:19",
+ "updated": "2026-12-24 12:07",
  "today": "2026-12-24",
  "sources": {
   "saramin": "사람인",
@@ -19,16 +19,11 @@
    "errors": []
   },
   "jobkorea": {
-   "count": 0,
-   "errors": [
-    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
-    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
-    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
-    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
-   ]
+   "count": 110,
+   "errors": []
   },
   "peoplenjob": {
-   "count": 108,
+   "count": 106,
    "errors": []
   },
   "wanted": {
@@ -40,39 +35,30 @@
    ]
   },
   "linkedin": {
-   "count": 67,
-   "errors": []
+   "count": 48,
+   "errors": [
+    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+   ]
   },
   "incruit": {
-   "count": 104,
+   "count": 103,
    "errors": []
   },
   "work24": {
-   "count": 123,
+   "count": 127,
    "errors": []
   },
   "bzpp": {
-   "count": 0,
-   "errors": [
-    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
-   ]
+   "count": 245,
+   "errors": []
   },
   "krcaa": {
    "count": 21,
    "errors": []
   },
   "alio": {
-   "count": 0,
-   "errors": [
-    "관세사: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
-    "관세: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
-    "원산지: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
-    "FTA: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo"
-   ]
+   "count": 1,
+   "errors": []
   }
  },
  "jobs": [
@@ -122,7 +108,7 @@
    "location": "서울 강남구",
    "career": "경력4년↑",
    "deadline": "2026-12-24",
-   "deadline_text": "12/24(목)",
+   "deadline_text": "오늘마감",
    "tag": "기업",
    "level": "core",
    "first_seen": "2026-12-14",
