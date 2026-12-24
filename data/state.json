@@ -1320,6 +1320,80 @@
    "also": [],
    "pick": null,
    "notify": false
+  },
+  "saramin:55924112": {
+   "id": "saramin:55924112",
+   "source": "saramin",
+   "title": "관세사 채용공고-본사(AEO, 관세심사 컨설팅 유경력자 우대)",
+   "company": "HTNS관세법인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55924112",
+   "location": "경기 수원시 영통구",
+   "career": "경력 1~5년",
+   "categories": [
+    "관세사",
+    "관세법인",
+    "물류업",
+    "무역업",
+    "물류센터"
+   ],
+   "deadline": "2027-01-08",
+   "deadline_text": "01/08(금)",
+   "posted": "26/12/24",
+   "level": "core",
+   "tag": "관세법인",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "saramin:55921789": {
+   "id": "saramin:55921789",
+   "source": "saramin",
+   "title": "2027년 제1회 공무직 등 근로자 채용 공고(원산지표시조사원)",
+   "company": "국립수산물품질관리원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921789",
+   "location": "인천 제물포구",
+   "career": "경력무관",
+   "categories": [
+    "원산지관리사",
+    "조사원",
+    "홍보",
+    "공공기관"
+   ],
+   "deadline": null,
+   "deadline_text": "진행예정",
+   "posted": "수정일 26/12/24",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "krcaa:16070": {
+   "id": "krcaa:16070",
+   "source": "krcaa",
+   "title": "[HTNS관세법인] 관세사 채용공고",
+   "company": "에치티앤에스관세법인",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16070",
+   "location": "경기",
+   "career": "경력5년 미만",
+   "categories": [
+    "관세사"
+   ],
+   "deadline": "2027-01-08",
+   "deadline_text": "01/08",
+   "posted": "",
+   "licensed": true,
+   "level": "core",
+   "tag": "관세법인",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "also": [],
+   "pick": null,
+   "notify": false
   }
  },
  "archived": [
