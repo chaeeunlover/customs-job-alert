@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25 18:55",
- "today": "2026-12-25",
+ "updated": "2026-12-26 01:11",
+ "today": "2026-12-26",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -15,15 +15,15 @@
  },
  "report": {
   "saramin": {
-   "count": 298,
+   "count": 296,
    "errors": []
   },
   "jobkorea": {
-   "count": 111,
+   "count": 110,
    "errors": []
   },
   "peoplenjob": {
-   "count": 111,
+   "count": 110,
    "errors": []
   },
   "wanted": {
@@ -35,39 +35,28 @@
    ]
   },
   "linkedin": {
-   "count": 67,
+   "count": 66,
    "errors": []
   },
   "incruit": {
-   "count": 103,
+   "count": 104,
    "errors": []
   },
   "work24": {
-   "count": 126,
+   "count": 125,
    "errors": []
   },
   "bzpp": {
-   "count": 0,
-   "errors": [
-    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
-   ]
+   "count": 244,
+   "errors": []
   },
   "krcaa": {
    "count": 22,
    "errors": []
   },
   "alio": {
-   "count": 0,
-   "errors": [
-    "관세사: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
-    "관세: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
-    "원산지: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
-    "FTA: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo"
-   ]
+   "count": 1,
+   "errors": []
   }
  },
  "jobs": [
@@ -107,50 +96,6 @@
     "수출입"
    ],
    "pick": null
-  },
-  {
-   "id": "saramin:55657061",
-   "source": "saramin",
-   "title": "Global Trade Compliance Specialist (관세·무역 컴플라이언스)",
-   "company": "써모피셔사이언티픽 코리아 (주)",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55657061",
-   "location": "서울 강남구",
-   "career": "경력4년↑",
-   "deadline": "2026-12-24",
-   "deadline_text": "오늘마감",
-   "tag": "기업",
-   "level": "core",
-   "first_seen": "2026-12-14",
-   "also": [
-    {
-     "source": "peoplenjob",
-     "url": "https://www.peoplenjob.com/jobs/6324431"
-    },
-    {
-     "source": "jobkorea",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50423070"
-    },
-    {
-     "source": "work24",
-     "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=51998681&infoTypeCd=CJK&infoTypeGroup=tb_workinfogubun"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261116A00406"
-    },
-    {
-     "source": "bzpp",
-     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00380"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "재무기획",
-    "재무",
-    "바이오",
-    "생명공학"
-   ],
-   "pick": "외국계"
   },
   {
    "id": "jobkorea:50458068",
@@ -1315,6 +1260,14 @@
     {
      "source": "bzpp",
      "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00106"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261210A00046"
     }
    ],
    "notify": true,
