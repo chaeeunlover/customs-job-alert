@@ -421,7 +421,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "also": [],
    "notify": true,
    "pick": "대기업"
@@ -507,7 +507,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -533,7 +533,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "also": [],
    "notify": false,
    "pick": null
@@ -715,7 +715,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "also": [
     {
      "source": "bzpp",
@@ -1165,7 +1165,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "also": [
     {
      "source": "bzpp",
@@ -1192,7 +1192,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "also": [],
    "pick": "Big4 관세법인",
    "notify": true
@@ -1214,7 +1214,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "also": [],
    "pick": null,
    "notify": false
@@ -1283,7 +1283,12 @@
    "tag": "관세법인",
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-25",
-   "also": [],
+   "also": [
+    {
+     "source": "jobkorea",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50595496"
+    }
+   ],
    "pick": null,
    "notify": false
   },
@@ -1334,6 +1339,35 @@
    "also": [],
    "pick": null,
    "notify": false
+  },
+  "bzpp:BR261203A00089": {
+   "id": "bzpp:BR261203A00089",
+   "source": "bzpp",
+   "title": "유명 외국계 한국법인 - trade compliance",
+   "company": "헤드헌팅(회사 비공개)",
+   "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261203A00089",
+   "location": "서울 강남구",
+   "career": "10년 이상",
+   "categories": [
+    "과장",
+    "차장",
+    "부장"
+   ],
+   "deadline": null,
+   "deadline_text": "채용 시 마감",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261125A00268"
+    }
+   ],
+   "pick": "외국계",
+   "notify": true
   }
  },
  "archived": [
