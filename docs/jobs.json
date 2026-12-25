@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 11:59",
+ "updated": "2026-12-25 18:55",
  "today": "2026-12-25",
  "sources": {
   "saramin": "사람인",
@@ -15,7 +15,7 @@
  },
  "report": {
   "saramin": {
-   "count": 296,
+   "count": 298,
    "errors": []
   },
   "jobkorea": {
@@ -23,7 +23,7 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 109,
+   "count": 111,
    "errors": []
   },
   "wanted": {
@@ -43,20 +43,31 @@
    "errors": []
   },
   "work24": {
-   "count": 127,
+   "count": 126,
    "errors": []
   },
   "bzpp": {
-   "count": 244,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
+   ]
   },
   "krcaa": {
    "count": 22,
    "errors": []
   },
   "alio": {
-   "count": 1,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "FTA: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo"
+   ]
   }
  },
  "jobs": [
