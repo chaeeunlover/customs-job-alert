@@ -1330,6 +1330,35 @@
    ],
    "pick": "외국계",
    "notify": true
+  },
+  "peoplenjob:6324431": {
+   "id": "peoplenjob:6324431",
+   "source": "peoplenjob",
+   "title": "Global Trade Compliance Specialist (관세·무역 컴플라이언스)",
+   "company": "써모피셔사이언티픽코리아",
+   "url": "https://www.peoplenjob.com/jobs/6324431",
+   "location": "서울 강남",
+   "career": "사원 / 대리.과장",
+   "categories": [],
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26",
+   "also": [
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261217A00380"
+    },
+    {
+     "source": "bzpp",
+     "url": "https://www.bzpp.co.kr/biz/businessDetailView/BR261116A00406"
+    }
+   ],
+   "pick": "외국계",
+   "notify": true
   }
  },
  "archived": [
