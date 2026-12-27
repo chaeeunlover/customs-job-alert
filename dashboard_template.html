@@ -208,8 +208,25 @@ document.getElementById("sort").onclick = e => { const v = e.target.dataset.v; i
 document.getElementById("list").onclick = e => {
   if (e.target.closest("a")) return;
   const item = e.target.closest(".item");
-  if (item) location.href = item.dataset.url;
+  if (item) openJob(item.dataset.url);
 };
+// 카톡 안의 브라우저에서는 일부 채용 사이트가 안 열려서, 폰 기본 브라우저(크롬·사파리)로 넘김.
+// 넘어가지 않으면(화면이 그대로면) 원래대로 카톡 안에서 엶
+function openJob(url) {
+  if (!/KAKAOTALK/i.test(navigator.userAgent)) { location.href = url; return; }
+  let left = false;
+  const mark = () => { left = true; };
+  document.addEventListener("visibilitychange", mark, { once: true });
+  window.addEventListener("blur", mark, { once: true });
+  window.addEventListener("pagehide", mark, { once: true });
+  location.href = "kakaotalk://web/openExternal?url=" + encodeURIComponent(url);
+  setTimeout(() => { if (!left && !document.hidden) location.href = url; }, 2000);
+}
+document.addEventListener("click", e => {
+  const a = e.target.closest('a[href^="http"]');
+  if (a && /KAKAOTALK/i.test(navigator.userAgent)) { e.preventDefault(); openJob(a.href); }
+});
+window.addEventListener("hashchange", () => { if (location.hash.startsWith("#job=")) location.reload(); });
 document.getElementById("q").oninput = e => { S.q = e.target.value; render(); };
 const errs = Object.entries(DATA.report || {}).filter(([, r]) => r.errors && r.errors.length && !r.count).map(([s]) => DATA.sources[s]);
 document.getElementById("footer").textContent =
