@@ -199,7 +199,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "also": [
     {
      "source": "linkedin",
@@ -1359,6 +1359,29 @@
    ],
    "pick": "외국계",
    "notify": true
+  },
+  "krcaa:16073": {
+   "id": "krcaa:16073",
+   "source": "krcaa",
+   "title": "관세사 채용 (신입 및 경력)",
+   "company": "신주원합동관세사무소",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16073",
+   "location": "서울",
+   "career": "무관",
+   "categories": [
+    "관세사"
+   ],
+   "deadline": "2027-01-25",
+   "deadline_text": "01/25",
+   "posted": "",
+   "licensed": true,
+   "level": "core",
+   "tag": "관세법인",
+   "first_seen": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "also": [],
+   "pick": null,
+   "notify": false
   }
  },
  "archived": [

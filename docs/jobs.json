@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 11:26",
+ "updated": "2026-12-27 18:51",
  "today": "2026-12-27",
  "sources": {
   "saramin": "사람인",
@@ -15,11 +15,11 @@
  },
  "report": {
   "saramin": {
-   "count": 302,
+   "count": 301,
    "errors": []
   },
   "jobkorea": {
-   "count": 109,
+   "count": 110,
    "errors": []
   },
   "peoplenjob": {
@@ -35,30 +35,39 @@
    ]
   },
   "linkedin": {
-   "count": 59,
-   "errors": [
-    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
-   ]
+   "count": 67,
+   "errors": []
   },
   "incruit": {
    "count": 102,
    "errors": []
   },
   "work24": {
-   "count": 125,
+   "count": 124,
    "errors": []
   },
   "bzpp": {
-   "count": 244,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
+   ]
   },
   "krcaa": {
-   "count": 22,
+   "count": 21,
    "errors": []
   },
   "alio": {
-   "count": 1,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo",
+    "FTA: ConnectTimeout HTTPSConnectionPool(host='job.alio.go.kr', port=443): Max retries exceeded with url: /recruit.do (Caused by ConnectTimeo"
+   ]
   }
  },
  "jobs": [
@@ -1306,6 +1315,26 @@
    "notify": true,
    "categories": [],
    "pick": "외국계"
+  },
+  {
+   "id": "krcaa:16073",
+   "source": "krcaa",
+   "title": "관세사 채용 (신입 및 경력)",
+   "company": "신주원합동관세사무소",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16073",
+   "location": "서울",
+   "career": "무관",
+   "deadline": "2027-01-25",
+   "deadline_text": "01/25",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2026-12-27",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "관세사"
+   ],
+   "pick": null
   }
  ]
 }
