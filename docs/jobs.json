@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 00:29",
+ "updated": "2026-12-27 11:26",
  "today": "2026-12-27",
  "sources": {
   "saramin": "사람인",
@@ -19,11 +19,11 @@
    "errors": []
   },
   "jobkorea": {
-   "count": 110,
+   "count": 109,
    "errors": []
   },
   "peoplenjob": {
-   "count": 108,
+   "count": 107,
    "errors": []
   },
   "wanted": {
@@ -35,13 +35,13 @@
    ]
   },
   "linkedin": {
-   "count": 58,
+   "count": 59,
    "errors": [
     "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 104,
+   "count": 102,
    "errors": []
   },
   "work24": {
