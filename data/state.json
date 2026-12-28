@@ -199,7 +199,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "also": [
     {
      "source": "linkedin",
@@ -734,6 +734,10 @@
     {
      "source": "krcaa",
      "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16054"
+    },
+    {
+     "source": "krcaa",
+     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16076"
     }
    ],
    "pick": null,
@@ -1378,6 +1382,49 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "linkedin:4505563621": {
+   "id": "linkedin:4505563621",
+   "source": "linkedin",
+   "title": "Dr.Jart+ Import/Export & Customs Operations Assistant Manager",
+   "company": "The Estée Lauder Companies Inc.",
+   "url": "https://www.linkedin.com/jobs/view/4505563621",
+   "location": "서울",
+   "career": "",
+   "categories": [],
+   "deadline": null,
+   "deadline_text": "",
+   "posted": "2026-12-28",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "krcaa:16075": {
+   "id": "krcaa:16075",
+   "source": "krcaa",
+   "title": "[신한관세법인] 서울본사 가치성장본부 경력직 관세사 채용공고",
+   "company": "신한관세법인",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16075",
+   "location": "서울",
+   "career": "경력5년 미만",
+   "categories": [
+    "관세사"
+   ],
+   "deadline": "2027-01-27",
+   "deadline_text": "01/27",
+   "posted": "",
+   "licensed": true,
+   "level": "core",
+   "tag": "관세법인",
+   "first_seen": "2026-12-28",
    "last_seen": "2026-12-28",
    "also": [],
    "pick": null,
