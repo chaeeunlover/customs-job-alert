@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:39",
+ "updated": "2026-12-29 19:24",
  "today": "2026-12-29",
  "sources": {
   "saramin": "사람인",
@@ -15,15 +15,15 @@
  },
  "report": {
   "saramin": {
-   "count": 303,
+   "count": 293,
    "errors": []
   },
   "jobkorea": {
-   "count": 111,
+   "count": 112,
    "errors": []
   },
   "peoplenjob": {
-   "count": 109,
+   "count": 110,
    "errors": []
   },
   "wanted": {
@@ -35,7 +35,7 @@
    ]
   },
   "linkedin": {
-   "count": 65,
+   "count": 68,
    "errors": []
   },
   "incruit": {
@@ -43,7 +43,7 @@
    "errors": []
   },
   "work24": {
-   "count": 132,
+   "count": 133,
    "errors": []
   },
   "bzpp": {
@@ -316,7 +316,12 @@
    "tag": "관세법인",
    "level": "core",
    "first_seen": "2026-12-14",
-   "also": [],
+   "also": [
+    {
+     "source": "saramin",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55953876"
+    }
+   ],
    "notify": false,
    "categories": [],
    "pick": null
@@ -954,11 +959,11 @@
    "also": [],
    "notify": false,
    "categories": [
-    "원산지관리사",
-    "무역사무원",
-    "무역영어",
-    "해상무역",
-    "항공무역"
+    "관세사",
+    "관세사무원",
+    "통관",
+    "포워더",
+    "무역사무원"
    ],
    "pick": null
   },
