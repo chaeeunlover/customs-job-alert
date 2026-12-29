@@ -22,7 +22,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "peoplenjob",
@@ -105,7 +105,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "linkedin",
@@ -134,7 +134,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -179,7 +179,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "notify": false,
    "pick": null
@@ -199,7 +199,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "linkedin",
@@ -224,7 +224,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -250,7 +250,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "work24",
@@ -279,7 +279,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "saramin",
@@ -380,7 +380,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "notify": true,
    "pick": "대기업"
@@ -435,7 +435,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "linkedin",
@@ -466,7 +466,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "notify": true,
    "pick": "외국계"
@@ -492,7 +492,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "notify": false,
    "pick": null
@@ -543,7 +543,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "wanted",
@@ -576,7 +576,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "linkedin",
@@ -608,7 +608,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "work24",
@@ -674,7 +674,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "bzpp",
@@ -706,7 +706,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "krcaa",
@@ -734,7 +734,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "krcaa",
@@ -766,7 +766,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -789,7 +789,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "krcaa",
@@ -817,7 +817,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -840,7 +840,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -863,7 +863,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "krcaa",
@@ -971,11 +971,11 @@
    "location": "서울 중구",
    "career": "경력무관",
    "categories": [
-    "관세사",
-    "관세사무원",
-    "통관",
-    "포워더",
-    "무역사무원"
+    "원산지관리사",
+    "무역사무원",
+    "무역영어",
+    "해상무역",
+    "항공무역"
    ],
    "deadline": "2027-01-20",
    "deadline_text": "01/20(수)",
@@ -983,7 +983,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1006,7 +1006,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1029,7 +1029,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1053,7 +1053,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "work24",
@@ -1081,7 +1081,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1101,7 +1101,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1128,7 +1128,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "bzpp",
@@ -1155,7 +1155,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": "Big4 관세법인",
    "notify": true
@@ -1177,7 +1177,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1199,7 +1199,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1219,7 +1219,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1233,10 +1233,8 @@
    "location": "경기 수원시 영통구",
    "career": "경력 1~5년",
    "categories": [
-    "관세사",
     "관세법인",
-    "물류업",
-    "무역업",
+    "관세사",
     "물류센터"
    ],
    "deadline": "2027-01-08",
@@ -1245,7 +1243,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "jobkorea",
@@ -1275,7 +1273,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1298,7 +1296,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1322,7 +1320,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "bzpp",
@@ -1355,7 +1353,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-26",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "bzpp",
@@ -1387,7 +1385,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1407,7 +1405,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1430,7 +1428,7 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false
@@ -1453,7 +1451,27 @@
    "level": "core",
    "tag": "관세법인",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "linkedin:4507023654": {
+   "id": "linkedin:4507023654",
+   "source": "linkedin",
+   "title": "Customs and Trade Compliance Coordinator (Temp)",
+   "company": "ZEISS Group",
+   "url": "https://www.linkedin.com/jobs/view/4507023654",
+   "location": "서울 인천 지역",
+   "career": "",
+   "categories": [],
+   "deadline": null,
+   "deadline_text": "",
+   "posted": "2026-12-29",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
    "also": [],
    "pick": null,
    "notify": false

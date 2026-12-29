@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29 19:24",
- "today": "2026-12-29",
+ "updated": "2026-12-30 02:00",
+ "today": "2026-12-30",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -15,16 +15,27 @@
  },
  "report": {
   "saramin": {
-   "count": 293,
+   "count": 302,
    "errors": []
   },
   "jobkorea": {
-   "count": 112,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
+   ]
   },
   "peoplenjob": {
-   "count": 110,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EA%B4%80%EC%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%ED%86%B5%EA%",
+    "Trade Compliance: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Trade%20Compl",
+    "Customs: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=Customs (Caus",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.peoplenjob.com', port=443): Max retries exceeded with url: /jobs?field=all&q=%EC%9B%90%EC%"
+   ]
   },
   "wanted": {
    "count": 0,
@@ -39,7 +50,7 @@
    "errors": []
   },
   "incruit": {
-   "count": 100,
+   "count": 101,
    "errors": []
   },
   "work24": {
@@ -47,7 +58,7 @@
    "errors": []
   },
   "bzpp": {
-   "count": 243,
+   "count": 241,
    "errors": []
   },
   "krcaa": {
@@ -959,11 +970,11 @@
    "also": [],
    "notify": false,
    "categories": [
-    "관세사",
-    "관세사무원",
-    "통관",
-    "포워더",
-    "무역사무원"
+    "원산지관리사",
+    "무역사무원",
+    "무역영어",
+    "해상무역",
+    "항공무역"
    ],
    "pick": null
   },
@@ -1201,10 +1212,8 @@
    ],
    "notify": false,
    "categories": [
-    "관세사",
     "관세법인",
-    "물류업",
-    "무역업",
+    "관세사",
     "물류센터"
    ],
    "pick": null
@@ -1390,6 +1399,24 @@
    "categories": [
     "관세사"
    ],
+   "pick": null
+  },
+  {
+   "id": "linkedin:4507023654",
+   "source": "linkedin",
+   "title": "Customs and Trade Compliance Coordinator (Temp)",
+   "company": "ZEISS Group",
+   "url": "https://www.linkedin.com/jobs/view/4507023654",
+   "location": "서울 인천 지역",
+   "career": "",
+   "deadline": null,
+   "deadline_text": "",
+   "tag": "기업",
+   "level": "core",
+   "first_seen": "2026-12-30",
+   "also": [],
+   "notify": false,
+   "categories": [],
    "pick": null
   }
  ]
