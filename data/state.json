@@ -60,7 +60,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "work24",
@@ -349,7 +349,7 @@
    "level": "core",
    "tag": "기업",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "also": [
     {
      "source": "jobkorea",
@@ -1470,6 +1470,49 @@
    "posted": "2026-12-29",
    "level": "core",
    "tag": "기업",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "peoplenjob:6345013": {
+   "id": "peoplenjob:6345013",
+   "source": "peoplenjob",
+   "title": "[ZEISS Korea] Customs and Trade Compliance Coordinator (산휴대)",
+   "company": "자이스 코리아 (ZEISS Korea)",
+   "url": "https://www.peoplenjob.com/jobs/6345013",
+   "location": "서울 / 서울 송파구",
+   "career": "인턴.신입",
+   "categories": [],
+   "deadline": null,
+   "deadline_text": "채용시",
+   "posted": "",
+   "level": "core",
+   "tag": "기업",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "also": [],
+   "pick": null,
+   "notify": false
+  },
+  "krcaa:16078": {
+   "id": "krcaa:16078",
+   "source": "krcaa",
+   "title": "[케이제이원 서울 관세사무소] 수습관세사 (43기) 채용공고",
+   "company": "케이제이원 서울 관세사무소",
+   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16078",
+   "location": "서울",
+   "career": "신입",
+   "categories": [
+    "관세사"
+   ],
+   "deadline": "2027-01-22",
+   "deadline_text": "01/22",
+   "posted": "",
+   "licensed": true,
+   "level": "core",
+   "tag": "관세법인",
    "first_seen": "2026-12-30",
    "last_seen": "2026-12-30",
    "also": [],
