@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 01:52",
+ "updated": "2026-12-31 12:36",
  "today": "2026-12-31",
  "sources": {
   "saramin": "사람인",
@@ -15,7 +15,7 @@
  },
  "report": {
   "saramin": {
-   "count": 292,
+   "count": 295,
    "errors": []
   },
   "jobkorea": {
@@ -23,7 +23,7 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 108,
+   "count": 109,
    "errors": []
   },
   "wanted": {
@@ -44,11 +44,11 @@
    ]
   },
   "incruit": {
-   "count": 99,
+   "count": 98,
    "errors": []
   },
   "work24": {
-   "count": 131,
+   "count": 134,
    "errors": []
   },
   "bzpp": {
@@ -56,7 +56,7 @@
    "errors": []
   },
   "krcaa": {
-   "count": 22,
+   "count": 21,
    "errors": []
   },
   "alio": {
