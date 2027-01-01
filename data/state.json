@@ -591,6 +591,10 @@
     {
      "source": "work24",
      "url": "https://www.work24.go.kr/wk/a/b/1500/empDetailAuthView.do?wantedAuthNo=2612170002800&infoTypeCd=CIN&infoTypeGroup=tb_workinfogubun"
+    },
+    {
+     "source": "incruit",
+     "url": "https://job.incruit.com/jobdb_info/jobpost.asp?job=2701010000239"
     }
    ],
    "pick": null,
