@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 02:00",
+ "updated": "2027-01-01 12:45",
  "today": "2027-01-01",
  "sources": {
   "saramin": "사람인",
@@ -15,15 +15,20 @@
  },
  "report": {
   "saramin": {
-   "count": 299,
+   "count": 300,
    "errors": []
   },
   "jobkorea": {
-   "count": 112,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "관세: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EA%B4%80%EC%84%",
+    "통관: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%86%B5%EA%B4%",
+    "원산지: ConnectTimeout HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%EC%9B%90%EC%82%"
+   ]
   },
   "peoplenjob": {
-   "count": 107,
+   "count": 106,
    "errors": []
   },
   "wanted": {
@@ -35,15 +40,16 @@
    ]
   },
   "linkedin": {
-   "count": 20,
+   "count": 0,
    "errors": [
+    "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 93,
+   "count": 92,
    "errors": []
   },
   "work24": {
