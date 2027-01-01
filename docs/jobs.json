@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01 19:42",
- "today": "2027-01-01",
+ "updated": "2027-01-02 02:10",
+ "today": "2027-01-02",
  "sources": {
   "saramin": "사람인",
   "jobkorea": "잡코리아",
@@ -15,12 +15,8 @@
  },
  "report": {
   "saramin": {
-   "count": 139,
-   "errors": [
-    "관세사: ConnectTimeout HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchwo",
-    "관세: ConnectTimeout HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchwo",
-    "통관: ConnectTimeout HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchwo"
-   ]
+   "count": 302,
+   "errors": []
   },
   "jobkorea": {
    "count": 112,
@@ -39,15 +35,16 @@
    ]
   },
   "linkedin": {
-   "count": 20,
+   "count": 0,
    "errors": [
     "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
+    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
     "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
-   "count": 92,
+   "count": 93,
    "errors": []
   },
   "work24": {
@@ -55,8 +52,14 @@
    "errors": []
   },
   "bzpp": {
-   "count": 243,
-   "errors": []
+   "count": 0,
+   "errors": [
+    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
+    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
+   ]
   },
   "krcaa": {
    "count": 19,
@@ -786,131 +789,6 @@
    "pick": null
   },
   {
-   "id": "krcaa:16040",
-   "source": "krcaa",
-   "title": "[관세법인 스카이브릿지] 수습관세사 채용공고",
-   "company": "관세법인 스카이브릿지",
-   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16040",
-   "location": "서울",
-   "career": "신입",
-   "deadline": "2026-12-31",
-   "deadline_text": "12/31",
-   "tag": "관세법인",
-   "level": "core",
-   "first_seen": "2026-12-20",
-   "also": [],
-   "notify": false,
-   "categories": [
-    "관세사"
-   ],
-   "pick": null
-  },
-  {
-   "id": "krcaa:16038",
-   "source": "krcaa",
-   "title": "(5년차 이상 제한 없음) 제이더블유관세법인 경력직 관세사 채용(업계최고 수준 대우)",
-   "company": "제이더블유관세법인",
-   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16038",
-   "location": "서울",
-   "career": "경력9년 미만",
-   "deadline": "2026-12-31",
-   "deadline_text": "12/31",
-   "tag": "관세법인",
-   "level": "core",
-   "first_seen": "2026-12-20",
-   "also": [
-    {
-     "source": "krcaa",
-     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16037"
-    },
-    {
-     "source": "krcaa",
-     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16034"
-    },
-    {
-     "source": "krcaa",
-     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16033"
-    },
-    {
-     "source": "krcaa",
-     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16019"
-    },
-    {
-     "source": "krcaa",
-     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16064"
-    },
-    {
-     "source": "krcaa",
-     "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16063"
-    }
-   ],
-   "notify": false,
-   "categories": [
-    "관세사"
-   ],
-   "pick": null
-  },
-  {
-   "id": "krcaa:16021",
-   "source": "krcaa",
-   "title": "[관세법인대인 서울] 관세사 채용 공고",
-   "company": "관세법인대인",
-   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16021",
-   "location": "서울",
-   "career": "무관",
-   "deadline": "2026-12-31",
-   "deadline_text": "12/31",
-   "tag": "관세법인",
-   "level": "core",
-   "first_seen": "2026-12-20",
-   "also": [],
-   "notify": false,
-   "categories": [
-    "관세사"
-   ],
-   "pick": null
-  },
-  {
-   "id": "krcaa:16015",
-   "source": "krcaa",
-   "title": "[관세법인 정상] 관세사 채용 공고(동탄)",
-   "company": "관세법인 정상",
-   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16015",
-   "location": "경기",
-   "career": "무관",
-   "deadline": "2026-12-31",
-   "deadline_text": "12/31",
-   "tag": "관세법인",
-   "level": "core",
-   "first_seen": "2026-12-20",
-   "also": [],
-   "notify": false,
-   "categories": [
-    "관세사"
-   ],
-   "pick": null
-  },
-  {
-   "id": "krcaa:16011",
-   "source": "krcaa",
-   "title": "[다인합동관세사무소] 수습 및 경력 관세사 채용공고 (서울)",
-   "company": "다인합동관세사무소",
-   "url": "https://www.krcaa.or.kr/_Document/Notify/N20201V.aspx?MenuCode=N20201&SEQ=16011",
-   "location": "서울",
-   "career": "무관",
-   "deadline": "2026-12-31",
-   "deadline_text": "12/31",
-   "tag": "관세법인",
-   "level": "core",
-   "first_seen": "2026-12-20",
-   "also": [],
-   "notify": false,
-   "categories": [
-    "관세사"
-   ],
-   "pick": null
-  },
-  {
    "id": "saramin:55894333",
    "source": "saramin",
    "title": "[상공회의소]원산지증명센터 무역사무 직원 채용",
@@ -1431,6 +1309,27 @@
     "관세사",
     "관세사",
     "세무회계사무소"
+   ],
+   "pick": null
+  },
+  {
+   "id": "jobkorea:50627757",
+   "source": "jobkorea",
+   "title": "관세사 수출입 신고(통관) 담당자분 모집",
+   "company": "관세법인케이앤엘",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50627757",
+   "location": "인천 제물포구",
+   "career": "경력",
+   "deadline": "2027-03-01",
+   "deadline_text": "03/01",
+   "tag": "관세법인",
+   "level": "core",
+   "first_seen": "2027-01-02",
+   "also": [],
+   "notify": false,
+   "categories": [
+    "무역·상사",
+    "무역사무원"
    ],
    "pick": null
   }
