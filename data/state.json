@@ -1047,8 +1047,10 @@
    "location": "경기 수원시 영통구",
    "career": "경력 1~5년",
    "categories": [
-    "관세법인",
     "관세사",
+    "관세법인",
+    "물류업",
+    "무역업",
     "물류센터"
    ],
    "deadline": "2027-01-08",
@@ -1404,7 +1406,8 @@
   "krcaa:16021",
   "krcaa:16015",
   "krcaa:16011",
-  "krcaa:16064"
+  "krcaa:16064",
+  "krcaa:16063"
  ],
  "digest_pending": [],
  "weekly_pending": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 12:18",
+ "updated": "2027-01-02 18:54",
  "today": "2027-01-02",
  "sources": {
   "saramin": "사람인",
@@ -15,7 +15,7 @@
  },
  "report": {
   "saramin": {
-   "count": 303,
+   "count": 294,
    "errors": []
   },
   "jobkorea": {
@@ -23,7 +23,7 @@
    "errors": []
   },
   "peoplenjob": {
-   "count": 108,
+   "count": 107,
    "errors": []
   },
   "wanted": {
@@ -35,12 +35,10 @@
    ]
   },
   "linkedin": {
-   "count": 0,
+   "count": 38,
    "errors": [
     "customs: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "관세: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw",
-    "통관: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
+    "trade compliance: HTTPError 429 Client Error: Too Many Requests for url: https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keyw"
    ]
   },
   "incruit": {
@@ -1040,8 +1038,10 @@
    ],
    "notify": false,
    "categories": [
-    "관세법인",
     "관세사",
+    "관세법인",
+    "물류업",
+    "무역업",
     "물류센터"
    ],
    "pick": null
