@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 02:10",
+ "updated": "2027-01-02 12:18",
  "today": "2027-01-02",
  "sources": {
   "saramin": "사람인",
@@ -15,7 +15,7 @@
  },
  "report": {
   "saramin": {
-   "count": 302,
+   "count": 303,
    "errors": []
   },
   "jobkorea": {
@@ -44,7 +44,7 @@
    ]
   },
   "incruit": {
-   "count": 93,
+   "count": 94,
    "errors": []
   },
   "work24": {
@@ -52,14 +52,8 @@
    "errors": []
   },
   "bzpp": {
-   "count": 0,
-   "errors": [
-    "관세: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "원산지: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Trade Compliance: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "Customs: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte",
-    "FTA: TimeoutError Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.bzpp.co.kr/recruit/recruit?srchRecruitEnte"
-   ]
+   "count": 243,
+   "errors": []
   },
   "krcaa": {
    "count": 19,
